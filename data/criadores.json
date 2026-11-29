@@ -271,13 +271,13 @@
  },
  "15757277": {
   "items_seen": 7,
-  "median_retention": 1.579,
+  "median_retention": 6.053,
   "metodo": 2,
   "name": "M22 UGC's",
-  "pct_above_price": 0.667,
-  "sold_out": 3,
-  "updated_at": "2026-10-24T22:31:17Z",
-  "with_resale": 3
+  "pct_above_price": 0.75,
+  "sold_out": 4,
+  "updated_at": "2026-11-29T20:35:52Z",
+  "with_resale": 4
  },
  "15760707": {
   "items_seen": 23,
@@ -311,13 +311,13 @@
  },
  "16771483": {
   "items_seen": 33,
-  "median_retention": 1.579,
+  "median_retention": 3.132,
   "metodo": 2,
   "name": "Judgmental",
   "pct_above_price": 1.0,
-  "sold_out": 2,
-  "updated_at": "2026-11-11T01:57:26Z",
-  "with_resale": 1
+  "sold_out": 3,
+  "updated_at": "2026-11-29T20:35:52Z",
+  "with_resale": 2
  },
  "16898640": {
   "items_seen": 60,
@@ -411,13 +411,13 @@
  },
  "259636409": {
   "items_seen": 16,
-  "median_retention": 9.231,
+  "median_retention": 11.146,
   "metodo": 2,
   "name": "The Trending UGC",
   "pct_above_price": 1.0,
-  "sold_out": 3,
-  "updated_at": "2026-11-05T16:29:47Z",
-  "with_resale": 3
+  "sold_out": 4,
+  "updated_at": "2026-11-29T20:35:52Z",
+  "with_resale": 4
  },
  "2664667": {
   "items_seen": 2,
@@ -689,6 +689,16 @@
   "updated_at": "2026-11-20T12:58:33Z",
   "with_resale": 0
  },
+ "35256139": {
+  "items_seen": 43,
+  "median_retention": 0.801,
+  "metodo": 2,
+  "name": "B&B's UGC",
+  "pct_above_price": 0.429,
+  "sold_out": 7,
+  "updated_at": "2026-11-29T20:35:52Z",
+  "with_resale": 7
+ },
  "35351122": {
   "items_seen": 9,
   "median_retention": 0.799,
@@ -909,6 +919,16 @@
   "updated_at": "2026-11-24T04:51:19Z",
   "with_resale": 0
  },
+ "563111808": {
+  "items_seen": 22,
+  "median_retention": 3.0,
+  "metodo": 2,
+  "name": "Sliver's Silvers",
+  "pct_above_price": 0.75,
+  "sold_out": 4,
+  "updated_at": "2026-11-29T20:35:52Z",
+  "with_resale": 4
+ },
  "568550388": {
   "items_seen": 60,
   "median_retention": 0.825,
@@ -935,8 +955,8 @@
   "metodo": 2,
   "name": "Leon's Imaginary",
   "pct_above_price": null,
-  "sold_out": 11,
-  "updated_at": "2026-11-22T09:55:27Z",
+  "sold_out": 10,
+  "updated_at": "2026-11-29T20:35:52Z",
   "with_resale": 0
  },
  "596740472": {
@@ -1021,12 +1041,12 @@
  },
  "724147": {
   "items_seen": 60,
-  "median_retention": 3.558,
+  "median_retention": 4.0,
   "metodo": 2,
   "name": "UGC.Studios",
   "pct_above_price": 0.667,
   "sold_out": 8,
-  "updated_at": "2026-11-22T09:55:27Z",
+  "updated_at": "2026-11-29T20:35:52Z",
   "with_resale": 3
  },
  "737978191": {
@@ -1246,7 +1266,7 @@
   "name": "Collin UGC",
   "pct_above_price": null,
   "sold_out": 14,
-  "updated_at": "2026-11-22T17:52:04Z",
+  "updated_at": "2026-11-29T20:35:52Z",
   "with_resale": 0
  },
  "981612471": {
@@ -1260,13 +1280,13 @@
   "with_resale": 4
  },
  "982613282": {
-  "items_seen": 50,
-  "median_retention": 1.579,
+  "items_seen": 51,
+  "median_retention": 1.911,
   "metodo": 2,
   "name": "Sinister UGC's Plus",
-  "pct_above_price": 0.545,
-  "sold_out": 16,
-  "updated_at": "2026-11-22T02:16:10Z",
-  "with_resale": 11
+  "pct_above_price": 0.7,
+  "sold_out": 15,
+  "updated_at": "2026-11-29T20:35:52Z",
+  "with_resale": 10
  }
 }
