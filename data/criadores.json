@@ -451,13 +451,13 @@
  },
  "293703": {
   "items_seen": 60,
-  "median_retention": 2.305,
+  "median_retention": 1.853,
   "metodo": 2,
   "name": "Supreme",
-  "pct_above_price": 1.0,
+  "pct_above_price": 0.75,
   "sold_out": 4,
-  "updated_at": "2026-10-29T19:40:23Z",
-  "with_resale": 3
+  "updated_at": "2026-11-29T01:20:24Z",
+  "with_resale": 4
  },
  "293970007": {
   "items_seen": 32,
