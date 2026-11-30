@@ -1089,14 +1089,24 @@
   "updated_at": "2026-11-11T17:55:06Z",
   "with_resale": 2
  },
+ "785354735": {
+  "items_seen": 42,
+  "median_retention": 0.142,
+  "metodo": 2,
+  "name": "The.Archive",
+  "pct_above_price": 0.0,
+  "sold_out": 3,
+  "updated_at": "2026-11-30T03:28:00Z",
+  "with_resale": 2
+ },
  "788265080": {
-  "items_seen": 7,
+  "items_seen": 6,
   "median_retention": null,
   "metodo": 2,
   "name": "TOP STYLEE",
   "pct_above_price": null,
-  "sold_out": 2,
-  "updated_at": "2026-11-22T17:52:04Z",
+  "sold_out": 0,
+  "updated_at": "2026-11-30T03:28:00Z",
   "with_resale": 0
  },
  "79198172": {
