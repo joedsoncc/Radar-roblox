@@ -166,7 +166,7 @@
   "name": "TypeUGC",
   "pct_above_price": 1.0,
   "sold_out": 19,
-  "updated_at": "2026-11-23T07:44:34Z",
+  "updated_at": "2026-11-30T15:33:17Z",
   "with_resale": 1
  },
  "12448166": {
@@ -346,7 +346,7 @@
   "name": "/aesthetical",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-11-23T07:44:34Z",
+  "updated_at": "2026-11-30T15:33:17Z",
   "with_resale": 0
  },
  "17260696": {
@@ -631,12 +631,12 @@
  },
  "34718691": {
   "items_seen": 60,
-  "median_retention": 6.316,
+  "median_retention": 7.358,
   "metodo": 2,
   "name": "venari.",
   "pct_above_price": 0.905,
   "sold_out": 22,
-  "updated_at": "2026-11-23T07:44:34Z",
+  "updated_at": "2026-11-30T15:33:17Z",
   "with_resale": 21
  },
  "34864442": {
@@ -931,13 +931,13 @@
  },
  "568550388": {
   "items_seen": 60,
-  "median_retention": 0.825,
+  "median_retention": 0.769,
   "metodo": 2,
   "name": "Sinister UGC's",
-  "pct_above_price": 0.286,
-  "sold_out": 18,
-  "updated_at": "2026-11-23T07:44:34Z",
-  "with_resale": 14
+  "pct_above_price": 0.231,
+  "sold_out": 17,
+  "updated_at": "2026-11-30T15:33:17Z",
+  "with_resale": 13
  },
  "573614908": {
   "items_seen": 1,
