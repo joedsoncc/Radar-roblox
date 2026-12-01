@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-11-30T15:33:17Z",
+ "generated_at": "2026-12-01T06:56:01Z",
  "status_note": "",
  "totals": {
   "cost": 837,
-  "value_now": 419,
-  "pnl": -418,
-  "pnl_pct": -0.4994,
+  "value_now": 388,
+  "pnl": -449,
+  "pnl_pct": -0.5364,
   "items_counted": 2
  },
  "items": [
@@ -38,20 +38,20 @@
    "is_off_sale": false,
    "rap": 372.0,
    "volume_7d": 0,
-   "resale_avg_low": 1821.11,
-   "resale_avg_n": 9,
-   "sale_ref": 372.0,
-   "sale_ref_source": "rap",
-   "value_now": 372,
+   "resale_avg_low": 341,
+   "resale_avg_n": 1,
+   "sale_ref": 341,
+   "sale_ref_source": "anuncios",
+   "value_now": 341,
    "cost_total": 778,
-   "pnl": -406,
-   "pnl_pct": -0.5219,
+   "pnl": -437,
+   "pnl_pct": -0.5617,
    "breakeven_rap": 778,
    "retention": 0.9563,
    "change_7d": null,
-   "change_30d": -0.0746,
+   "change_30d": -0.0373,
    "trend": "sem dados",
-   "days_held": 43,
+   "days_held": 44,
    "janela_venda": {
     "status": "a_venda",
     "esgotou_em": null,
@@ -1205,6 +1205,12 @@
       372.0,
       1821.11,
       70
+     ],
+     [
+      "2026-12-01T06:56:01Z",
+      372.0,
+      null,
+      70
      ]
     ]
    }
@@ -1231,8 +1237,8 @@
    "total_quantity": 500,
    "is_off_sale": false,
    "rap": 94.0,
-   "volume_7d": 5,
-   "resale_avg_low": 244.0,
+   "volume_7d": 6,
+   "resale_avg_low": 243.8,
    "resale_avg_n": 10,
    "sale_ref": 94.0,
    "sale_ref_source": "rap",
@@ -1242,15 +1248,15 @@
    "pnl_pct": -0.2034,
    "breakeven_rap": 118,
    "retention": 1.4462,
-   "change_7d": 0.9394,
+   "change_7d": 0.9545,
    "change_30d": 0.0,
    "trend": "subindo",
-   "days_held": 40,
+   "days_held": 41,
    "janela_venda": {
     "status": "agora",
     "esgotou_em": "2026-11-07",
-    "dias_desde_esgote": 22,
-    "texto": "Na janela de venda: esgotou há 22 dias (melhor entre o dia 15 e o 60)."
+    "dias_desde_esgote": 23,
+    "texto": "Na janela de venda: esgotou há 23 dias (melhor entre o dia 15 e o 60)."
    },
    "series": {
     "chart": [
@@ -1827,6 +1833,11 @@
      [
       "2026-11-29",
       70,
+      1
+     ],
+     [
+      "2026-11-30",
+      129,
       1
      ]
     ],
@@ -2621,6 +2632,12 @@
       "2026-11-30T15:33:17Z",
       94.0,
       244.0,
+      0
+     ],
+     [
+      "2026-12-01T06:56:01Z",
+      94.0,
+      243.8,
       0
      ]
     ]

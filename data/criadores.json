@@ -569,6 +569,16 @@
   "updated_at": "2026-11-23T20:16:35Z",
   "with_resale": 17
  },
+ "33302885": {
+  "items_seen": 14,
+  "median_retention": 2.12,
+  "metodo": 2,
+  "name": "angelsarchive",
+  "pct_above_price": 1.0,
+  "sold_out": 10,
+  "updated_at": "2026-12-01T06:56:01Z",
+  "with_resale": 3
+ },
  "33787370": {
   "items_seen": 1,
   "median_retention": null,
@@ -916,7 +926,7 @@
   "name": "RBX x Prax",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-11-24T04:51:19Z",
+  "updated_at": "2026-12-01T06:56:01Z",
   "with_resale": 0
  },
  "563111808": {
@@ -1280,14 +1290,14 @@
   "with_resale": 0
  },
  "981612471": {
-  "items_seen": 37,
-  "median_retention": 2.155,
+  "items_seen": 53,
+  "median_retention": 1.605,
   "metodo": 2,
   "name": "FLLProduction",
-  "pct_above_price": 0.75,
-  "sold_out": 4,
-  "updated_at": "2026-11-13T09:35:40Z",
-  "with_resale": 4
+  "pct_above_price": 0.571,
+  "sold_out": 8,
+  "updated_at": "2026-12-01T06:56:01Z",
+  "with_resale": 7
  },
  "982613282": {
   "items_seen": 51,
