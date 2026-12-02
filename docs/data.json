@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T06:56:01Z",
+ "generated_at": "2026-12-02T05:50:22Z",
  "run_status": "partial",
- "status_note": "Coleta parcial: 0 falhas no histórico; outros erros: catálogo (atualizados recentemente): 429; catálogo (mais vendidos da semana): 429; detalhes do catálogo: 429.",
- "snapshots_count": 17,
+ "status_note": "Coleta parcial: 0 falhas no histórico; outros erros: catálogo (favoritos da semana): 429; catálogo (mais vendidos da semana): 429.",
+ "snapshots_count": 16,
  "disclaimer": "Não é recomendação financeira. Preços de itens virtuais variam muito. Lucro líquido = valor de venda × 0,5 − preço × 1,11; valor de venda = o mais baixo entre RAP e média dos 10 anúncios mais baratos. Só entram itens com lucro acima do corte.",
  "config": {
   "max_price": 500,
@@ -71,192 +71,6 @@
  ],
  "items": [
   {
-   "asset_id": 104616427143330,
-   "name": "Gold Sparkle Scene Hair",
-   "creator_name": "The Trending UGC",
-   "creator_verified": false,
-   "category": "hair",
-   "url": "https://www.roblox.com/catalog/104616427143330",
-   "thumbnail": "https://tr.rbxcdn.com/180DAY-1d6492cde1715340302fbda9e5c7c178/150/150/HairAccessory/Png/noFilter",
-   "price": 65,
-   "total_quantity": 500,
-   "units_remaining": 45,
-   "pct_sold": 91.0,
-   "rap": 65.0,
-   "resale_avg_low": 2583.0,
-   "resale_avg_n": 6,
-   "sale_ref": 731.73,
-   "sale_ref_source": "historico_loja",
-   "volume_7d": 169,
-   "volume_30d": 280,
-   "last_chart_price": 65,
-   "last_chart_date": "2026-11-30",
-   "chart_median_14d": 65,
-   "rap_consistent": true,
-   "cost": 72.15,
-   "net_profit": 293.72,
-   "net_margin": 4.071,
-   "velocity_per_hour": 1.756,
-   "velocity_note": null,
-   "eta_hours": 25.6,
-   "score": 80,
-   "class": "COMPRAR-AGORA",
-   "reasons": [
-    "Margem líquida +407% (lucro ≈ 294 Robux, base: Projeção pela loja (732 = preço × 11.15)) com RAP coerente com o gráfico.",
-    "Liquidez: 169 vendas em 7 dias. Esgota em ~26 h.",
-    "Loja com bom histórico: 100% dos limiteds dela revendem acima do preço (mediana 11.15x, 4 itens).",
-    "Lucro calculado no fim da trava de 30 dias: valor de hoje × 1.01 (mudança mediana do preço em 30 dias nos itens já esgotados)."
-   ],
-   "invalidators": [
-    "RAP ou média dos anúncios cair abaixo de 188 (margem < 30%).",
-    "Último preço do gráfico cair abaixo de metade do RAP.",
-    "Venda parar (estoque sem mudar entre snapshots) ou trava de 30 dias impedir a revenda a tempo."
-   ],
-   "data_quality": "rap_primario",
-   "creator_track": {
-    "items_seen": 16,
-    "median_retention": 11.146,
-    "metodo": 2,
-    "name": "The Trending UGC",
-    "pct_above_price": 1.0,
-    "sold_out": 4,
-    "updated_at": "2026-11-29T20:35:52Z",
-    "with_resale": 4
-   },
-   "retention": 1.0,
-   "change_7d": 0.0,
-   "trend": "estável",
-   "spark": [
-    [
-     "2026-10-31",
-     65
-    ],
-    [
-     "2026-11-01",
-     65
-    ],
-    [
-     "2026-11-03",
-     65
-    ],
-    [
-     "2026-11-04",
-     65
-    ],
-    [
-     "2026-11-05",
-     65
-    ],
-    [
-     "2026-11-06",
-     65
-    ],
-    [
-     "2026-11-07",
-     65
-    ],
-    [
-     "2026-11-08",
-     65
-    ],
-    [
-     "2026-11-09",
-     65
-    ],
-    [
-     "2026-11-10",
-     65
-    ],
-    [
-     "2026-11-11",
-     65
-    ],
-    [
-     "2026-11-12",
-     65
-    ],
-    [
-     "2026-11-13",
-     65
-    ],
-    [
-     "2026-11-14",
-     65
-    ],
-    [
-     "2026-11-15",
-     65
-    ],
-    [
-     "2026-11-16",
-     65
-    ],
-    [
-     "2026-11-17",
-     65
-    ],
-    [
-     "2026-11-18",
-     65
-    ],
-    [
-     "2026-11-19",
-     65
-    ],
-    [
-     "2026-11-20",
-     65
-    ],
-    [
-     "2026-11-21",
-     65
-    ],
-    [
-     "2026-11-22",
-     65
-    ],
-    [
-     "2026-11-23",
-     65
-    ],
-    [
-     "2026-11-24",
-     65
-    ],
-    [
-     "2026-11-25",
-     65
-    ],
-    [
-     "2026-11-26",
-     65
-    ],
-    [
-     "2026-11-27",
-     65
-    ],
-    [
-     "2026-11-28",
-     65
-    ],
-    [
-     "2026-11-29",
-     65
-    ],
-    [
-     "2026-11-30",
-     65
-    ]
-   ],
-   "tipo": "loja",
-   "fator_trava": 1.01,
-   "rap_primary": true,
-   "copy_risk": null,
-   "price_raised_from": null,
-   "break_even": 144,
-   "hold_days": 30
-  },
-  {
    "asset_id": 113583309871794,
    "name": "Crown",
    "creator_name": "venari.",
@@ -266,30 +80,30 @@
    "thumbnail": "https://tr.rbxcdn.com/180DAY-47cfab1990933088015e544d425a94df/150/150/Hat/Png/noFilter",
    "price": 95,
    "total_quantity": 1250,
-   "units_remaining": 23,
-   "pct_sold": 98.2,
+   "units_remaining": 9,
+   "pct_sold": 99.3,
    "rap": 95.0,
    "resale_avg_low": 698.9,
    "resale_avg_n": 10,
    "sale_ref": 706.0,
    "sale_ref_source": "historico_loja",
-   "volume_7d": 62,
-   "volume_30d": 135,
+   "volume_7d": 72,
+   "volume_30d": 154,
    "last_chart_price": 95,
-   "last_chart_date": "2026-11-30",
+   "last_chart_date": "2026-12-01",
    "chart_median_14d": 95,
    "rap_consistent": true,
    "cost": 105.45,
    "net_profit": 247.55,
    "net_margin": 2.3476,
-   "velocity_per_hour": 0.52,
+   "velocity_per_hour": 0.611,
    "velocity_note": null,
-   "eta_hours": 44.2,
-   "score": 75,
+   "eta_hours": 14.7,
+   "score": 85,
    "class": "COMPRAR-AGORA",
    "reasons": [
     "Margem líquida +235% (lucro ≈ 248 Robux, base: Projeção pela loja (706 = preço × 7.36)) com RAP coerente com o gráfico.",
-    "Liquidez: 62 vendas em 7 dias. Esgota em ~44 h.",
+    "Liquidez: 72 vendas em 7 dias. Esgota em ~15 h.",
     "Loja com bom histórico: 90% dos limiteds dela revendem acima do preço (mediana 7.36x, 21 itens).",
     "Lucro calculado no fim da trava de 30 dias: valor de hoje × 1.01 (mudança mediana do preço em 30 dias nos itens já esgotados).",
     "Formato dos mais revendidos: 1250 un. a 95 Robux."
@@ -315,10 +129,6 @@
    "trend": "estável",
    "spark": [
     [
-     "2026-10-29",
-     95
-    ],
-    [
      "2026-10-31",
      95
     ],
@@ -433,6 +243,10 @@
     [
      "2026-11-30",
      95
+    ],
+    [
+     "2026-12-01",
+     95
     ]
    ],
    "tipo": "loja",
@@ -453,30 +267,30 @@
    "thumbnail": "https://tr.rbxcdn.com/180DAY-1b9e94a23adb2ccdd4cf7086be4aa841/150/150/Hat/Png/noFilter",
    "price": 95,
    "total_quantity": 3000,
-   "units_remaining": 70,
-   "pct_sold": 97.7,
+   "units_remaining": 57,
+   "pct_sold": 98.1,
    "rap": 95.0,
    "resale_avg_low": 481.1,
    "resale_avg_n": 10,
    "sale_ref": 580.78,
    "sale_ref_source": "historico_loja",
-   "volume_7d": 184,
-   "volume_30d": 960,
+   "volume_7d": 163,
+   "volume_30d": 942,
    "last_chart_price": 95,
-   "last_chart_date": "2026-11-30",
+   "last_chart_date": "2026-12-01",
    "chart_median_14d": 95,
    "rap_consistent": true,
    "cost": 105.45,
    "net_profit": 184.94,
    "net_margin": 1.7538,
-   "velocity_per_hour": 0.78,
+   "velocity_per_hour": 0.568,
    "velocity_note": null,
-   "eta_hours": 89.7,
-   "score": 69,
+   "eta_hours": 100.4,
+   "score": 65,
    "class": "OBSERVAR",
    "reasons": [
     "Margem líquida +175%.",
-    "Esgota devagar (~3.7 d).",
+    "Esgota devagar (~4.2 d).",
     "Loja com bom histórico: 75% dos limiteds dela revendem acima do preço (mediana 6.05x, 4 itens).",
     "Lucro calculado no fim da trava de 30 dias: valor de hoje × 1.01 (mudança mediana do preço em 30 dias nos itens já esgotados).",
     "Histórico parecido favorável: hat: 6% deram margem ≥ 30% (497 itens).",
@@ -500,10 +314,6 @@
    "change_7d": 0.0,
    "trend": "estável",
    "spark": [
-    [
-     "2026-11-01",
-     95
-    ],
     [
      "2026-11-02",
      95
@@ -619,6 +429,10 @@
     [
      "2026-11-30",
      95
+    ],
+    [
+     "2026-12-01",
+     95
     ]
    ],
    "tipo": "loja",
@@ -628,7 +442,193 @@
    "price_raised_from": null,
    "break_even": 211,
    "hold_days": 30
+  },
+  {
+   "asset_id": 15207371614,
+   "name": "✅ Black Shades",
+   "creator_name": "Prince Accessories",
+   "creator_verified": true,
+   "category": "face",
+   "url": "https://www.roblox.com/catalog/15207371614",
+   "thumbnail": "https://tr.rbxcdn.com/180DAY-c5859b2a56fee748d0ae392c26022148/150/150/FaceAccessory/Png/noFilter",
+   "price": 95,
+   "total_quantity": 2500,
+   "units_remaining": 84,
+   "pct_sold": 96.6,
+   "rap": 95.0,
+   "resale_avg_low": 324.5,
+   "resale_avg_n": 6,
+   "sale_ref": 580.78,
+   "sale_ref_source": "historico_loja",
+   "volume_7d": 10,
+   "volume_30d": 36,
+   "last_chart_price": 95,
+   "last_chart_date": "2026-12-01",
+   "chart_median_14d": 95,
+   "rap_consistent": true,
+   "cost": 105.45,
+   "net_profit": 184.94,
+   "net_margin": 1.7538,
+   "velocity_per_hour": null,
+   "velocity_note": "poucos snapshots",
+   "eta_hours": null,
+   "score": 63,
+   "class": "OBSERVAR",
+   "reasons": [
+    "Margem líquida +175%.",
+    "Volume 7d 10 abaixo de 50.",
+    "Velocidade de venda não medida (poucos snapshots).",
+    "Loja com bom histórico: 100% dos limiteds dela revendem acima do preço (mediana 6.05x, 3 itens).",
+    "Lucro calculado no fim da trava de 30 dias: valor de hoje × 1.01 (mudança mediana do preço em 30 dias nos itens já esgotados).",
+    "Formato dos mais revendidos: 2500 un. a 95 Robux."
+   ],
+   "invalidators": [
+    "Cumprir todos os critérios de compra o promoveria; RAP caindo o rebaixaria para EVITAR."
+   ],
+   "data_quality": "rap_primario",
+   "creator_track": {
+    "items_seen": 60,
+    "median_retention": 6.053,
+    "metodo": 2,
+    "name": "Prince Accessories",
+    "pct_above_price": 1.0,
+    "sold_out": 34,
+    "updated_at": "2026-11-27T16:43:44Z",
+    "with_resale": 3
+   },
+   "retention": 1.0,
+   "change_7d": 0.0,
+   "trend": "estável",
+   "spark": [
+    [
+     "2026-10-03",
+     95
+    ],
+    [
+     "2026-10-05",
+     95
+    ],
+    [
+     "2026-10-07",
+     95
+    ],
+    [
+     "2026-10-15",
+     95
+    ],
+    [
+     "2026-10-19",
+     95
+    ],
+    [
+     "2026-10-21",
+     95
+    ],
+    [
+     "2026-10-23",
+     95
+    ],
+    [
+     "2026-10-25",
+     95
+    ],
+    [
+     "2026-10-28",
+     95
+    ],
+    [
+     "2026-11-01",
+     95
+    ],
+    [
+     "2026-11-02",
+     95
+    ],
+    [
+     "2026-11-04",
+     95
+    ],
+    [
+     "2026-11-06",
+     95
+    ],
+    [
+     "2026-11-08",
+     95
+    ],
+    [
+     "2026-11-09",
+     95
+    ],
+    [
+     "2026-11-11",
+     95
+    ],
+    [
+     "2026-11-12",
+     95
+    ],
+    [
+     "2026-11-13",
+     95
+    ],
+    [
+     "2026-11-14",
+     95
+    ],
+    [
+     "2026-11-15",
+     95
+    ],
+    [
+     "2026-11-17",
+     95
+    ],
+    [
+     "2026-11-21",
+     95
+    ],
+    [
+     "2026-11-23",
+     95
+    ],
+    [
+     "2026-11-24",
+     95
+    ],
+    [
+     "2026-11-25",
+     95
+    ],
+    [
+     "2026-11-26",
+     95
+    ],
+    [
+     "2026-11-27",
+     95
+    ],
+    [
+     "2026-11-28",
+     95
+    ],
+    [
+     "2026-11-29",
+     95
+    ],
+    [
+     "2026-12-01",
+     95
+    ]
+   ],
+   "tipo": "loja",
+   "fator_trava": 1.01,
+   "rap_primary": true,
+   "copy_risk": null,
+   "price_raised_from": null,
+   "break_even": 211,
+   "hold_days": 30
   }
  ],
- "descartados": 51
+ "descartados": 80
 }

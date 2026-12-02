@@ -156,7 +156,7 @@
   "name": "S4TYURN",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-11-24T17:51:14Z",
+  "updated_at": "2026-12-02T05:50:22Z",
   "with_resale": 0
  },
  "12377810": {
@@ -306,7 +306,7 @@
   "name": "Limited Crowns UGC",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-11-24T04:51:19Z",
+  "updated_at": "2026-12-02T05:50:22Z",
   "with_resale": 0
  },
  "16771483": {
@@ -396,7 +396,7 @@
   "name": "Astrox UGC",
   "pct_above_price": null,
   "sold_out": 1,
-  "updated_at": "2026-11-24T17:51:14Z",
+  "updated_at": "2026-12-02T05:50:22Z",
   "with_resale": 0
  },
  "226783611": {
@@ -436,7 +436,7 @@
   "name": "Synoptic Interactive",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-11-24T17:51:14Z",
+  "updated_at": "2026-12-02T05:50:22Z",
   "with_resale": 0
  },
  "2831461649": {
@@ -501,13 +501,13 @@
  },
  "3260209623": {
   "items_seen": 9,
-  "median_retention": 3.0,
+  "median_retention": 3.557,
   "metodo": 2,
   "name": "WondieRB",
-  "pct_above_price": 0.857,
+  "pct_above_price": 0.833,
   "sold_out": 7,
-  "updated_at": "2026-11-23T07:44:34Z",
-  "with_resale": 7
+  "updated_at": "2026-12-02T05:50:22Z",
+  "with_resale": 6
  },
  "32702646": {
   "items_seen": 6,
@@ -741,12 +741,12 @@
  },
  "35510408": {
   "items_seen": 29,
-  "median_retention": 3.66,
+  "median_retention": 3.658,
   "metodo": 2,
   "name": "MOD [LIMITEDS]",
   "pct_above_price": 0.7,
   "sold_out": 10,
-  "updated_at": "2026-11-24T17:51:14Z",
+  "updated_at": "2026-12-02T05:50:22Z",
   "with_resale": 10
  },
  "35519508": {
@@ -771,13 +771,13 @@
  },
  "35700806": {
   "items_seen": 60,
-  "median_retention": 1.368,
+  "median_retention": 6.166,
   "metodo": 2,
   "name": "What's Cooking UGC",
-  "pct_above_price": 0.5,
-  "sold_out": 2,
-  "updated_at": "2026-11-25T02:32:19Z",
-  "with_resale": 2
+  "pct_above_price": 1.0,
+  "sold_out": 1,
+  "updated_at": "2026-12-02T05:50:22Z",
+  "with_resale": 1
  },
  "35734904": {
   "items_seen": 60,
@@ -790,14 +790,14 @@
   "with_resale": 6
  },
  "35790116": {
-  "items_seen": 30,
-  "median_retention": 350.0,
+  "items_seen": 32,
+  "median_retention": 399.5,
   "metodo": 2,
   "name": "ZNcreation",
   "pct_above_price": 1.0,
-  "sold_out": 9,
-  "updated_at": "2026-11-24T17:51:14Z",
-  "with_resale": 9
+  "sold_out": 10,
+  "updated_at": "2026-12-02T05:50:22Z",
+  "with_resale": 10
  },
  "35910707": {
   "items_seen": 3,
@@ -846,7 +846,7 @@
   "name": "Mimii UCG Crown’s",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-11-24T17:51:14Z",
+  "updated_at": "2026-12-02T05:50:22Z",
   "with_resale": 0
  },
  "41177539": {
@@ -1059,6 +1059,16 @@
   "updated_at": "2026-11-29T20:35:52Z",
   "with_resale": 3
  },
+ "73311322": {
+  "items_seen": 1,
+  "median_retention": null,
+  "metodo": 2,
+  "name": "ARCHIVE 111",
+  "pct_above_price": null,
+  "sold_out": 0,
+  "updated_at": "2026-12-02T05:50:22Z",
+  "with_resale": 0
+ },
  "737978191": {
   "items_seen": 2,
   "median_retention": null,
@@ -1210,14 +1220,14 @@
   "with_resale": 0
  },
  "884640878": {
-  "items_seen": 49,
-  "median_retention": 9.795,
+  "items_seen": 55,
+  "median_retention": 1.368,
   "metodo": 2,
   "name": "Starlight Highway",
-  "pct_above_price": 1.0,
-  "sold_out": 5,
-  "updated_at": "2026-11-11T17:55:06Z",
-  "with_resale": 2
+  "pct_above_price": 0.667,
+  "sold_out": 4,
+  "updated_at": "2026-12-02T05:50:22Z",
+  "with_resale": 3
  },
  "899761216": {
   "items_seen": 27,
@@ -1236,7 +1246,7 @@
   "name": "DarkBrace",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-11-22T02:16:10Z",
+  "updated_at": "2026-12-02T05:50:22Z",
   "with_resale": 0
  },
  "935271721": {
