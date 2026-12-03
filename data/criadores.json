@@ -121,13 +121,13 @@
  },
  "11544182": {
   "items_seen": 36,
-  "median_retention": 3.421,
+  "median_retention": 3.684,
   "metodo": 2,
   "name": "Hastyy UGC",
-  "pct_above_price": 0.947,
-  "sold_out": 20,
-  "updated_at": "2026-11-24T17:51:14Z",
-  "with_resale": 19
+  "pct_above_price": 0.944,
+  "sold_out": 21,
+  "updated_at": "2026-12-03T07:32:31Z",
+  "with_resale": 18
  },
  "12034553": {
   "items_seen": 51,
@@ -446,7 +446,7 @@
   "name": "LOCOXSMAX",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-11-26T00:25:08Z",
+  "updated_at": "2026-12-03T07:32:31Z",
   "with_resale": 0
  },
  "293703": {
