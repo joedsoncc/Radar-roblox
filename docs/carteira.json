@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T07:32:31Z",
+ "generated_at": "2026-12-04T06:50:54Z",
  "status_note": "",
  "totals": {
   "cost": 837,
@@ -38,8 +38,8 @@
    "is_off_sale": false,
    "rap": 372.0,
    "volume_7d": 0,
-   "resale_avg_low": 1821.11,
-   "resale_avg_n": 9,
+   "resale_avg_low": 1673.0,
+   "resale_avg_n": 10,
    "sale_ref": 372.0,
    "sale_ref_source": "rap",
    "value_now": 372,
@@ -51,7 +51,7 @@
    "change_7d": null,
    "change_30d": -0.0746,
    "trend": "sem dados",
-   "days_held": 46,
+   "days_held": 47,
    "janela_venda": {
     "status": "a_venda",
     "esgotou_em": null,
@@ -1223,6 +1223,12 @@
       372.0,
       1821.11,
       70
+     ],
+     [
+      "2026-12-04T06:50:54Z",
+      372.0,
+      1673.0,
+      70
      ]
     ]
    }
@@ -1247,10 +1253,10 @@
    "avg_paid": 59,
    "units_remaining": 0,
    "total_quantity": 500,
-   "is_off_sale": false,
+   "is_off_sale": true,
    "rap": 105.0,
-   "volume_7d": 7,
-   "resale_avg_low": 313.4,
+   "volume_7d": 6,
+   "resale_avg_low": 313.2,
    "resale_avg_n": 10,
    "sale_ref": 105.0,
    "sale_ref_source": "rap",
@@ -1261,14 +1267,14 @@
    "breakeven_rap": 118,
    "retention": 1.6154,
    "change_7d": 0.0,
-   "change_30d": 0.0077,
+   "change_30d": 0.0154,
    "trend": "estável",
-   "days_held": 43,
+   "days_held": 44,
    "janela_venda": {
     "status": "agora",
     "esgotou_em": "2026-11-07",
-    "dias_desde_esgote": 25,
-    "texto": "Na janela de venda: esgotou há 25 dias (melhor entre o dia 15 e o 60)."
+    "dias_desde_esgote": 26,
+    "texto": "Na janela de venda: esgotou há 26 dias (melhor entre o dia 15 e o 60)."
    },
    "series": {
     "chart": [
@@ -1856,6 +1862,11 @@
       "2026-12-02",
       132,
       2
+     ],
+     [
+      "2026-12-03",
+      135,
+      1
      ]
     ],
     "tracked": [
@@ -2667,6 +2678,12 @@
       "2026-12-03T07:32:31Z",
       105.0,
       313.4,
+      0
+     ],
+     [
+      "2026-12-04T06:50:54Z",
+      105.0,
+      313.2,
       0
      ]
     ]

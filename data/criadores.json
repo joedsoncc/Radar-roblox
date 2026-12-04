@@ -181,13 +181,13 @@
  },
  "12648705": {
   "items_seen": 10,
-  "median_retention": 0.205,
+  "median_retention": 0.202,
   "metodo": 2,
   "name": "[AT] Alpine UGC",
   "pct_above_price": 0.0,
   "sold_out": 6,
-  "updated_at": "2026-11-26T10:57:58Z",
-  "with_resale": 4
+  "updated_at": "2026-12-04T06:50:54Z",
+  "with_resale": 5
  },
  "127637803": {
   "items_seen": 3,
@@ -241,13 +241,13 @@
  },
  "14511880": {
   "items_seen": 60,
-  "median_retention": 2.515,
+  "median_retention": 1.455,
   "metodo": 2,
   "name": "Waffle's UGC",
   "pct_above_price": 1.0,
-  "sold_out": 17,
-  "updated_at": "2026-11-26T10:57:58Z",
-  "with_resale": 3
+  "sold_out": 16,
+  "updated_at": "2026-12-04T06:50:54Z",
+  "with_resale": 2
  },
  "146524767": {
   "items_seen": 16,
@@ -329,6 +329,16 @@
   "updated_at": "2026-11-27T16:43:44Z",
   "with_resale": 3
  },
+ "16917871": {
+  "items_seen": 60,
+  "median_retention": 3.105,
+  "metodo": 2,
+  "name": "Hatty's Heaven",
+  "pct_above_price": 0.938,
+  "sold_out": 50,
+  "updated_at": "2026-12-04T06:50:54Z",
+  "with_resale": 48
+ },
  "17082830": {
   "items_seen": 6,
   "median_retention": null,
@@ -408,6 +418,16 @@
   "sold_out": 11,
   "updated_at": "2026-11-17T02:57:16Z",
   "with_resale": 11
+ },
+ "253089984": {
+  "items_seen": 5,
+  "median_retention": null,
+  "metodo": 2,
+  "name": "Paradx",
+  "pct_above_price": null,
+  "sold_out": 0,
+  "updated_at": "2026-12-04T06:50:54Z",
+  "with_resale": 0
  },
  "259636409": {
   "items_seen": 16,
@@ -541,13 +561,13 @@
  },
  "33018615": {
   "items_seen": 60,
-  "median_retention": 2.172,
+  "median_retention": 2.479,
   "metodo": 2,
   "name": "Divine Messenger",
-  "pct_above_price": 0.78,
+  "pct_above_price": 0.881,
   "sold_out": 47,
-  "updated_at": "2026-11-26T10:57:58Z",
-  "with_resale": 41
+  "updated_at": "2026-12-04T06:50:54Z",
+  "with_resale": 42
  },
  "331": {
   "items_seen": 60,
@@ -659,6 +679,16 @@
   "updated_at": "2026-11-28T10:31:14Z",
   "with_resale": 10
  },
+ "34930122": {
+  "items_seen": 60,
+  "median_retention": null,
+  "metodo": 2,
+  "name": "RVO UGC",
+  "pct_above_price": null,
+  "sold_out": 0,
+  "updated_at": "2026-12-04T06:50:54Z",
+  "with_resale": 0
+ },
  "34981559": {
   "items_seen": 11,
   "median_retention": 3.147,
@@ -670,13 +700,13 @@
   "with_resale": 1
  },
  "34992609": {
-  "items_seen": 5,
+  "items_seen": 6,
   "median_retention": 0.633,
   "metodo": 2,
   "name": "Eclipsed Realm",
   "pct_above_price": 0.0,
-  "sold_out": 3,
-  "updated_at": "2026-11-26T10:57:58Z",
+  "sold_out": 4,
+  "updated_at": "2026-12-04T06:50:54Z",
   "with_resale": 1
  },
  "3519422403": {
@@ -721,13 +751,13 @@
  },
  "35462895": {
   "items_seen": 60,
-  "median_retention": 1.013,
+  "median_retention": 0.558,
   "metodo": 2,
   "name": "MFSC Ugc",
-  "pct_above_price": 0.5,
+  "pct_above_price": 0.4,
   "sold_out": 10,
-  "updated_at": "2026-11-22T09:55:27Z",
-  "with_resale": 8
+  "updated_at": "2026-12-04T06:50:54Z",
+  "with_resale": 10
  },
  "35488897": {
   "items_seen": 54,
@@ -751,12 +781,12 @@
  },
  "35519508": {
   "items_seen": 9,
-  "median_retention": 9.631,
+  "median_retention": 10.0,
   "metodo": 2,
   "name": "BearsPinks’",
   "pct_above_price": 1.0,
   "sold_out": 2,
-  "updated_at": "2026-11-26T10:57:58Z",
+  "updated_at": "2026-12-04T06:50:54Z",
   "with_resale": 1
  },
  "35641832": {
@@ -979,6 +1009,16 @@
   "updated_at": "2026-11-25T14:28:21Z",
   "with_resale": 0
  },
+ "603772606": {
+  "items_seen": 60,
+  "median_retention": 3.636,
+  "metodo": 2,
+  "name": "DRIP DROP UGC",
+  "pct_above_price": 0.818,
+  "sold_out": 20,
+  "updated_at": "2026-12-04T06:50:54Z",
+  "with_resale": 11
+ },
  "607850693": {
   "items_seen": 3,
   "median_retention": null,
@@ -1001,13 +1041,13 @@
  },
  "627873145": {
   "items_seen": 59,
-  "median_retention": 1.807,
+  "median_retention": 1.26,
   "metodo": 2,
   "name": "Devil’s UGC",
-  "pct_above_price": 0.8,
-  "sold_out": 7,
-  "updated_at": "2026-11-26T21:37:47Z",
-  "with_resale": 5
+  "pct_above_price": 0.667,
+  "sold_out": 8,
+  "updated_at": "2026-12-04T06:50:54Z",
+  "with_resale": 6
  },
  "6364071": {
   "items_seen": 60,
@@ -1090,14 +1130,14 @@
   "with_resale": 0
  },
  "743911162": {
-  "items_seen": 11,
-  "median_retention": null,
+  "items_seen": 19,
+  "median_retention": 0.006,
   "metodo": 2,
-  "name": "Valora UGC",
-  "pct_above_price": null,
-  "sold_out": 0,
-  "updated_at": "2026-10-27T01:30:05Z",
-  "with_resale": 0
+  "name": "Valora Limiteds",
+  "pct_above_price": 0.0,
+  "sold_out": 1,
+  "updated_at": "2026-12-04T06:50:54Z",
+  "with_resale": 1
  },
  "7551014": {
   "items_seen": 13,
@@ -1140,14 +1180,14 @@
   "with_resale": 5
  },
  "798077482": {
-  "items_seen": 60,
-  "median_retention": 3.937,
+  "items_seen": 30,
+  "median_retention": null,
   "metodo": 2,
   "name": "Digital Collectibles",
-  "pct_above_price": 1.0,
-  "sold_out": 6,
-  "updated_at": "2026-11-26T21:37:47Z",
-  "with_resale": 6
+  "pct_above_price": null,
+  "sold_out": 0,
+  "updated_at": "2026-12-04T06:50:54Z",
+  "with_resale": 0
  },
  "822949563": {
   "items_seen": 5,
