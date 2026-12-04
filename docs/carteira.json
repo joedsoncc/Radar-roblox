@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T06:50:54Z",
+ "generated_at": "2026-12-04T17:02:55Z",
  "status_note": "",
  "totals": {
   "cost": 837,
@@ -1229,6 +1229,12 @@
       372.0,
       1673.0,
       70
+     ],
+     [
+      "2026-12-04T17:02:55Z",
+      372.0,
+      1673.0,
+      70
      ]
     ]
    }
@@ -1253,10 +1259,10 @@
    "avg_paid": 59,
    "units_remaining": 0,
    "total_quantity": 500,
-   "is_off_sale": true,
+   "is_off_sale": false,
    "rap": 105.0,
    "volume_7d": 6,
-   "resale_avg_low": 313.2,
+   "resale_avg_low": 313.0,
    "resale_avg_n": 10,
    "sale_ref": 105.0,
    "sale_ref_source": "rap",
@@ -2684,6 +2690,12 @@
       "2026-12-04T06:50:54Z",
       105.0,
       313.2,
+      0
+     ],
+     [
+      "2026-12-04T17:02:55Z",
+      105.0,
+      313.0,
       0
      ]
     ]

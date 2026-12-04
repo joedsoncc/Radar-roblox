@@ -86,7 +86,7 @@
   "name": "moonsniper",
   "pct_above_price": 1.0,
   "sold_out": 5,
-  "updated_at": "2026-11-27T16:43:44Z",
+  "updated_at": "2026-12-04T17:02:55Z",
   "with_resale": 5
  },
  "109916308": {
@@ -251,13 +251,13 @@
  },
  "146524767": {
   "items_seen": 16,
-  "median_retention": 3.993,
+  "median_retention": 1.581,
   "metodo": 2,
   "name": "EAO Clothing",
-  "pct_above_price": 1.0,
+  "pct_above_price": 0.8,
   "sold_out": 7,
-  "updated_at": "2026-11-26T10:57:58Z",
-  "with_resale": 4
+  "updated_at": "2026-12-04T17:02:55Z",
+  "with_resale": 5
  },
  "14768857": {
   "items_seen": 10,
@@ -620,14 +620,14 @@
   "with_resale": 0
  },
  "34207904": {
-  "items_seen": 1,
-  "median_retention": null,
+  "items_seen": 2,
+  "median_retention": 7.692,
   "metodo": 2,
   "name": "scrugc",
-  "pct_above_price": null,
-  "sold_out": 0,
-  "updated_at": "2026-11-26T21:37:47Z",
-  "with_resale": 0
+  "pct_above_price": 1.0,
+  "sold_out": 1,
+  "updated_at": "2026-12-04T17:02:55Z",
+  "with_resale": 1
  },
  "34217928": {
   "items_seen": 60,
@@ -1171,13 +1171,13 @@
  },
  "79198172": {
   "items_seen": 10,
-  "median_retention": 3.987,
+  "median_retention": 4.4,
   "metodo": 2,
   "name": "Sinister UGC's Deluxe",
-  "pct_above_price": 1.0,
-  "sold_out": 5,
-  "updated_at": "2026-11-24T17:51:14Z",
-  "with_resale": 5
+  "pct_above_price": 0.833,
+  "sold_out": 6,
+  "updated_at": "2026-12-04T17:02:55Z",
+  "with_resale": 6
  },
  "798077482": {
   "items_seen": 30,
@@ -1270,13 +1270,13 @@
   "with_resale": 3
  },
  "899761216": {
-  "items_seen": 27,
-  "median_retention": 4.627,
+  "items_seen": 30,
+  "median_retention": 3.95,
   "metodo": 2,
   "name": "TrippyLabs",
   "pct_above_price": 1.0,
   "sold_out": 4,
-  "updated_at": "2026-11-26T10:57:58Z",
+  "updated_at": "2026-12-04T17:02:55Z",
   "with_resale": 4
  },
  "90171293": {
@@ -1310,14 +1310,14 @@
   "with_resale": 10
  },
  "938173656": {
-  "items_seen": 59,
-  "median_retention": 0.072,
+  "items_seen": 60,
+  "median_retention": 0.078,
   "metodo": 2,
   "name": "R&S UGCS",
   "pct_above_price": 0.0,
-  "sold_out": 6,
-  "updated_at": "2026-11-27T04:17:25Z",
-  "with_resale": 6
+  "sold_out": 5,
+  "updated_at": "2026-12-04T17:02:55Z",
+  "with_resale": 5
  },
  "953199792": {
   "items_seen": 60,
