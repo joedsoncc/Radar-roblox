@@ -671,12 +671,12 @@
  },
  "34864442": {
   "items_seen": 60,
-  "median_retention": 1.792,
+  "median_retention": 1.884,
   "metodo": 2,
   "name": "Aeteris Sanctuary | UGC Shop",
   "pct_above_price": 0.8,
-  "sold_out": 37,
-  "updated_at": "2026-11-28T10:31:14Z",
+  "sold_out": 38,
+  "updated_at": "2026-12-05T10:47:35Z",
   "with_resale": 10
  },
  "34930122": {
@@ -931,13 +931,13 @@
  },
  "458607355": {
   "items_seen": 60,
-  "median_retention": 0.169,
+  "median_retention": 1.548,
   "metodo": 2,
   "name": "Prime UGC!",
-  "pct_above_price": 0.0,
-  "sold_out": 1,
-  "updated_at": "2026-11-28T01:28:14Z",
-  "with_resale": 1
+  "pct_above_price": 0.5,
+  "sold_out": 2,
+  "updated_at": "2026-12-05T10:47:35Z",
+  "with_resale": 2
  },
  "476232654": {
   "items_seen": 8,
@@ -1216,7 +1216,7 @@
   "name": "Frostized",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-11-27T16:43:44Z",
+  "updated_at": "2026-12-05T10:47:35Z",
   "with_resale": 0
  },
  "823647416": {
