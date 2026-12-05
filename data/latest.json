@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T17:02:55Z",
+ "generated_at": "2026-12-05T01:00:18Z",
  "run_status": "partial",
- "status_note": "Coleta parcial: 0 falhas no histórico; outros erros: catálogo (atualizados recentemente): 429; catálogo (mais vendidos da semana): 429; detalhes do catálogo: 429; revenda: catálogo 429.",
- "snapshots_count": 13,
+ "status_note": "Coleta parcial: 0 falhas no histórico; outros erros: catálogo (favoritos da semana): 429; catálogo (mais vendidos da semana): 429; detalhes do catálogo: 429.",
+ "snapshots_count": 14,
  "disclaimer": "Não é recomendação financeira. Preços de itens virtuais variam muito. Lucro líquido = valor de venda × 0,5 − preço × 1,11; valor de venda = o mais baixo entre RAP e média dos 10 anúncios mais baratos. Só entram itens com lucro acima do corte.",
  "config": {
   "max_price": 500,
@@ -80,26 +80,26 @@
    "thumbnail": "https://tr.rbxcdn.com/180DAY-1b9e94a23adb2ccdd4cf7086be4aa841/150/150/Hat/Png/noFilter",
    "price": 95,
    "total_quantity": 3000,
-   "units_remaining": 17,
-   "pct_sold": 99.4,
+   "units_remaining": 10,
+   "pct_sold": 99.7,
    "rap": 95.0,
    "resale_avg_low": 178.9,
    "resale_avg_n": 10,
    "sale_ref": 580.78,
    "sale_ref_source": "historico_loja",
-   "volume_7d": 118,
-   "volume_30d": 918,
+   "volume_7d": 94,
+   "volume_30d": 893,
    "last_chart_price": 95,
    "last_chart_date": "2026-12-03",
-   "chart_median_14d": 95,
+   "chart_median_14d": 95.0,
    "rap_consistent": true,
    "cost": 105.45,
    "net_profit": 184.94,
    "net_margin": 1.7538,
-   "velocity_per_hour": 0.784,
+   "velocity_per_hour": 0.826,
    "velocity_note": null,
-   "eta_hours": 21.7,
-   "score": 74,
+   "eta_hours": 12.1,
+   "score": 73,
    "class": "OBSERVAR",
    "reasons": [
     "Cumpre os critérios de compra, mas o nome lembra um item clássico (valk): a Roblox remove cópias e reembolsa só o preço pago.",
@@ -256,5 +256,5 @@
    "hold_days": 30
   }
  ],
- "descartados": 44
+ "descartados": 72
 }

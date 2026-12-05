@@ -146,7 +146,7 @@
   "name": "JauntyArtStudioUGC",
   "pct_above_price": 1.0,
   "sold_out": 1,
-  "updated_at": "2026-11-26T10:57:58Z",
+  "updated_at": "2026-12-05T01:00:18Z",
   "with_resale": 1
  },
  "121551003": {
@@ -266,7 +266,7 @@
   "name": "Something Simulators",
   "pct_above_price": 1.0,
   "sold_out": 7,
-  "updated_at": "2026-11-27T16:43:44Z",
+  "updated_at": "2026-12-05T01:00:18Z",
   "with_resale": 7
  },
  "15757277": {
@@ -321,13 +321,13 @@
  },
  "16898640": {
   "items_seen": 60,
-  "median_retention": 6.053,
+  "median_retention": 13.547,
   "metodo": 2,
   "name": "Prince Accessories",
   "pct_above_price": 1.0,
   "sold_out": 34,
-  "updated_at": "2026-11-27T16:43:44Z",
-  "with_resale": 3
+  "updated_at": "2026-12-05T01:00:18Z",
+  "with_resale": 2
  },
  "16917871": {
   "items_seen": 60,
@@ -571,13 +571,13 @@
  },
  "331": {
   "items_seen": 60,
-  "median_retention": 2.225,
+  "median_retention": 2.212,
   "metodo": 2,
   "name": "Kings",
-  "pct_above_price": 0.923,
+  "pct_above_price": 0.925,
   "sold_out": 42,
-  "updated_at": "2026-11-26T10:57:58Z",
-  "with_resale": 39
+  "updated_at": "2026-12-05T01:00:18Z",
+  "with_resale": 40
  },
  "33137717": {
   "items_seen": 60,
@@ -799,6 +799,16 @@
   "updated_at": "2026-11-22T17:52:04Z",
   "with_resale": 27
  },
+ "35649866": {
+  "items_seen": 60,
+  "median_retention": null,
+  "metodo": 2,
+  "name": "Lazer's UGC",
+  "pct_above_price": null,
+  "sold_out": 24,
+  "updated_at": "2026-12-05T01:00:18Z",
+  "with_resale": 0
+ },
  "35700806": {
   "items_seen": 60,
   "median_retention": 6.166,
@@ -859,6 +869,16 @@
   "updated_at": "2026-10-19T23:44:59Z",
   "with_resale": 17
  },
+ "370229060": {
+  "items_seen": 25,
+  "median_retention": 5.455,
+  "metodo": 2,
+  "name": "Imperial Market",
+  "pct_above_price": 1.0,
+  "sold_out": 1,
+  "updated_at": "2026-12-05T01:00:18Z",
+  "with_resale": 1
+ },
  "370302186": {
   "items_seen": 60,
   "median_retention": 2.406,
@@ -906,7 +926,7 @@
   "name": "-The Last Summer-",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-11-27T16:43:44Z",
+  "updated_at": "2026-12-05T01:00:18Z",
   "with_resale": 0
  },
  "458607355": {
