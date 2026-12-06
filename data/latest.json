@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-05T20:34:19Z",
+ "generated_at": "2026-12-06T03:16:53Z",
  "run_status": "partial",
- "status_note": "Coleta parcial: 0 falhas no histórico; outros erros: catálogo (favoritos da semana): 429; catálogo (mais vendidos da semana): 429; detalhes do catálogo: 429.",
+ "status_note": "Coleta parcial: 0 falhas no histórico; outros erros: catálogo (atualizados recentemente): 429; catálogo (mais vendidos da semana): 429; detalhes do catálogo: 429.",
  "snapshots_count": 13,
  "disclaimer": "Não é recomendação financeira. Preços de itens virtuais variam muito. Lucro líquido = valor de venda × 0,5 − preço × 1,11; valor de venda = o mais baixo entre RAP e média dos 10 anúncios mais baratos. Só entram itens com lucro acima do corte.",
  "config": {
@@ -80,35 +80,37 @@
    "thumbnail": "https://tr.rbxcdn.com/180DAY-fd110d2d713795ebf56c1a998a2b93fe/150/150/BackAccessory/Png/noFilter",
    "price": 140,
    "total_quantity": 3000,
-   "units_remaining": 83,
-   "pct_sold": 97.2,
+   "units_remaining": 54,
+   "pct_sold": 98.2,
    "rap": 140.0,
    "resale_avg_low": 326.5,
    "resale_avg_n": 10,
    "sale_ref": 1576.04,
    "sale_ref_source": "historico_loja",
-   "volume_7d": 481,
-   "volume_30d": 1984,
+   "volume_7d": 528,
+   "volume_30d": 2063,
    "last_chart_price": 140,
-   "last_chart_date": "2026-12-04",
+   "last_chart_date": "2026-12-05",
    "chart_median_14d": 140,
    "rap_consistent": true,
    "cost": 155.4,
    "net_profit": 632.62,
    "net_margin": 4.0709,
-   "velocity_per_hour": null,
-   "velocity_note": "poucos snapshots",
-   "eta_hours": null,
-   "score": 76,
-   "class": "OBSERVAR",
+   "velocity_per_hour": 4.322,
+   "velocity_note": null,
+   "eta_hours": 12.5,
+   "score": 94,
+   "class": "COMPRAR-AGORA",
    "reasons": [
-    "Margem líquida +407%.",
-    "Velocidade de venda não medida (poucos snapshots).",
+    "Margem líquida +407% (lucro ≈ 633 Robux, base: Projeção pela loja (1576 = preço × 11.15)) com RAP coerente com o gráfico.",
+    "Liquidez: 528 vendas em 7 dias. Esgota em ~12 h.",
     "Loja com bom histórico: 100% dos limiteds dela revendem acima do preço (mediana 11.15x, 4 itens).",
     "Lucro calculado no fim da trava de 30 dias: valor de hoje × 1.01 (mudança mediana do preço em 30 dias nos itens já esgotados)."
    ],
    "invalidators": [
-    "Cumprir todos os critérios de compra o promoveria; RAP caindo o rebaixaria para EVITAR."
+    "RAP ou média dos anúncios cair abaixo de 404 (margem < 30%).",
+    "Último preço do gráfico cair abaixo de metade do RAP.",
+    "Venda parar (estoque sem mudar entre snapshots) ou trava de 30 dias impedir a revenda a tempo."
    ],
    "data_quality": "rap_primario",
    "creator_track": {
@@ -125,10 +127,6 @@
    "change_7d": 0.0,
    "trend": "estável",
    "spark": [
-    [
-     "2026-11-05",
-     140
-    ],
     [
      "2026-11-06",
      140
@@ -244,6 +242,10 @@
     [
      "2026-12-04",
      140
+    ],
+    [
+     "2026-12-05",
+     140
     ]
    ],
    "tipo": "loja",
@@ -253,125 +255,7 @@
    "price_raised_from": null,
    "break_even": 311,
    "hold_days": 30
-  },
-  {
-   "asset_id": 91360870822331,
-   "name": "✦ Blue Luminous Star Crown ✦",
-   "creator_name": "Sinister UGC's Deluxe",
-   "creator_verified": false,
-   "category": "hat",
-   "url": "https://www.roblox.com/catalog/91360870822331",
-   "thumbnail": "https://tr.rbxcdn.com/180DAY-310e8f27be684fed78bd91da81d6ce6b/150/150/Hat/Png/noFilter",
-   "price": 500,
-   "total_quantity": 100,
-   "units_remaining": 55,
-   "pct_sold": 45.0,
-   "rap": 500.0,
-   "resale_avg_low": null,
-   "resale_avg_n": 0,
-   "sale_ref": 2222.0,
-   "sale_ref_source": "historico_loja",
-   "volume_7d": 11,
-   "volume_30d": 40,
-   "last_chart_price": 500,
-   "last_chart_date": "2026-12-04",
-   "chart_median_14d": 500.0,
-   "rap_consistent": true,
-   "cost": 555.0,
-   "net_profit": 556.0,
-   "net_margin": 1.0018,
-   "velocity_per_hour": 0.256,
-   "velocity_note": null,
-   "eta_hours": 214.8,
-   "score": 54,
-   "class": "OBSERVAR",
-   "reasons": [
-    "Margem líquida +100%.",
-    "Volume 7d 11 abaixo de 50.",
-    "Esgota devagar (~9.0 d).",
-    "Loja com bom histórico: 83% dos limiteds dela revendem acima do preço (mediana 4.40x, 6 itens).",
-    "Lucro calculado no fim da trava de 30 dias: valor de hoje × 1.01 (mudança mediana do preço em 30 dias nos itens já esgotados).",
-    "Estoque minúsculo (100 un.): itens assim quase não têm revenda."
-   ],
-   "invalidators": [
-    "Cumprir todos os critérios de compra o promoveria; RAP caindo o rebaixaria para EVITAR."
-   ],
-   "data_quality": "rap_primario",
-   "creator_track": {
-    "items_seen": 10,
-    "median_retention": 4.4,
-    "metodo": 2,
-    "name": "Sinister UGC's Deluxe",
-    "pct_above_price": 0.833,
-    "sold_out": 6,
-    "updated_at": "2026-12-04T17:02:55Z",
-    "with_resale": 6
-   },
-   "retention": 1.0,
-   "change_7d": 0.0,
-   "trend": "estável",
-   "spark": [
-    [
-     "2026-11-09",
-     500
-    ],
-    [
-     "2026-11-10",
-     500
-    ],
-    [
-     "2026-11-11",
-     500
-    ],
-    [
-     "2026-11-12",
-     500
-    ],
-    [
-     "2026-11-13",
-     500
-    ],
-    [
-     "2026-11-15",
-     500
-    ],
-    [
-     "2026-11-16",
-     500
-    ],
-    [
-     "2026-11-25",
-     500
-    ],
-    [
-     "2026-11-26",
-     500
-    ],
-    [
-     "2026-11-27",
-     500
-    ],
-    [
-     "2026-12-02",
-     500
-    ],
-    [
-     "2026-12-03",
-     500
-    ],
-    [
-     "2026-12-04",
-     500
-    ]
-   ],
-   "tipo": "loja",
-   "fator_trava": 1.01,
-   "rap_primary": true,
-   "copy_risk": null,
-   "price_raised_from": null,
-   "break_even": 1110,
-   "hold_days": 30
   }
  ],
- "descartados": 60
+ "descartados": 45
 }

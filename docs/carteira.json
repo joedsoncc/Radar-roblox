@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T20:34:19Z",
+ "generated_at": "2026-12-06T03:16:53Z",
  "status_note": "",
  "totals": {
   "cost": 837,
@@ -38,7 +38,7 @@
    "is_off_sale": false,
    "rap": 372.0,
    "volume_7d": 0,
-   "resale_avg_low": 1673.0,
+   "resale_avg_low": 772.9,
    "resale_avg_n": 10,
    "sale_ref": 372.0,
    "sale_ref_source": "rap",
@@ -51,7 +51,7 @@
    "change_7d": null,
    "change_30d": null,
    "trend": "sem dados",
-   "days_held": 48,
+   "days_held": 49,
    "janela_venda": {
     "status": "a_venda",
     "esgotou_em": null,
@@ -60,11 +60,6 @@
    },
    "series": {
     "chart": [
-     [
-      "2026-06-08",
-      250,
-      1
-     ],
      [
       "2026-06-09",
       300,
@@ -1253,6 +1248,12 @@
       372.0,
       1673.0,
       70
+     ],
+     [
+      "2026-12-06T03:16:53Z",
+      372.0,
+      772.9,
+      70
      ]
     ]
    }
@@ -1279,7 +1280,7 @@
    "total_quantity": 500,
    "is_off_sale": false,
    "rap": 107.0,
-   "volume_7d": 6,
+   "volume_7d": 5,
    "resale_avg_low": 323.6,
    "resale_avg_n": 10,
    "sale_ref": 107.0,
@@ -1290,15 +1291,15 @@
    "pnl_pct": -0.0932,
    "breakeven_rap": 118,
    "retention": 1.6462,
-   "change_7d": 0.0233,
-   "change_30d": 0.0462,
+   "change_7d": 0.0312,
+   "change_30d": 0.0769,
    "trend": "estável",
-   "days_held": 45,
+   "days_held": 46,
    "janela_venda": {
     "status": "agora",
     "esgotou_em": "2026-11-07",
-    "dias_desde_esgote": 27,
-    "texto": "Na janela de venda: esgotou há 27 dias (melhor entre o dia 15 e o 60)."
+    "dias_desde_esgote": 28,
+    "texto": "Na janela de venda: esgotou há 28 dias (melhor entre o dia 15 e o 60)."
    },
    "series": {
     "chart": [
@@ -2735,6 +2736,12 @@
      ],
      [
       "2026-12-05T20:34:19Z",
+      107.0,
+      323.6,
+      0
+     ],
+     [
+      "2026-12-06T03:16:53Z",
       107.0,
       323.6,
       0
