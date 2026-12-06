@@ -140,3 +140,4 @@
 {"ts": "2026-12-05T20:34:19Z", "price": 65, "units_remaining": 0, "total_quantity": 500, "rap": 107.0, "lowest_resale": 100, "resale_avg_low": 323.6, "volume_7d": 6, "is_off_sale": false}
 {"ts": "2026-12-06T03:16:53Z", "price": 65, "units_remaining": 0, "total_quantity": 500, "rap": 107.0, "lowest_resale": 100, "resale_avg_low": 323.6, "volume_7d": 5, "is_off_sale": false}
 {"ts": "2026-12-06T13:35:02Z", "price": 65, "units_remaining": 0, "total_quantity": 500, "rap": 107.0, "lowest_resale": 100, "resale_avg_low": 286.2, "volume_7d": 5, "is_off_sale": false}
+{"ts": "2026-12-06T21:54:28Z", "price": 65, "units_remaining": 0, "total_quantity": 500, "rap": 107.0, "lowest_resale": 125, "resale_avg_low": 326.1, "volume_7d": 5, "is_off_sale": false}

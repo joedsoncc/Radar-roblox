@@ -311,12 +311,12 @@
  },
  "16771483": {
   "items_seen": 33,
-  "median_retention": 3.132,
+  "median_retention": 3.389,
   "metodo": 2,
   "name": "Judgmental",
   "pct_above_price": 1.0,
   "sold_out": 3,
-  "updated_at": "2026-11-29T20:35:52Z",
+  "updated_at": "2026-12-06T21:54:28Z",
   "with_resale": 2
  },
  "16898640": {
@@ -431,13 +431,13 @@
  },
  "259636409": {
   "items_seen": 16,
-  "median_retention": 11.146,
+  "median_retention": 8.046,
   "metodo": 2,
   "name": "The Trending UGC",
   "pct_above_price": 1.0,
-  "sold_out": 4,
-  "updated_at": "2026-11-29T20:35:52Z",
-  "with_resale": 4
+  "sold_out": 6,
+  "updated_at": "2026-12-06T21:54:28Z",
+  "with_resale": 6
  },
  "2664667": {
   "items_seen": 2,
@@ -1020,13 +1020,13 @@
   "with_resale": 0
  },
  "57366289": {
-  "items_seen": 17,
+  "items_seen": 16,
   "median_retention": null,
   "metodo": 2,
   "name": "Leon's Imaginary",
   "pct_above_price": null,
   "sold_out": 10,
-  "updated_at": "2026-11-29T20:35:52Z",
+  "updated_at": "2026-12-06T21:54:28Z",
   "with_resale": 0
  },
  "596740472": {
@@ -1121,13 +1121,13 @@
  },
  "724147": {
   "items_seen": 60,
-  "median_retention": 4.0,
+  "median_retention": 3.047,
   "metodo": 2,
   "name": "UGC.Studios",
-  "pct_above_price": 0.667,
-  "sold_out": 8,
-  "updated_at": "2026-11-29T20:35:52Z",
-  "with_resale": 3
+  "pct_above_price": 0.75,
+  "sold_out": 9,
+  "updated_at": "2026-12-06T21:54:28Z",
+  "with_resale": 4
  },
  "73311322": {
   "items_seen": 1,
@@ -1366,7 +1366,7 @@
   "name": "Collin UGC",
   "pct_above_price": null,
   "sold_out": 14,
-  "updated_at": "2026-11-29T20:35:52Z",
+  "updated_at": "2026-12-06T21:54:28Z",
   "with_resale": 0
  },
  "981612471": {
@@ -1380,13 +1380,13 @@
   "with_resale": 7
  },
  "982613282": {
-  "items_seen": 51,
-  "median_retention": 1.911,
+  "items_seen": 52,
+  "median_retention": 2.0,
   "metodo": 2,
   "name": "Sinister UGC's Plus",
-  "pct_above_price": 0.7,
-  "sold_out": 15,
-  "updated_at": "2026-11-29T20:35:52Z",
-  "with_resale": 10
+  "pct_above_price": 0.636,
+  "sold_out": 14,
+  "updated_at": "2026-12-06T21:54:28Z",
+  "with_resale": 11
  }
 }
