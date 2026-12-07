@@ -481,13 +481,13 @@
  },
  "293970007": {
   "items_seen": 32,
-  "median_retention": 3.011,
+  "median_retention": 3.147,
   "metodo": 2,
   "name": "TOP UGC!",
   "pct_above_price": 1.0,
-  "sold_out": 8,
-  "updated_at": "2026-11-22T23:38:09Z",
-  "with_resale": 4
+  "sold_out": 9,
+  "updated_at": "2026-12-07T15:29:40Z",
+  "with_resale": 5
  },
  "3186444": {
   "items_seen": 42,
@@ -658,6 +658,16 @@
   "sold_out": 3,
   "updated_at": "2026-11-21T03:14:44Z",
   "with_resale": 2
+ },
+ "34624977": {
+  "items_seen": 6,
+  "median_retention": null,
+  "metodo": 2,
+  "name": "Cornlit's UGC",
+  "pct_above_price": null,
+  "sold_out": 0,
+  "updated_at": "2026-12-07T15:29:40Z",
+  "with_resale": 0
  },
  "34718691": {
   "items_seen": 60,
@@ -969,6 +979,16 @@
   "updated_at": "2026-11-26T21:37:47Z",
   "with_resale": 8
  },
+ "5086494": {
+  "items_seen": 1,
+  "median_retention": null,
+  "metodo": 2,
+  "name": "Aims UGC",
+  "pct_above_price": null,
+  "sold_out": 0,
+  "updated_at": "2026-12-07T15:29:40Z",
+  "with_resale": 0
+ },
  "5094460": {
   "items_seen": 57,
   "median_retention": 0.744,
@@ -1170,14 +1190,14 @@
   "with_resale": 1
  },
  "7551014": {
-  "items_seen": 13,
-  "median_retention": 7.3,
+  "items_seen": 18,
+  "median_retention": 2.458,
   "metodo": 2,
   "name": "ExesTiX",
   "pct_above_price": 1.0,
-  "sold_out": 4,
-  "updated_at": "2026-11-11T17:55:06Z",
-  "with_resale": 2
+  "sold_out": 8,
+  "updated_at": "2026-12-07T15:29:40Z",
+  "with_resale": 5
  },
  "785354735": {
   "items_seen": 42,
