@@ -91,13 +91,13 @@
  },
  "109916308": {
   "items_seen": 11,
-  "median_retention": 1.539,
+  "median_retention": 2.177,
   "metodo": 2,
   "name": "/untamable",
-  "pct_above_price": 1.0,
-  "sold_out": 3,
-  "updated_at": "2026-10-27T07:55:53Z",
-  "with_resale": 3
+  "pct_above_price": 0.75,
+  "sold_out": 4,
+  "updated_at": "2026-12-08T18:35:56Z",
+  "with_resale": 4
  },
  "1105078558": {
   "items_seen": 52,
@@ -1006,7 +1006,7 @@
   "name": "RBX x Prax",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-12-01T06:56:01Z",
+  "updated_at": "2026-12-08T18:35:56Z",
   "with_resale": 0
  },
  "563111808": {
