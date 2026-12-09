@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T18:35:56Z",
+ "generated_at": "2026-12-09T04:49:37Z",
  "run_status": "partial",
- "status_note": "Coleta parcial: 0 falhas no histórico; outros erros: catálogo (atualizados recentemente): 429; catálogo (mais vendidos da semana): 429; detalhes do catálogo: 429.",
- "snapshots_count": 14,
+ "status_note": "Coleta parcial: 0 falhas no histórico; outros erros: catálogo (atualizados recentemente): 429; catálogo (favoritos da semana): 429; detalhes do catálogo: 429.",
+ "snapshots_count": 15,
  "disclaimer": "Não é recomendação financeira. Preços de itens virtuais variam muito. Lucro líquido = valor de venda × 0,5 − preço × 1,11; valor de venda = o mais baixo entre RAP e média dos 10 anúncios mais baratos. Só entram itens com lucro acima do corte.",
  "config": {
   "max_price": 500,
@@ -80,31 +80,31 @@
    "thumbnail": "https://tr.rbxcdn.com/180DAY-30fcd51bdf5cace9c26649345e12c624/150/150/Hat/Png/noFilter",
    "price": 500,
    "total_quantity": 75,
-   "units_remaining": 37,
-   "pct_sold": 50.7,
+   "units_remaining": 34,
+   "pct_sold": 54.7,
    "rap": 500.0,
    "resale_avg_low": null,
    "resale_avg_n": 0,
    "sale_ref": 5924.15,
    "sale_ref_source": "historico_loja",
-   "volume_7d": 22,
-   "volume_30d": 37,
+   "volume_7d": 20,
+   "volume_30d": 40,
    "last_chart_price": 500,
-   "last_chart_date": "2026-12-07",
-   "chart_median_14d": 500.0,
+   "last_chart_date": "2026-12-08",
+   "chart_median_14d": 500,
    "rap_consistent": true,
    "cost": 555.0,
    "net_profit": 2407.07,
    "net_margin": 4.3371,
-   "velocity_per_hour": 0.0,
-   "velocity_note": "vendas insuficientes para medir",
-   "eta_hours": null,
-   "score": 54,
+   "velocity_per_hour": 0.168,
+   "velocity_note": null,
+   "eta_hours": 202.4,
+   "score": 59,
    "class": "OBSERVAR",
    "reasons": [
     "Margem líquida +434%.",
-    "Volume 7d 22 abaixo de 50.",
-    "Vendas pararam ou estão lentas demais (vendas insuficientes para medir).",
+    "Volume 7d 20 abaixo de 50.",
+    "Esgota devagar (~8.4 d).",
     "Loja com bom histórico: 100% dos limiteds dela revendem acima do preço (mediana 11.73x, 4 itens).",
     "Lucro calculado no fim da trava de 30 dias: valor de hoje × 1.01 (mudança mediana do preço em 30 dias nos itens já esgotados).",
     "Estoque minúsculo (75 un.): itens assim quase não têm revenda."
@@ -166,6 +166,10 @@
     [
      "2026-12-07",
      500
+    ],
+    [
+     "2026-12-08",
+     500
     ]
    ],
    "tipo": "loja",
@@ -177,5 +181,5 @@
    "hold_days": 30
   }
  ],
- "descartados": 35
+ "descartados": 44
 }

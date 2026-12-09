@@ -1199,6 +1199,16 @@
   "updated_at": "2026-12-07T15:29:40Z",
   "with_resale": 5
  },
+ "772425432": {
+  "items_seen": 17,
+  "median_retention": 0.037,
+  "metodo": 2,
+  "name": "！",
+  "pct_above_price": 0.0,
+  "sold_out": 1,
+  "updated_at": "2026-12-09T04:49:37Z",
+  "with_resale": 1
+ },
  "785354735": {
   "items_seen": 42,
   "median_retention": 0.142,
@@ -1318,6 +1328,16 @@
   "sold_out": 4,
   "updated_at": "2026-12-02T05:50:22Z",
   "with_resale": 3
+ },
+ "893735465": {
+  "items_seen": 38,
+  "median_retention": 7.603,
+  "metodo": 2,
+  "name": "WOLF STORE T",
+  "pct_above_price": 1.0,
+  "sold_out": 27,
+  "updated_at": "2026-12-09T04:49:37Z",
+  "with_resale": 20
  },
  "899761216": {
   "items_seen": 30,
