@@ -209,6 +209,16 @@
   "updated_at": "2026-11-18T07:34:42Z",
   "with_resale": 4
  },
+ "133101449": {
+  "items_seen": 45,
+  "median_retention": null,
+  "metodo": 2,
+  "name": "LARP COMMUNITYs",
+  "pct_above_price": null,
+  "sold_out": 5,
+  "updated_at": "2026-12-09T21:09:07Z",
+  "with_resale": 0
+ },
  "13629291": {
   "items_seen": 60,
   "median_retention": 11.731,
@@ -340,14 +350,14 @@
   "with_resale": 48
  },
  "17082830": {
-  "items_seen": 6,
-  "median_retention": null,
+  "items_seen": 7,
+  "median_retention": 2.425,
   "metodo": 2,
   "name": "CEO Productions",
-  "pct_above_price": null,
-  "sold_out": 0,
-  "updated_at": "2026-11-07T08:50:20Z",
-  "with_resale": 0
+  "pct_above_price": 1.0,
+  "sold_out": 1,
+  "updated_at": "2026-12-09T21:09:07Z",
+  "with_resale": 1
  },
  "17164504": {
   "items_seen": 1,
@@ -504,10 +514,10 @@
   "median_retention": 1.368,
   "metodo": 2,
   "name": "Lynn's Home",
-  "pct_above_price": 0.5,
-  "sold_out": 2,
-  "updated_at": "2026-10-18T02:39:39Z",
-  "with_resale": 2
+  "pct_above_price": 0.75,
+  "sold_out": 4,
+  "updated_at": "2026-12-09T21:09:07Z",
+  "with_resale": 4
  },
  "32548392": {
   "items_seen": 23,
@@ -916,7 +926,7 @@
   "name": "Mimii UCG Crown’s",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-12-02T05:50:22Z",
+  "updated_at": "2026-12-09T21:09:07Z",
   "with_resale": 0
  },
  "41177539": {
@@ -1428,5 +1438,15 @@
   "sold_out": 14,
   "updated_at": "2026-12-06T21:54:28Z",
   "with_resale": 11
+ },
+ "99549393": {
+  "items_seen": 4,
+  "median_retention": 1.4,
+  "metodo": 2,
+  "name": "The Family Game Developers",
+  "pct_above_price": 1.0,
+  "sold_out": 1,
+  "updated_at": "2026-12-09T21:09:07Z",
+  "with_resale": 1
  }
 }
