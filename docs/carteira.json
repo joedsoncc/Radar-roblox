@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T21:09:07Z",
+ "generated_at": "2026-12-10T10:26:49Z",
  "status_note": "",
  "totals": {
   "cost": 837,
@@ -51,7 +51,7 @@
    "change_7d": null,
    "change_30d": null,
    "trend": "sem dados",
-   "days_held": 52,
+   "days_held": 53,
    "janela_venda": {
     "status": "a_venda",
     "esgotou_em": null,
@@ -1297,6 +1297,12 @@
       372.0,
       656.9,
       70
+     ],
+     [
+      "2026-12-10T10:26:49Z",
+      372.0,
+      656.9,
+      70
      ]
     ]
    }
@@ -1323,9 +1329,9 @@
    "total_quantity": 500,
    "is_off_sale": false,
    "rap": 108.0,
-   "volume_7d": 4,
-   "resale_avg_low": 288.6,
-   "resale_avg_n": 10,
+   "volume_7d": 3,
+   "resale_avg_low": 124,
+   "resale_avg_n": 1,
    "sale_ref": 108.0,
    "sale_ref_source": "rap",
    "value_now": 54,
@@ -1334,15 +1340,15 @@
    "pnl_pct": -0.0847,
    "breakeven_rap": 118,
    "retention": 1.6615,
-   "change_7d": -0.0078,
-   "change_30d": 0.3692,
+   "change_7d": -0.0388,
+   "change_30d": 0.5385,
    "trend": "estável",
-   "days_held": 49,
+   "days_held": 50,
    "janela_venda": {
     "status": "agora",
     "esgotou_em": "2026-11-07",
-    "dias_desde_esgote": 31,
-    "texto": "Na janela de venda: esgotou há 31 dias (melhor entre o dia 15 e o 60)."
+    "dias_desde_esgote": 32,
+    "texto": "Na janela de venda: esgotou há 32 dias (melhor entre o dia 15 e o 60)."
    },
    "series": {
     "chart": [
@@ -2845,6 +2851,12 @@
       "2026-12-09T21:09:07Z",
       108.0,
       288.6,
+      0
+     ],
+     [
+      "2026-12-10T10:26:49Z",
+      108.0,
+      null,
       0
      ]
     ]
