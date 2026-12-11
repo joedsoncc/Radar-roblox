@@ -80,14 +80,14 @@
   "with_resale": 0
  },
  "10954724": {
-  "items_seen": 19,
-  "median_retention": 3.895,
+  "items_seen": 18,
+  "median_retention": 2.783,
   "metodo": 2,
   "name": "moonsniper",
-  "pct_above_price": 1.0,
-  "sold_out": 5,
-  "updated_at": "2026-12-04T17:02:55Z",
-  "with_resale": 5
+  "pct_above_price": 0.75,
+  "sold_out": 4,
+  "updated_at": "2026-12-11T23:37:41Z",
+  "with_resale": 4
  },
  "109916308": {
   "items_seen": 11,
@@ -251,13 +251,13 @@
  },
  "14511880": {
   "items_seen": 60,
-  "median_retention": 1.455,
+  "median_retention": 1.303,
   "metodo": 2,
   "name": "Waffle's UGC",
   "pct_above_price": 1.0,
-  "sold_out": 16,
-  "updated_at": "2026-12-04T06:50:54Z",
-  "with_resale": 2
+  "sold_out": 19,
+  "updated_at": "2026-12-11T23:37:41Z",
+  "with_resale": 3
  },
  "146524767": {
   "items_seen": 16,
@@ -726,7 +726,7 @@
   "name": "Eclipsed Realm",
   "pct_above_price": 0.0,
   "sold_out": 4,
-  "updated_at": "2026-12-04T06:50:54Z",
+  "updated_at": "2026-12-11T23:37:41Z",
   "with_resale": 1
  },
  "35062284": {
@@ -801,13 +801,13 @@
  },
  "35462895": {
   "items_seen": 60,
-  "median_retention": 0.558,
+  "median_retention": 0.769,
   "metodo": 2,
   "name": "MFSC Ugc",
-  "pct_above_price": 0.4,
-  "sold_out": 10,
-  "updated_at": "2026-12-04T06:50:54Z",
-  "with_resale": 10
+  "pct_above_price": 0.455,
+  "sold_out": 11,
+  "updated_at": "2026-12-11T23:37:41Z",
+  "with_resale": 11
  },
  "35488897": {
   "items_seen": 54,
@@ -831,12 +831,12 @@
  },
  "35519508": {
   "items_seen": 9,
-  "median_retention": 10.0,
+  "median_retention": 10.769,
   "metodo": 2,
   "name": "BearsPinks’",
   "pct_above_price": 1.0,
   "sold_out": 2,
-  "updated_at": "2026-12-04T06:50:54Z",
+  "updated_at": "2026-12-11T23:37:41Z",
   "with_resale": 1
  },
  "35641832": {
@@ -968,6 +968,16 @@
   "sold_out": 11,
   "updated_at": "2026-12-06T13:35:02Z",
   "with_resale": 10
+ },
+ "4251806": {
+  "items_seen": 60,
+  "median_retention": 0.796,
+  "metodo": 2,
+  "name": "Tomura UGC",
+  "pct_above_price": 0.0,
+  "sold_out": 1,
+  "updated_at": "2026-12-11T23:37:41Z",
+  "with_resale": 1
  },
  "445594778": {
   "items_seen": 1,
@@ -1120,14 +1130,14 @@
   "with_resale": 0
  },
  "627873145": {
-  "items_seen": 59,
-  "median_retention": 1.26,
+  "items_seen": 30,
+  "median_retention": 2.716,
   "metodo": 2,
   "name": "Devil’s UGC",
-  "pct_above_price": 0.667,
-  "sold_out": 8,
-  "updated_at": "2026-12-04T06:50:54Z",
-  "with_resale": 6
+  "pct_above_price": 0.5,
+  "sold_out": 4,
+  "updated_at": "2026-12-11T23:37:41Z",
+  "with_resale": 2
  },
  "6364071": {
   "items_seen": 60,
@@ -1210,14 +1220,14 @@
   "with_resale": 0
  },
  "743911162": {
-  "items_seen": 19,
-  "median_retention": 0.006,
+  "items_seen": 20,
+  "median_retention": 1.107,
   "metodo": 2,
   "name": "Valora Limiteds",
-  "pct_above_price": 0.0,
-  "sold_out": 1,
-  "updated_at": "2026-12-04T06:50:54Z",
-  "with_resale": 1
+  "pct_above_price": 0.5,
+  "sold_out": 2,
+  "updated_at": "2026-12-11T23:37:41Z",
+  "with_resale": 2
  },
  "7551014": {
   "items_seen": 18,
@@ -1440,14 +1450,14 @@
   "with_resale": 0
  },
  "981612471": {
-  "items_seen": 53,
-  "median_retention": 1.605,
+  "items_seen": 58,
+  "median_retention": 1.6,
   "metodo": 2,
   "name": "FLLProduction",
-  "pct_above_price": 0.571,
-  "sold_out": 8,
-  "updated_at": "2026-12-01T06:56:01Z",
-  "with_resale": 7
+  "pct_above_price": 0.6,
+  "sold_out": 10,
+  "updated_at": "2026-12-11T23:37:41Z",
+  "with_resale": 10
  },
  "982613282": {
   "items_seen": 52,
