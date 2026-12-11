@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T10:26:49Z",
+ "generated_at": "2026-12-11T05:55:09Z",
  "run_status": "partial",
- "status_note": "Coleta parcial: 0 falhas no histórico; outros erros: catálogo (atualizados recentemente): 429; catálogo (favoritos da semana): 429; detalhes do catálogo: 429.",
- "snapshots_count": 15,
+ "status_note": "Coleta parcial: 0 falhas no histórico; outros erros: catálogo (favoritos da semana): 429; catálogo (mais vendidos da semana): 429; revenda: catálogo 429.",
+ "snapshots_count": 16,
  "disclaimer": "Não é recomendação financeira. Preços de itens virtuais variam muito. Lucro líquido = valor de venda × 0,5 − preço × 1,11; valor de venda = o mais baixo entre RAP e média dos 10 anúncios mais baratos. Só entram itens com lucro acima do corte.",
  "config": {
   "max_price": 500,
@@ -80,31 +80,31 @@
    "thumbnail": "https://tr.rbxcdn.com/180DAY-30fcd51bdf5cace9c26649345e12c624/150/150/Hat/Png/noFilter",
    "price": 500,
    "total_quantity": 75,
-   "units_remaining": 32,
-   "pct_sold": 57.3,
+   "units_remaining": 28,
+   "pct_sold": 62.7,
    "rap": 500.0,
    "resale_avg_low": null,
    "resale_avg_n": 0,
    "sale_ref": 5924.15,
    "sale_ref_source": "historico_loja",
-   "volume_7d": 21,
-   "volume_30d": 42,
+   "volume_7d": 20,
+   "volume_30d": 44,
    "last_chart_price": 500,
-   "last_chart_date": "2026-12-09",
+   "last_chart_date": "2026-12-10",
    "chart_median_14d": 500.0,
    "rap_consistent": true,
    "cost": 555.0,
    "net_profit": 2407.07,
    "net_margin": 4.3371,
-   "velocity_per_hour": 0.0,
-   "velocity_note": "vendas insuficientes para medir",
-   "eta_hours": null,
-   "score": 54,
+   "velocity_per_hour": 0.205,
+   "velocity_note": null,
+   "eta_hours": 136.6,
+   "score": 63,
    "class": "OBSERVAR",
    "reasons": [
     "Margem líquida +434%.",
-    "Volume 7d 21 abaixo de 50.",
-    "Vendas pararam ou estão lentas demais (vendas insuficientes para medir).",
+    "Volume 7d 20 abaixo de 50.",
+    "Esgota devagar (~5.7 d).",
     "Loja com bom histórico: 100% dos limiteds dela revendem acima do preço (mediana 11.73x, 4 itens).",
     "Lucro calculado no fim da trava de 30 dias: valor de hoje × 1.01 (mudança mediana do preço em 30 dias nos itens já esgotados).",
     "Estoque minúsculo (75 un.): itens assim quase não têm revenda."
@@ -174,6 +174,10 @@
     [
      "2026-12-09",
      500
+    ],
+    [
+     "2026-12-10",
+     500
     ]
    ],
    "tipo": "loja",
@@ -182,6 +186,92 @@
    "copy_risk": null,
    "price_raised_from": null,
    "break_even": 1110,
+   "hold_days": 30
+  },
+  {
+   "asset_id": 82973953595196,
+   "name": "💡(EMISSIVE) Glowing White Scene Hair💡",
+   "creator_name": ".L3NXQ",
+   "creator_verified": false,
+   "category": "hair",
+   "url": "https://www.roblox.com/catalog/82973953595196",
+   "thumbnail": "https://tr.rbxcdn.com/180DAY-b47bb51e2af17b0a8c79cd3bb168ad24/150/150/HairAccessory/Png/noFilter",
+   "price": 350,
+   "total_quantity": 60,
+   "units_remaining": 48,
+   "pct_sold": 20.0,
+   "rap": 350.0,
+   "resale_avg_low": null,
+   "resale_avg_n": 0,
+   "sale_ref": 4146.91,
+   "sale_ref_source": "historico_loja",
+   "volume_7d": 12,
+   "volume_30d": 12,
+   "last_chart_price": 350,
+   "last_chart_date": "2026-12-10",
+   "chart_median_14d": 350,
+   "rap_consistent": true,
+   "cost": 388.5,
+   "net_profit": 1684.95,
+   "net_margin": 4.3371,
+   "velocity_per_hour": 0.103,
+   "velocity_note": null,
+   "eta_hours": 466.0,
+   "score": 55,
+   "class": "OBSERVAR",
+   "reasons": [
+    "Margem líquida +434%.",
+    "Volume 7d 12 abaixo de 50.",
+    "Esgota devagar (~19.4 d).",
+    "Loja com bom histórico: 100% dos limiteds dela revendem acima do preço (mediana 11.73x, 4 itens).",
+    "Lucro calculado no fim da trava de 30 dias: valor de hoje × 1.01 (mudança mediana do preço em 30 dias nos itens já esgotados).",
+    "Estoque minúsculo (60 un.): itens assim quase não têm revenda."
+   ],
+   "invalidators": [
+    "Cumprir todos os critérios de compra o promoveria; RAP caindo o rebaixaria para EVITAR."
+   ],
+   "data_quality": "rap_primario",
+   "creator_track": {
+    "items_seen": 60,
+    "median_retention": 11.731,
+    "metodo": 2,
+    "name": ".L3NXQ",
+    "pct_above_price": 1.0,
+    "sold_out": 5,
+    "updated_at": "2026-12-06T13:35:02Z",
+    "with_resale": 4
+   },
+   "retention": 1.0,
+   "change_7d": null,
+   "trend": "sem dados",
+   "spark": [
+    [
+     "2026-12-05",
+     350
+    ],
+    [
+     "2026-12-06",
+     350
+    ],
+    [
+     "2026-12-07",
+     350
+    ],
+    [
+     "2026-12-09",
+     350
+    ],
+    [
+     "2026-12-10",
+     350
+    ]
+   ],
+   "tipo": "loja",
+   "fator_trava": 1.01,
+   "rap_primary": true,
+   "copy_risk": null,
+   "price_raised_from": null,
+   "break_even": 777,
    "hold_days": 30
   },
   {
@@ -194,31 +284,31 @@
    "thumbnail": "https://tr.rbxcdn.com/180DAY-310e8f27be684fed78bd91da81d6ce6b/150/150/Hat/Png/noFilter",
    "price": 500,
    "total_quantity": 100,
-   "units_remaining": 48,
-   "pct_sold": 52.0,
+   "units_remaining": 47,
+   "pct_sold": 53.0,
    "rap": 500.0,
-   "resale_avg_low": 20000,
-   "resale_avg_n": 1,
+   "resale_avg_low": 12499.5,
+   "resale_avg_n": 2,
    "sale_ref": 2222.0,
    "sale_ref_source": "historico_loja",
-   "volume_7d": 21,
-   "volume_30d": 33,
+   "volume_7d": 13,
+   "volume_30d": 32,
    "last_chart_price": 500,
-   "last_chart_date": "2026-12-09",
+   "last_chart_date": "2026-12-10",
    "chart_median_14d": 500.0,
    "rap_consistent": true,
    "cost": 555.0,
    "net_profit": 556.0,
    "net_margin": 1.0018,
    "velocity_per_hour": 0.0,
-   "velocity_note": "sem vendas no último intervalo",
+   "velocity_note": "vendas insuficientes para medir",
    "eta_hours": null,
-   "score": 49,
+   "score": 48,
    "class": "OBSERVAR",
    "reasons": [
     "Margem líquida +100%.",
-    "Volume 7d 21 abaixo de 50.",
-    "Vendas pararam ou estão lentas demais (sem vendas no último intervalo).",
+    "Volume 7d 13 abaixo de 50.",
+    "Vendas pararam ou estão lentas demais (vendas insuficientes para medir).",
     "Loja com bom histórico: 83% dos limiteds dela revendem acima do preço (mediana 4.40x, 6 itens).",
     "Lucro calculado no fim da trava de 30 dias: valor de hoje × 1.01 (mudança mediana do preço em 30 dias nos itens já esgotados).",
     "Estoque minúsculo (100 un.): itens assim quase não têm revenda."
@@ -308,6 +398,10 @@
     [
      "2026-12-09",
      500
+    ],
+    [
+     "2026-12-10",
+     500
     ]
    ],
    "tipo": "loja",
@@ -317,89 +411,7 @@
    "price_raised_from": null,
    "break_even": 1110,
    "hold_days": 30
-  },
-  {
-   "asset_id": 82973953595196,
-   "name": "💡(EMISSIVE) Glowing White Scene Hair💡",
-   "creator_name": ".L3NXQ",
-   "creator_verified": false,
-   "category": "hair",
-   "url": "https://www.roblox.com/catalog/82973953595196",
-   "thumbnail": "https://tr.rbxcdn.com/180DAY-b47bb51e2af17b0a8c79cd3bb168ad24/150/150/HairAccessory/Png/noFilter",
-   "price": 350,
-   "total_quantity": 60,
-   "units_remaining": 50,
-   "pct_sold": 16.7,
-   "rap": 350.0,
-   "resale_avg_low": null,
-   "resale_avg_n": 0,
-   "sale_ref": 4146.91,
-   "sale_ref_source": "historico_loja",
-   "volume_7d": 10,
-   "volume_30d": 10,
-   "last_chart_price": 350,
-   "last_chart_date": "2026-12-09",
-   "chart_median_14d": 350.0,
-   "rap_consistent": true,
-   "cost": 388.5,
-   "net_profit": 1684.95,
-   "net_margin": 4.3371,
-   "velocity_per_hour": 0.0,
-   "velocity_note": "sem vendas no último intervalo",
-   "eta_hours": null,
-   "score": 49,
-   "class": "OBSERVAR",
-   "reasons": [
-    "Margem líquida +434%.",
-    "Volume 7d 10 abaixo de 50.",
-    "Vendas pararam ou estão lentas demais (sem vendas no último intervalo).",
-    "Loja com bom histórico: 100% dos limiteds dela revendem acima do preço (mediana 11.73x, 4 itens).",
-    "Lucro calculado no fim da trava de 30 dias: valor de hoje × 1.01 (mudança mediana do preço em 30 dias nos itens já esgotados).",
-    "Estoque minúsculo (60 un.): itens assim quase não têm revenda."
-   ],
-   "invalidators": [
-    "Cumprir todos os critérios de compra o promoveria; RAP caindo o rebaixaria para EVITAR."
-   ],
-   "data_quality": "rap_primario",
-   "creator_track": {
-    "items_seen": 60,
-    "median_retention": 11.731,
-    "metodo": 2,
-    "name": ".L3NXQ",
-    "pct_above_price": 1.0,
-    "sold_out": 5,
-    "updated_at": "2026-12-06T13:35:02Z",
-    "with_resale": 4
-   },
-   "retention": 1.0,
-   "change_7d": null,
-   "trend": "sem dados",
-   "spark": [
-    [
-     "2026-12-05",
-     350
-    ],
-    [
-     "2026-12-06",
-     350
-    ],
-    [
-     "2026-12-07",
-     350
-    ],
-    [
-     "2026-12-09",
-     350
-    ]
-   ],
-   "tipo": "loja",
-   "fator_trava": 1.01,
-   "rap_primary": true,
-   "copy_risk": null,
-   "price_raised_from": null,
-   "break_even": 777,
-   "hold_days": 30
   }
  ],
- "descartados": 60
+ "descartados": 74
 }
