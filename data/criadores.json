@@ -631,12 +631,12 @@
  },
  "34207904": {
   "items_seen": 2,
-  "median_retention": 7.692,
+  "median_retention": 7.677,
   "metodo": 2,
   "name": "scrugc",
   "pct_above_price": 1.0,
   "sold_out": 1,
-  "updated_at": "2026-12-04T17:02:55Z",
+  "updated_at": "2026-12-12T14:52:02Z",
   "with_resale": 1
  },
  "34217928": {
@@ -939,6 +939,16 @@
   "updated_at": "2026-11-28T01:28:14Z",
   "with_resale": 6
  },
+ "403549666": {
+  "items_seen": 1,
+  "median_retention": null,
+  "metodo": 2,
+  "name": "Teyvat Armory",
+  "pct_above_price": null,
+  "sold_out": 0,
+  "updated_at": "2026-12-12T14:52:02Z",
+  "with_resale": 0
+ },
  "409990394": {
   "items_seen": 1,
   "median_retention": null,
@@ -958,6 +968,16 @@
   "sold_out": 1,
   "updated_at": "2026-11-15T17:13:37Z",
   "with_resale": 1
+ },
+ "412756288": {
+  "items_seen": 1,
+  "median_retention": null,
+  "metodo": 2,
+  "name": "H&R UGC",
+  "pct_above_price": null,
+  "sold_out": 0,
+  "updated_at": "2026-12-12T14:52:02Z",
+  "with_resale": 0
  },
  "419105767": {
   "items_seen": 54,
@@ -1101,13 +1121,13 @@
  },
  "603772606": {
   "items_seen": 60,
-  "median_retention": 3.636,
+  "median_retention": 4.536,
   "metodo": 2,
   "name": "DRIP DROP UGC",
-  "pct_above_price": 0.818,
-  "sold_out": 20,
-  "updated_at": "2026-12-04T06:50:54Z",
-  "with_resale": 11
+  "pct_above_price": 0.8,
+  "sold_out": 21,
+  "updated_at": "2026-12-12T14:52:02Z",
+  "with_resale": 10
  },
  "607850693": {
   "items_seen": 3,
@@ -1270,13 +1290,13 @@
   "with_resale": 0
  },
  "79198172": {
-  "items_seen": 10,
-  "median_retention": 4.4,
+  "items_seen": 12,
+  "median_retention": 4.229,
   "metodo": 2,
   "name": "Sinister UGC's Deluxe",
   "pct_above_price": 0.833,
   "sold_out": 6,
-  "updated_at": "2026-12-04T17:02:55Z",
+  "updated_at": "2026-12-12T14:52:02Z",
   "with_resale": 6
  },
  "798077482": {
