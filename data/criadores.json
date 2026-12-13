@@ -141,12 +141,12 @@
  },
  "1210845085": {
   "items_seen": 3,
-  "median_retention": 31.042,
+  "median_retention": 31.053,
   "metodo": 2,
   "name": "JauntyArtStudioUGC",
   "pct_above_price": 1.0,
   "sold_out": 1,
-  "updated_at": "2026-12-05T01:00:18Z",
+  "updated_at": "2026-12-13T06:27:33Z",
   "with_resale": 1
  },
  "121551003": {
@@ -181,12 +181,12 @@
  },
  "12648705": {
   "items_seen": 10,
-  "median_retention": 0.202,
+  "median_retention": 0.385,
   "metodo": 2,
   "name": "[AT] Alpine UGC",
-  "pct_above_price": 0.0,
+  "pct_above_price": 0.2,
   "sold_out": 6,
-  "updated_at": "2026-12-04T06:50:54Z",
+  "updated_at": "2026-12-13T06:27:33Z",
   "with_resale": 5
  },
  "127637803": {
@@ -261,12 +261,12 @@
  },
  "146524767": {
   "items_seen": 16,
-  "median_retention": 1.581,
+  "median_retention": 1.998,
   "metodo": 2,
   "name": "EAO Clothing",
   "pct_above_price": 0.8,
   "sold_out": 7,
-  "updated_at": "2026-12-04T17:02:55Z",
+  "updated_at": "2026-12-13T06:27:33Z",
   "with_resale": 5
  },
  "14768857": {
@@ -276,7 +276,7 @@
   "name": "Something Simulators",
   "pct_above_price": 1.0,
   "sold_out": 7,
-  "updated_at": "2026-12-05T01:00:18Z",
+  "updated_at": "2026-12-13T06:27:33Z",
   "with_resale": 7
  },
  "15757277": {
@@ -331,13 +331,13 @@
  },
  "16898640": {
   "items_seen": 60,
-  "median_retention": 13.547,
+  "median_retention": 7.789,
   "metodo": 2,
   "name": "Prince Accessories",
   "pct_above_price": 1.0,
   "sold_out": 34,
-  "updated_at": "2026-12-05T01:00:18Z",
-  "with_resale": 2
+  "updated_at": "2026-12-13T06:27:33Z",
+  "with_resale": 3
  },
  "16917871": {
   "items_seen": 60,
@@ -409,6 +409,16 @@
   "updated_at": "2026-10-31T23:25:37Z",
   "with_resale": 0
  },
+ "205417844": {
+  "items_seen": 2,
+  "median_retention": null,
+  "metodo": 2,
+  "name": "SoraYasuragi UGC",
+  "pct_above_price": null,
+  "sold_out": 0,
+  "updated_at": "2026-12-13T06:27:33Z",
+  "with_resale": 0
+ },
  "214730562": {
   "items_seen": 28,
   "median_retention": null,
@@ -436,7 +446,7 @@
   "name": "Paradx",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-12-04T06:50:54Z",
+  "updated_at": "2026-12-13T06:27:33Z",
   "with_resale": 0
  },
  "259636409": {
@@ -1006,7 +1016,7 @@
   "name": "-The Last Summer-",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-12-05T01:00:18Z",
+  "updated_at": "2026-12-13T06:27:33Z",
   "with_resale": 0
  },
  "458607355": {
@@ -1160,13 +1170,13 @@
   "with_resale": 2
  },
  "6364071": {
-  "items_seen": 60,
+  "items_seen": 30,
   "median_retention": null,
   "metodo": 2,
   "name": "bloxoria",
   "pct_above_price": null,
-  "sold_out": 38,
-  "updated_at": "2026-11-28T10:31:14Z",
+  "sold_out": 14,
+  "updated_at": "2026-12-13T06:27:33Z",
   "with_resale": 0
  },
  "640958110": {
@@ -1210,13 +1220,13 @@
   "with_resale": 4
  },
  "73311322": {
-  "items_seen": 1,
+  "items_seen": 2,
   "median_retention": null,
   "metodo": 2,
   "name": "ARCHIVE 111",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-12-02T05:50:22Z",
+  "updated_at": "2026-12-13T06:27:33Z",
   "with_resale": 0
  },
  "737978191": {
