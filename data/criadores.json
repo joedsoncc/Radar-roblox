@@ -591,13 +591,13 @@
  },
  "331": {
   "items_seen": 60,
-  "median_retention": 2.212,
+  "median_retention": 2.204,
   "metodo": 2,
   "name": "Kings",
-  "pct_above_price": 0.925,
-  "sold_out": 42,
-  "updated_at": "2026-12-05T01:00:18Z",
-  "with_resale": 40
+  "pct_above_price": 0.927,
+  "sold_out": 43,
+  "updated_at": "2026-12-14T14:16:35Z",
+  "with_resale": 41
  },
  "33137717": {
   "items_seen": 60,
@@ -898,6 +898,16 @@
   "sold_out": 10,
   "updated_at": "2026-12-11T05:55:09Z",
   "with_resale": 10
+ },
+ "35801524": {
+  "items_seen": 60,
+  "median_retention": 5.116,
+  "metodo": 2,
+  "name": "Brushwork",
+  "pct_above_price": 1.0,
+  "sold_out": 52,
+  "updated_at": "2026-12-14T14:16:35Z",
+  "with_resale": 1
  },
  "35910707": {
   "items_seen": 3,
