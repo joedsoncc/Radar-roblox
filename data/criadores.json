@@ -160,13 +160,13 @@
   "with_resale": 0
  },
  "12377810": {
-  "items_seen": 22,
+  "items_seen": 21,
   "median_retention": 40.0,
   "metodo": 2,
   "name": "TypeUGC",
   "pct_above_price": 1.0,
-  "sold_out": 18,
-  "updated_at": "2026-12-08T05:05:13Z",
+  "sold_out": 17,
+  "updated_at": "2026-12-15T11:32:55Z",
   "with_resale": 1
  },
  "12448166": {
@@ -366,7 +366,7 @@
   "name": "/aesthetical",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-12-08T05:05:13Z",
+  "updated_at": "2026-12-15T11:32:55Z",
   "with_resale": 0
  },
  "17260696": {
@@ -686,7 +686,7 @@
   "name": "Cornlit's UGC",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-12-07T15:29:40Z",
+  "updated_at": "2026-12-15T11:32:55Z",
   "with_resale": 0
  },
  "34718691": {
@@ -716,7 +716,7 @@
   "name": "RVO UGC",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-12-04T06:50:54Z",
+  "updated_at": "2026-12-15T11:32:55Z",
   "with_resale": 0
  },
  "34981559": {
@@ -865,8 +865,8 @@
   "metodo": 2,
   "name": "Lazer's UGC",
   "pct_above_price": null,
-  "sold_out": 24,
-  "updated_at": "2026-12-05T01:00:18Z",
+  "sold_out": 21,
+  "updated_at": "2026-12-15T11:32:55Z",
   "with_resale": 0
  },
  "35700806": {
@@ -1101,13 +1101,13 @@
  },
  "568550388": {
   "items_seen": 60,
-  "median_retention": 0.769,
+  "median_retention": 0.789,
   "metodo": 2,
   "name": "Sinister UGC's",
-  "pct_above_price": 0.231,
-  "sold_out": 17,
-  "updated_at": "2026-12-08T05:05:13Z",
-  "with_resale": 13
+  "pct_above_price": 0.286,
+  "sold_out": 18,
+  "updated_at": "2026-12-15T11:32:55Z",
+  "with_resale": 14
  },
  "573614908": {
   "items_seen": 1,
@@ -1270,14 +1270,14 @@
   "with_resale": 2
  },
  "7551014": {
-  "items_seen": 18,
-  "median_retention": 2.458,
+  "items_seen": 20,
+  "median_retention": 2.185,
   "metodo": 2,
   "name": "ExesTiX",
   "pct_above_price": 1.0,
-  "sold_out": 8,
-  "updated_at": "2026-12-07T15:29:40Z",
-  "with_resale": 5
+  "sold_out": 9,
+  "updated_at": "2026-12-15T11:32:55Z",
+  "with_resale": 6
  },
  "772425432": {
   "items_seen": 17,
