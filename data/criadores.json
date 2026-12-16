@@ -581,13 +581,13 @@
  },
  "33018615": {
   "items_seen": 60,
-  "median_retention": 2.479,
+  "median_retention": 2.295,
   "metodo": 2,
   "name": "Divine Messenger",
-  "pct_above_price": 0.881,
+  "pct_above_price": 0.86,
   "sold_out": 47,
-  "updated_at": "2026-12-04T06:50:54Z",
-  "with_resale": 42
+  "updated_at": "2026-12-16T05:58:30Z",
+  "with_resale": 43
  },
  "331": {
   "items_seen": 60,
@@ -1086,7 +1086,7 @@
   "name": "RBX x Prax",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-12-08T18:35:56Z",
+  "updated_at": "2026-12-16T05:58:30Z",
   "with_resale": 0
  },
  "563111808": {

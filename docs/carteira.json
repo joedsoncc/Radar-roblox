@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T11:32:55Z",
+ "generated_at": "2026-12-16T05:58:30Z",
  "status_note": "",
  "totals": {
   "cost": 837,
-  "value_now": 436.5,
-  "pnl": -400.5,
-  "pnl_pct": -0.4785,
+  "value_now": 438,
+  "pnl": -399,
+  "pnl_pct": -0.4767,
   "items_counted": 2
  },
  "items": [
@@ -51,7 +51,7 @@
    "change_7d": null,
    "change_30d": -0.126,
    "trend": "sem dados",
-   "days_held": 58,
+   "days_held": 59,
    "janela_venda": {
     "status": "a_venda",
     "esgotou_em": null,
@@ -1345,6 +1345,12 @@
       369.0,
       838.6,
       70
+     ],
+     [
+      "2026-12-16T05:58:30Z",
+      369.0,
+      838.6,
+      70
      ]
     ]
    }
@@ -1370,27 +1376,27 @@
    "units_remaining": 0,
    "total_quantity": 500,
    "is_off_sale": false,
-   "rap": 135.0,
-   "volume_7d": 6,
-   "resale_avg_low": 168,
-   "resale_avg_n": 1,
-   "sale_ref": 135.0,
+   "rap": 138.0,
+   "volume_7d": 7,
+   "resale_avg_low": 358.6,
+   "resale_avg_n": 10,
+   "sale_ref": 138.0,
    "sale_ref_source": "rap",
-   "value_now": 67.5,
+   "value_now": 69,
    "cost_total": 59,
-   "pnl": 8.5,
-   "pnl_pct": 0.1441,
+   "pnl": 10,
+   "pnl_pct": 0.1695,
    "breakeven_rap": 118,
-   "retention": 2.0769,
-   "change_7d": 0.2197,
+   "retention": 2.1231,
+   "change_7d": 0.3125,
    "change_30d": 0.9846,
    "trend": "subindo",
-   "days_held": 55,
+   "days_held": 56,
    "janela_venda": {
     "status": "agora",
     "esgotou_em": "2026-11-07",
-    "dias_desde_esgote": 37,
-    "texto": "Na janela de venda: esgotou há 37 dias (melhor entre o dia 15 e o 60)."
+    "dias_desde_esgote": 38,
+    "texto": "Na janela de venda: esgotou há 38 dias (melhor entre o dia 15 e o 60)."
    },
    "series": {
     "chart": [
@@ -2016,6 +2022,11 @@
      ],
      [
       "2026-12-14",
+      168,
+      1
+     ],
+     [
+      "2026-12-15",
       168,
       1
      ]
@@ -2961,6 +2972,12 @@
       "2026-12-15T11:32:55Z",
       135.0,
       null,
+      0
+     ],
+     [
+      "2026-12-16T05:58:30Z",
+      138.0,
+      358.6,
       0
      ]
     ]
