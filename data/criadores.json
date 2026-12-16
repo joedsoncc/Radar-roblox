@@ -1129,6 +1129,16 @@
   "updated_at": "2026-12-13T23:51:14Z",
   "with_resale": 0
  },
+ "575078081": {
+  "items_seen": 1,
+  "median_retention": null,
+  "metodo": 2,
+  "name": "OnlyEssentials",
+  "pct_above_price": null,
+  "sold_out": 0,
+  "updated_at": "2026-12-16T17:18:18Z",
+  "with_resale": 0
+ },
  "596740472": {
   "items_seen": 6,
   "median_retention": null,
@@ -1441,13 +1451,13 @@
  },
  "935271721": {
   "items_seen": 60,
-  "median_retention": 0.947,
+  "median_retention": 18.474,
   "metodo": 2,
   "name": "bucket",
-  "pct_above_price": 0.333,
-  "sold_out": 3,
-  "updated_at": "2026-11-08T01:27:54Z",
-  "with_resale": 3
+  "pct_above_price": 1.0,
+  "sold_out": 1,
+  "updated_at": "2026-12-16T17:18:18Z",
+  "with_resale": 1
  },
  "937580992": {
   "items_seen": 32,
@@ -1500,14 +1510,14 @@
   "with_resale": 10
  },
  "982613282": {
-  "items_seen": 52,
-  "median_retention": 2.0,
+  "items_seen": 53,
+  "median_retention": 1.684,
   "metodo": 2,
   "name": "Sinister UGC's Plus",
-  "pct_above_price": 0.636,
-  "sold_out": 14,
-  "updated_at": "2026-12-06T21:54:28Z",
-  "with_resale": 11
+  "pct_above_price": 0.692,
+  "sold_out": 17,
+  "updated_at": "2026-12-16T17:18:18Z",
+  "with_resale": 13
  },
  "99549393": {
   "items_seen": 4,
