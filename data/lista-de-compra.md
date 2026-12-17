@@ -1,4 +1,4 @@
-# Lista de compra — 2026-12-17T05:57:30Z
+# Lista de compra — 2026-12-17T13:13:31Z
 
 Status da coleta: **partial**. Coleta parcial: 0 falhas no histórico; outros erros: catálogo (atualizados recentemente): 429; catálogo (favoritos da semana): 429; detalhes do catálogo: 429.
 
@@ -8,7 +8,7 @@ Status da coleta: **partial**. Coleta parcial: 0 falhas no histórico; outros er
 
 | Classe | Item | Preço | Restantes | RAP | Média anúncios | Lucro líq. | ETA | Motivo | O que invalidaria |
 |---|---|---|---|---|---|---|---|---|---|
-| OBSERVAR | [[⌛💀] Y2k Skeleton Spiked Streetwear Hat - Gray](https://www.roblox.com/catalog/86527647092237) | 95 | 43/500 | 95 | 142 (de 10) | +138 (+131%) | — | Margem líquida +131%. Volume 7d 5 abaixo de 50. Vendas pararam ou estão lentas demais (vendas insuficientes para medir). Loja com bom histórico: 90% dos limiteds dela revendem acima do preço (mediana 5.08x, 10 itens). Lucro calculado no fim da trava de 30 dias: valor de hoje × 1.01 (mudança mediana do preço em 30 dias nos itens já esgotados). | Cumprir todos os critérios de compra o promoveria; RAP caindo o rebaixaria para EVITAR. |
+| OBSERVAR | [[⌛💀] Y2k Skeleton Spiked Streetwear Hat - Gray](https://www.roblox.com/catalog/86527647092237) | 95 | 43/500 | 95 | 142 (de 10) | +138 (+131%) | — | Margem líquida +131%. Volume 7d 5 abaixo de 50. Vendas pararam ou estão lentas demais (sem vendas no último intervalo). Loja com bom histórico: 90% dos limiteds dela revendem acima do preço (mediana 5.08x, 10 itens). Lucro calculado no fim da trava de 30 dias: valor de hoje × 1.01 (mudança mediana do preço em 30 dias nos itens já esgotados). | Cumprir todos os critérios de compra o promoveria; RAP caindo o rebaixaria para EVITAR. |
 
 ## Cabelo (0)
 
@@ -22,7 +22,7 @@ Nenhuma oportunidade nesta categoria.
 
 | Classe | Item | Preço | Restantes | RAP | Média anúncios | Lucro líq. | ETA | Motivo | O que invalidaria |
 |---|---|---|---|---|---|---|---|---|---|
-| OBSERVAR | [Neon Virety Chain](https://www.roblox.com/catalog/80548571142342) | 55 | 30/3000 | 55 | 184 (de 10) | +65 (+106%) | ~10.0 d | Margem líquida +106%. Volume 7d 36 abaixo de 50. Esgota devagar (~10.0 d). Loja com bom histórico: 80% dos limiteds dela revendem acima do preço (mediana 4.54x, 10 itens). Lucro calculado no fim da trava de 30 dias: valor de hoje × 1.01 (mudança mediana do preço em 30 dias nos itens já esgotados). Formato dos mais revendidos: 3000 un. a 55 Robux. | Cumprir todos os critérios de compra o promoveria; RAP caindo o rebaixaria para EVITAR. |
+| OBSERVAR | [Neon Virety Chain](https://www.roblox.com/catalog/80548571142342) | 55 | 29/3000 | 55 | 184 (de 10) | +65 (+106%) | ~12.1 d | Margem líquida +106%. Volume 7d 36 abaixo de 50. Esgota devagar (~12.1 d). Loja com bom histórico: 80% dos limiteds dela revendem acima do preço (mediana 4.54x, 10 itens). Lucro calculado no fim da trava de 30 dias: valor de hoje × 1.01 (mudança mediana do preço em 30 dias nos itens já esgotados). Formato dos mais revendidos: 3000 un. a 55 Robux. | Cumprir todos os critérios de compra o promoveria; RAP caindo o rebaixaria para EVITAR. |
 
 ## Ombro (0)
 
