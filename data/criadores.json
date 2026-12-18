@@ -350,13 +350,13 @@
   "with_resale": 48
  },
  "17082830": {
-  "items_seen": 7,
-  "median_retention": 2.425,
+  "items_seen": 8,
+  "median_retention": 1.745,
   "metodo": 2,
   "name": "CEO Productions",
   "pct_above_price": 1.0,
   "sold_out": 1,
-  "updated_at": "2026-12-09T21:09:07Z",
+  "updated_at": "2026-12-18T12:52:49Z",
   "with_resale": 1
  },
  "17164504": {
@@ -551,13 +551,13 @@
  },
  "3260209623": {
   "items_seen": 9,
-  "median_retention": 3.0,
+  "median_retention": 3.718,
   "metodo": 2,
   "name": "WondieRB",
-  "pct_above_price": 0.857,
+  "pct_above_price": 1.0,
   "sold_out": 7,
-  "updated_at": "2026-12-11T05:55:09Z",
-  "with_resale": 7
+  "updated_at": "2026-12-18T12:52:49Z",
+  "with_resale": 6
  },
  "32702646": {
   "items_seen": 6,
@@ -801,22 +801,22 @@
  },
  "35256139": {
   "items_seen": 43,
-  "median_retention": 0.801,
+  "median_retention": 1.284,
   "metodo": 2,
   "name": "B&B's UGC",
-  "pct_above_price": 0.429,
-  "sold_out": 7,
-  "updated_at": "2026-11-29T20:35:52Z",
-  "with_resale": 7
+  "pct_above_price": 0.5,
+  "sold_out": 8,
+  "updated_at": "2026-12-18T12:52:49Z",
+  "with_resale": 8
  },
  "352621088": {
-  "items_seen": 17,
+  "items_seen": 18,
   "median_retention": 13.495,
   "metodo": 2,
   "name": "Tootle's Domain",
   "pct_above_price": 1.0,
   "sold_out": 12,
-  "updated_at": "2026-12-11T05:55:09Z",
+  "updated_at": "2026-12-18T12:52:49Z",
   "with_resale": 1
  },
  "35351122": {
@@ -920,13 +920,13 @@
   "with_resale": 6
  },
  "35790116": {
-  "items_seen": 32,
-  "median_retention": 420.0,
+  "items_seen": 33,
+  "median_retention": 468.5,
   "metodo": 2,
   "name": "ZNcreation",
   "pct_above_price": 1.0,
   "sold_out": 10,
-  "updated_at": "2026-12-11T05:55:09Z",
+  "updated_at": "2026-12-18T12:52:49Z",
   "with_resale": 10
  },
  "35801524": {
@@ -1006,7 +1006,7 @@
   "name": "Mimii UCG Crown’s",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-12-09T21:09:07Z",
+  "updated_at": "2026-12-18T12:52:49Z",
   "with_resale": 0
  },
  "41177539": {
@@ -1167,6 +1167,16 @@
   "pct_above_price": null,
   "sold_out": 0,
   "updated_at": "2026-12-16T17:18:18Z",
+  "with_resale": 0
+ },
+ "57824767": {
+  "items_seen": 1,
+  "median_retention": null,
+  "metodo": 2,
+  "name": "RADOL STORE",
+  "pct_above_price": null,
+  "sold_out": 0,
+  "updated_at": "2026-12-18T12:52:49Z",
   "with_resale": 0
  },
  "596740472": {
@@ -1476,7 +1486,7 @@
   "name": "DarkBrace",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-12-11T05:55:09Z",
+  "updated_at": "2026-12-18T12:52:49Z",
   "with_resale": 0
  },
  "935271721": {
