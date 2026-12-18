@@ -739,6 +739,16 @@
   "updated_at": "2026-12-15T11:32:55Z",
   "with_resale": 0
  },
+ "34941697": {
+  "items_seen": 5,
+  "median_retention": 3.105,
+  "metodo": 2,
+  "name": "Lunaris UGC's",
+  "pct_above_price": 1.0,
+  "sold_out": 1,
+  "updated_at": "2026-12-18T05:28:54Z",
+  "with_resale": 1
+ },
  "34981559": {
   "items_seen": 11,
   "median_retention": 3.147,
