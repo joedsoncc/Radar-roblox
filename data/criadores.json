@@ -254,9 +254,9 @@
   "median_retention": 1.303,
   "metodo": 2,
   "name": "Waffle's UGC",
-  "pct_above_price": 1.0,
-  "sold_out": 19,
-  "updated_at": "2026-12-11T23:37:41Z",
+  "pct_above_price": 0.667,
+  "sold_out": 18,
+  "updated_at": "2026-12-18T23:43:57Z",
   "with_resale": 3
  },
  "146524767": {
@@ -766,7 +766,7 @@
   "name": "Eclipsed Realm",
   "pct_above_price": 0.0,
   "sold_out": 4,
-  "updated_at": "2026-12-11T23:37:41Z",
+  "updated_at": "2026-12-18T23:43:57Z",
   "with_resale": 1
  },
  "35062284": {
@@ -871,12 +871,12 @@
  },
  "35519508": {
   "items_seen": 9,
-  "median_retention": 10.769,
+  "median_retention": 10.0,
   "metodo": 2,
   "name": "BearsPinks’",
   "pct_above_price": 1.0,
   "sold_out": 2,
-  "updated_at": "2026-12-11T23:37:41Z",
+  "updated_at": "2026-12-18T23:43:57Z",
   "with_resale": 1
  },
  "35641832": {
@@ -1046,7 +1046,7 @@
   "name": "Tomura UGC",
   "pct_above_price": 0.0,
   "sold_out": 1,
-  "updated_at": "2026-12-11T23:37:41Z",
+  "updated_at": "2026-12-18T23:43:57Z",
   "with_resale": 1
  },
  "445594778": {
@@ -1220,14 +1220,14 @@
   "with_resale": 0
  },
  "627873145": {
-  "items_seen": 30,
-  "median_retention": 2.716,
+  "items_seen": 59,
+  "median_retention": 1.175,
   "metodo": 2,
   "name": "Devil’s UGC",
   "pct_above_price": 0.5,
-  "sold_out": 4,
-  "updated_at": "2026-12-11T23:37:41Z",
-  "with_resale": 2
+  "sold_out": 8,
+  "updated_at": "2026-12-18T23:43:57Z",
+  "with_resale": 6
  },
  "6364071": {
   "items_seen": 30,
@@ -1311,12 +1311,12 @@
  },
  "743911162": {
   "items_seen": 20,
-  "median_retention": 1.107,
+  "median_retention": 0.079,
   "metodo": 2,
   "name": "Valora Limiteds",
-  "pct_above_price": 0.5,
+  "pct_above_price": 0.0,
   "sold_out": 2,
-  "updated_at": "2026-12-11T23:37:41Z",
+  "updated_at": "2026-12-18T23:43:57Z",
   "with_resale": 2
  },
  "7551014": {
@@ -1510,14 +1510,14 @@
   "with_resale": 10
  },
  "938173656": {
-  "items_seen": 60,
-  "median_retention": 0.078,
+  "items_seen": 30,
+  "median_retention": 0.007,
   "metodo": 2,
   "name": "R&S UGCS",
   "pct_above_price": 0.0,
-  "sold_out": 5,
-  "updated_at": "2026-12-04T17:02:55Z",
-  "with_resale": 5
+  "sold_out": 1,
+  "updated_at": "2026-12-18T23:43:57Z",
+  "with_resale": 1
  },
  "953199792": {
   "items_seen": 60,
