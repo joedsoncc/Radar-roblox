@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T23:43:57Z",
+ "generated_at": "2026-12-19T05:18:45Z",
  "status_note": "",
  "totals": {
   "cost": 837,
@@ -51,7 +51,7 @@
    "change_7d": 0.0,
    "change_30d": -0.1192,
    "trend": "sem dados",
-   "days_held": 61,
+   "days_held": 62,
    "janela_venda": {
     "status": "a_venda",
     "esgotou_em": null,
@@ -1416,6 +1416,12 @@
       366.0,
       726.2,
       70
+     ],
+     [
+      "2026-12-19T05:18:45Z",
+      366.0,
+      726.2,
+      70
      ]
     ]
    }
@@ -1456,7 +1462,7 @@
    "change_7d": 0.3548,
    "change_30d": 0.9846,
    "trend": "subindo",
-   "days_held": 58,
+   "days_held": 59,
    "janela_venda": {
     "status": "agora",
     "esgotou_em": "2026-11-07",
@@ -3101,6 +3107,12 @@
      ],
      [
       "2026-12-18T23:43:57Z",
+      138.0,
+      358.6,
+      0
+     ],
+     [
+      "2026-12-19T05:18:45Z",
       138.0,
       358.6,
       0
