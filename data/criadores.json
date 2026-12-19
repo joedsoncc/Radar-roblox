@@ -21,13 +21,13 @@
  },
  "103154152": {
   "items_seen": 45,
-  "median_retention": 4.152,
+  "median_retention": 1.941,
   "metodo": 2,
   "name": "Kurpl40's UGC",
-  "pct_above_price": 0.667,
-  "sold_out": 3,
-  "updated_at": "2026-11-27T16:43:44Z",
-  "with_resale": 3
+  "pct_above_price": 0.75,
+  "sold_out": 4,
+  "updated_at": "2026-12-19T18:28:42Z",
+  "with_resale": 4
  },
  "10441371": {
   "items_seen": 60,
@@ -996,7 +996,7 @@
   "name": "Teyvat Armory",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-12-12T14:52:02Z",
+  "updated_at": "2026-12-19T18:28:42Z",
   "with_resale": 0
  },
  "409990394": {
