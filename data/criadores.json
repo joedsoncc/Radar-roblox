@@ -146,7 +146,7 @@
   "name": "JauntyArtStudioUGC",
   "pct_above_price": 1.0,
   "sold_out": 1,
-  "updated_at": "2026-12-13T06:27:33Z",
+  "updated_at": "2026-12-20T12:26:03Z",
   "with_resale": 1
  },
  "121551003": {
@@ -181,12 +181,12 @@
  },
  "12648705": {
   "items_seen": 10,
-  "median_retention": 0.385,
+  "median_retention": 0.243,
   "metodo": 2,
   "name": "[AT] Alpine UGC",
   "pct_above_price": 0.2,
   "sold_out": 6,
-  "updated_at": "2026-12-13T06:27:33Z",
+  "updated_at": "2026-12-20T12:26:03Z",
   "with_resale": 5
  },
  "127637803": {
@@ -261,12 +261,12 @@
  },
  "146524767": {
   "items_seen": 16,
-  "median_retention": 1.998,
+  "median_retention": 2.254,
   "metodo": 2,
   "name": "EAO Clothing",
   "pct_above_price": 0.8,
   "sold_out": 7,
-  "updated_at": "2026-12-13T06:27:33Z",
+  "updated_at": "2026-12-20T12:26:03Z",
   "with_resale": 5
  },
  "14768857": {
@@ -276,7 +276,7 @@
   "name": "Something Simulators",
   "pct_above_price": 1.0,
   "sold_out": 7,
-  "updated_at": "2026-12-13T06:27:33Z",
+  "updated_at": "2026-12-20T12:26:03Z",
   "with_resale": 7
  },
  "15757277": {
@@ -316,7 +316,7 @@
   "name": "Limited Crowns UGC",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-12-11T05:55:09Z",
+  "updated_at": "2026-12-20T12:26:03Z",
   "with_resale": 0
  },
  "16771483": {
@@ -336,7 +336,7 @@
   "name": "Prince Accessories",
   "pct_above_price": 1.0,
   "sold_out": 34,
-  "updated_at": "2026-12-13T06:27:33Z",
+  "updated_at": "2026-12-20T12:26:03Z",
   "with_resale": 3
  },
  "16917871": {
@@ -861,13 +861,13 @@
  },
  "35510408": {
   "items_seen": 29,
-  "median_retention": 3.636,
+  "median_retention": 2.824,
   "metodo": 2,
   "name": "MOD [LIMITEDS]",
-  "pct_above_price": 0.889,
+  "pct_above_price": 0.8,
   "sold_out": 10,
-  "updated_at": "2026-12-11T05:55:09Z",
-  "with_resale": 9
+  "updated_at": "2026-12-20T12:26:03Z",
+  "with_resale": 10
  },
  "35519508": {
   "items_seen": 9,
@@ -1056,7 +1056,7 @@
   "name": "-The Last Summer-",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-12-13T06:27:33Z",
+  "updated_at": "2026-12-20T12:26:03Z",
   "with_resale": 0
  },
  "458607355": {
@@ -1186,7 +1186,7 @@
   "name": "Cheap UGC Limiteds!",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-12-11T05:55:09Z",
+  "updated_at": "2026-12-20T12:26:03Z",
   "with_resale": 0
  },
  "603772606": {
