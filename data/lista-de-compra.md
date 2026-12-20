@@ -1,4 +1,4 @@
-# Lista de compra — 2026-12-20T18:28:26Z
+# Lista de compra — 2026-12-20T23:37:22Z
 
 Status da coleta: **partial**. Coleta parcial: 0 falhas no histórico; outros erros: catálogo (favoritos da semana): 429; catálogo (mais vendidos da semana): 429; detalhes do catálogo: 429.
 
