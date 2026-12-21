@@ -31,13 +31,13 @@
  },
  "10441371": {
   "items_seen": 60,
-  "median_retention": 1.568,
+  "median_retention": 1.961,
   "metodo": 2,
   "name": "Epic's UGC",
-  "pct_above_price": 0.923,
-  "sold_out": 13,
-  "updated_at": "2026-12-13T23:51:14Z",
-  "with_resale": 13
+  "pct_above_price": 0.857,
+  "sold_out": 14,
+  "updated_at": "2026-12-21T05:46:34Z",
+  "with_resale": 14
  },
  "1046434750": {
   "items_seen": 2,
@@ -200,13 +200,13 @@
   "with_resale": 0
  },
  "13191072": {
-  "items_seen": 20,
-  "median_retention": 0.297,
+  "items_seen": 21,
+  "median_retention": 0.29,
   "metodo": 2,
   "name": "Marcos's Ugc's",
   "pct_above_price": 0.143,
   "sold_out": 7,
-  "updated_at": "2026-12-13T23:51:14Z",
+  "updated_at": "2026-12-21T05:46:34Z",
   "with_resale": 7
  },
  "133101449": {
@@ -221,13 +221,13 @@
  },
  "13629291": {
   "items_seen": 60,
-  "median_retention": 11.37,
+  "median_retention": 33.3,
   "metodo": 2,
   "name": ".L3NXQ",
   "pct_above_price": 1.0,
   "sold_out": 2,
-  "updated_at": "2026-12-13T23:51:14Z",
-  "with_resale": 2
+  "updated_at": "2026-12-21T05:46:34Z",
+  "with_resale": 1
  },
  "141147181": {
   "items_seen": 16,
@@ -526,7 +526,7 @@
   "name": "Heyop's Clothes!",
   "pct_above_price": null,
   "sold_out": 37,
-  "updated_at": "2026-12-13T23:51:14Z",
+  "updated_at": "2026-12-21T05:46:34Z",
   "with_resale": 0
  },
  "32039793": {
@@ -566,7 +566,7 @@
   "name": "Galaxy Clothing (GC)",
   "pct_above_price": 0.0,
   "sold_out": 1,
-  "updated_at": "2026-12-13T23:51:14Z",
+  "updated_at": "2026-12-21T05:46:34Z",
   "with_resale": 1
  },
  "32829728": {
@@ -637,6 +637,16 @@
   "pct_above_price": null,
   "sold_out": 0,
   "updated_at": "2026-11-24T17:51:14Z",
+  "with_resale": 0
+ },
+ "33881278": {
+  "items_seen": 4,
+  "median_retention": null,
+  "metodo": 2,
+  "name": "Celery Interactive",
+  "pct_above_price": null,
+  "sold_out": 0,
+  "updated_at": "2026-12-21T05:46:34Z",
   "with_resale": 0
  },
  "33992016": {
@@ -1030,14 +1040,14 @@
   "with_resale": 0
  },
  "419105767": {
-  "items_seen": 54,
-  "median_retention": 5.079,
+  "items_seen": 30,
+  "median_retention": 4.054,
   "metodo": 2,
   "name": "psychotic ᅠ",
-  "pct_above_price": 0.9,
-  "sold_out": 11,
-  "updated_at": "2026-12-13T23:51:14Z",
-  "with_resale": 10
+  "pct_above_price": 1.0,
+  "sold_out": 1,
+  "updated_at": "2026-12-21T05:46:34Z",
+  "with_resale": 1
  },
  "4251806": {
   "items_seen": 60,
@@ -1150,13 +1160,13 @@
   "with_resale": 0
  },
  "57366289": {
-  "items_seen": 17,
+  "items_seen": 15,
   "median_retention": null,
   "metodo": 2,
   "name": "Leon's Imaginary",
   "pct_above_price": null,
-  "sold_out": 10,
-  "updated_at": "2026-12-13T23:51:14Z",
+  "sold_out": 9,
+  "updated_at": "2026-12-21T05:46:34Z",
   "with_resale": 0
  },
  "575078081": {
@@ -1201,12 +1211,12 @@
  },
  "607850693": {
   "items_seen": 9,
-  "median_retention": 7.358,
+  "median_retention": 0.005,
   "metodo": 2,
   "name": "re.q",
-  "pct_above_price": 1.0,
+  "pct_above_price": 0.0,
   "sold_out": 1,
-  "updated_at": "2026-12-13T23:51:14Z",
+  "updated_at": "2026-12-21T05:46:34Z",
   "with_resale": 1
  },
  "612503664": {
@@ -1271,12 +1281,12 @@
  },
  "724147": {
   "items_seen": 60,
-  "median_retention": 2.337,
+  "median_retention": 2.137,
   "metodo": 2,
   "name": "UGC.Studios",
   "pct_above_price": 1.0,
   "sold_out": 10,
-  "updated_at": "2026-12-13T23:51:14Z",
+  "updated_at": "2026-12-21T05:46:34Z",
   "with_resale": 5
  },
  "73311322": {
@@ -1536,7 +1546,7 @@
   "name": "Collin UGC",
   "pct_above_price": null,
   "sold_out": 14,
-  "updated_at": "2026-12-13T23:51:14Z",
+  "updated_at": "2026-12-21T05:46:34Z",
   "with_resale": 0
  },
  "981612471": {
