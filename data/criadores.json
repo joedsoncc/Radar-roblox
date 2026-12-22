@@ -161,13 +161,13 @@
  },
  "12377810": {
   "items_seen": 21,
-  "median_retention": 40.0,
+  "median_retention": 25.0,
   "metodo": 2,
   "name": "TypeUGC",
   "pct_above_price": 1.0,
-  "sold_out": 17,
-  "updated_at": "2026-12-15T11:32:55Z",
-  "with_resale": 1
+  "sold_out": 18,
+  "updated_at": "2026-12-22T15:55:07Z",
+  "with_resale": 2
  },
  "12448166": {
   "items_seen": 2,
@@ -366,7 +366,7 @@
   "name": "/aesthetical",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-12-15T11:32:55Z",
+  "updated_at": "2026-12-22T15:55:07Z",
   "with_resale": 0
  },
  "17260696": {
@@ -716,7 +716,7 @@
   "name": "Cornlit's UGC",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-12-15T11:32:55Z",
+  "updated_at": "2026-12-22T15:55:07Z",
   "with_resale": 0
  },
  "34718691": {
@@ -906,7 +906,7 @@
   "name": "Lazer's UGC",
   "pct_above_price": null,
   "sold_out": 21,
-  "updated_at": "2026-12-15T11:32:55Z",
+  "updated_at": "2026-12-22T15:55:07Z",
   "with_resale": 0
  },
  "35700806": {
@@ -1141,13 +1141,13 @@
  },
  "568550388": {
   "items_seen": 60,
-  "median_retention": 0.789,
+  "median_retention": 0.977,
   "metodo": 2,
   "name": "Sinister UGC's",
-  "pct_above_price": 0.286,
-  "sold_out": 18,
-  "updated_at": "2026-12-15T11:32:55Z",
-  "with_resale": 14
+  "pct_above_price": 0.375,
+  "sold_out": 20,
+  "updated_at": "2026-12-22T15:55:07Z",
+  "with_resale": 16
  },
  "573614908": {
   "items_seen": 1,
@@ -1330,14 +1330,14 @@
   "with_resale": 2
  },
  "7551014": {
-  "items_seen": 20,
-  "median_retention": 2.185,
+  "items_seen": 23,
+  "median_retention": 1.746,
   "metodo": 2,
   "name": "ExesTiX",
   "pct_above_price": 1.0,
-  "sold_out": 9,
-  "updated_at": "2026-12-15T11:32:55Z",
-  "with_resale": 6
+  "sold_out": 12,
+  "updated_at": "2026-12-22T15:55:07Z",
+  "with_resale": 8
  },
  "772425432": {
   "items_seen": 17,
@@ -1550,14 +1550,14 @@
   "with_resale": 0
  },
  "981612471": {
-  "items_seen": 58,
-  "median_retention": 1.6,
+  "items_seen": 60,
+  "median_retention": 1.51,
   "metodo": 2,
   "name": "FLLProduction",
-  "pct_above_price": 0.6,
-  "sold_out": 10,
-  "updated_at": "2026-12-11T23:37:41Z",
-  "with_resale": 10
+  "pct_above_price": 0.5,
+  "sold_out": 6,
+  "updated_at": "2026-12-22T15:55:07Z",
+  "with_resale": 6
  },
  "982613282": {
   "items_seen": 53,
