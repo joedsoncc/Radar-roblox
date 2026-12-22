@@ -921,13 +921,13 @@
  },
  "35734904": {
   "items_seen": 60,
-  "median_retention": 3.684,
+  "median_retention": 3.147,
   "metodo": 2,
   "name": "Catnip UGC",
   "pct_above_price": 1.0,
-  "sold_out": 9,
-  "updated_at": "2026-10-28T08:37:39Z",
-  "with_resale": 6
+  "sold_out": 10,
+  "updated_at": "2026-12-22T06:47:15Z",
+  "with_resale": 7
  },
  "35790116": {
   "items_seen": 33,
