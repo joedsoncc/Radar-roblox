@@ -851,12 +851,12 @@
  },
  "35462895": {
   "items_seen": 60,
-  "median_retention": 0.769,
+  "median_retention": 1.097,
   "metodo": 2,
   "name": "MFSC Ugc",
-  "pct_above_price": 0.455,
+  "pct_above_price": 0.636,
   "sold_out": 11,
-  "updated_at": "2026-12-11T23:37:41Z",
+  "updated_at": "2026-12-22T21:30:03Z",
   "with_resale": 11
  },
  "35488897": {
@@ -1531,12 +1531,12 @@
  },
  "953199792": {
   "items_seen": 60,
-  "median_retention": 6.289,
+  "median_retention": 3.568,
   "metodo": 2,
   "name": "Pirate Limiteds",
   "pct_above_price": 1.0,
   "sold_out": 3,
-  "updated_at": "2026-11-13T09:35:40Z",
+  "updated_at": "2026-12-22T21:30:03Z",
   "with_resale": 2
  },
  "9642123": {
