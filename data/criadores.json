@@ -379,6 +379,16 @@
   "updated_at": "2026-11-19T00:26:15Z",
   "with_resale": 5
  },
+ "173614527": {
+  "items_seen": 7,
+  "median_retention": null,
+  "metodo": 2,
+  "name": "UGCCommunity",
+  "pct_above_price": null,
+  "sold_out": 0,
+  "updated_at": "2026-12-23T11:32:10Z",
+  "with_resale": 0
+ },
  "17379243": {
   "items_seen": 2,
   "median_retention": null,
@@ -1126,7 +1136,7 @@
   "name": "RBX x Prax",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-12-16T05:58:30Z",
+  "updated_at": "2026-12-23T11:32:10Z",
   "with_resale": 0
  },
  "563111808": {
