@@ -601,12 +601,12 @@
  },
  "33018615": {
   "items_seen": 60,
-  "median_retention": 2.295,
+  "median_retention": 2.105,
   "metodo": 2,
   "name": "Divine Messenger",
-  "pct_above_price": 0.86,
+  "pct_above_price": 0.837,
   "sold_out": 47,
-  "updated_at": "2026-12-16T05:58:30Z",
+  "updated_at": "2026-12-23T19:02:39Z",
   "with_resale": 43
  },
  "331": {
@@ -921,13 +921,13 @@
  },
  "35700806": {
   "items_seen": 60,
-  "median_retention": 6.166,
+  "median_retention": 5.38,
   "metodo": 2,
   "name": "What's Cooking UGC",
-  "pct_above_price": 1.0,
-  "sold_out": 1,
-  "updated_at": "2026-12-02T05:50:22Z",
-  "with_resale": 1
+  "pct_above_price": 0.8,
+  "sold_out": 5,
+  "updated_at": "2026-12-23T19:02:39Z",
+  "with_resale": 5
  },
  "35734904": {
   "items_seen": 60,
@@ -1186,7 +1186,7 @@
   "name": "OnlyEssentials",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-12-16T17:18:18Z",
+  "updated_at": "2026-12-23T19:02:39Z",
   "with_resale": 0
  },
  "57824767": {
@@ -1278,6 +1278,16 @@
   "sold_out": 1,
   "updated_at": "2026-10-19T13:24:09Z",
   "with_resale": 1
+ },
+ "700870002": {
+  "items_seen": 1,
+  "median_retention": null,
+  "metodo": 2,
+  "name": "UGC∞",
+  "pct_above_price": null,
+  "sold_out": 0,
+  "updated_at": "2026-12-23T19:02:39Z",
+  "with_resale": 0
  },
  "707199142": {
   "items_seen": 60,
