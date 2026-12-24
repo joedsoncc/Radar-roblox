@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-24T00:26:16Z",
+ "generated_at": "2026-12-24T08:55:08Z",
  "run_status": "partial",
- "status_note": "Coleta parcial: 0 falhas no histórico; outros erros: catálogo (favoritos da semana): 429; catálogo (mais vendidos da semana): 429.",
+ "status_note": "Coleta parcial: 0 falhas no histórico; outros erros: catálogo (favoritos da semana): 429; catálogo (mais vendidos da semana): 429; detalhes do catálogo: 429.",
  "snapshots_count": 26,
  "disclaimer": "Não é recomendação financeira. Preços de itens virtuais variam muito. Lucro líquido = valor de venda × 0,5 − preço × 1,11; valor de venda = o mais baixo entre RAP e média dos 10 anúncios mais baratos. Só entram itens com lucro acima do corte.",
  "config": {
@@ -80,30 +80,30 @@
    "thumbnail": "https://tr.rbxcdn.com/180DAY-86ad81e7dbb41f03472ca2bcd541b477/150/150/Hat/Png/noFilter",
    "price": 95,
    "total_quantity": 3000,
-   "units_remaining": 66,
-   "pct_sold": 97.8,
-   "rap": 95.0,
-   "resale_avg_low": 498.0,
+   "units_remaining": 33,
+   "pct_sold": 98.9,
+   "rap": 96.0,
+   "resale_avg_low": 502.8,
    "resale_avg_n": 10,
    "sale_ref": 516.21,
    "sale_ref_source": "historico_loja",
-   "volume_7d": 428,
-   "volume_30d": 2034,
+   "volume_7d": 536,
+   "volume_30d": 2142,
    "last_chart_price": 95,
-   "last_chart_date": "2026-12-22",
-   "chart_median_14d": 95.0,
+   "last_chart_date": "2026-12-23",
+   "chart_median_14d": 95,
    "rap_consistent": true,
    "cost": 105.45,
    "net_profit": 152.66,
    "net_margin": 1.4477,
-   "velocity_per_hour": 2.039,
+   "velocity_per_hour": 3.171,
    "velocity_note": null,
-   "eta_hours": 32.4,
-   "score": 90,
+   "eta_hours": 10.4,
+   "score": 96,
    "class": "COMPRAR-AGORA",
    "reasons": [
     "Margem líquida +145% (lucro ≈ 153 Robux, base: Projeção pela loja (516 = preço × 5.38)) com RAP coerente com o gráfico.",
-    "Liquidez: 428 vendas em 7 dias. Esgota em ~32 h.",
+    "Liquidez: 536 vendas em 7 dias. Esgota em ~10 h.",
     "Loja com bom histórico: 80% dos limiteds dela revendem acima do preço (mediana 5.38x, 5 itens).",
     "Lucro calculado no fim da trava de 30 dias: valor de hoje × 1.01 (mudança mediana do preço em 30 dias nos itens já esgotados).",
     "Histórico parecido favorável: hat: 6% deram margem ≥ 30% (497 itens).",
@@ -125,14 +125,10 @@
     "updated_at": "2026-12-23T19:02:39Z",
     "with_resale": 5
    },
-   "retention": 1.0,
+   "retention": 1.011,
    "change_7d": 0.0,
    "trend": "estável",
    "spark": [
-    [
-     "2026-11-23",
-     97
-    ],
     [
      "2026-11-24",
      95
@@ -248,6 +244,10 @@
     [
      "2026-12-22",
      95
+    ],
+    [
+     "2026-12-23",
+     95
     ]
    ],
    "tipo": "loja",
@@ -268,31 +268,31 @@
    "thumbnail": "https://tr.rbxcdn.com/180DAY-c5859b2a56fee748d0ae392c26022148/150/150/FaceAccessory/Png/noFilter",
    "price": 95,
    "total_quantity": 2500,
-   "units_remaining": 49,
-   "pct_sold": 98.0,
+   "units_remaining": 46,
+   "pct_sold": 98.2,
    "rap": 95.0,
    "resale_avg_low": 626.11,
    "resale_avg_n": 9,
    "sale_ref": 747.35,
    "sale_ref_source": "historico_loja",
-   "volume_7d": 7,
-   "volume_30d": 45,
+   "volume_7d": 9,
+   "volume_30d": 47,
    "last_chart_price": 95,
-   "last_chart_date": "2026-12-22",
-   "chart_median_14d": 95.0,
+   "last_chart_date": "2026-12-23",
+   "chart_median_14d": 95,
    "rap_consistent": true,
    "cost": 105.45,
    "net_profit": 268.23,
    "net_margin": 2.5437,
-   "velocity_per_hour": 0.0,
-   "velocity_note": "vendas insuficientes para medir",
-   "eta_hours": null,
-   "score": 61,
+   "velocity_per_hour": 0.187,
+   "velocity_note": null,
+   "eta_hours": 246.0,
+   "score": 62,
    "class": "OBSERVAR",
    "reasons": [
     "Margem líquida +254%.",
-    "Volume 7d 7 abaixo de 50.",
-    "Vendas pararam ou estão lentas demais (vendas insuficientes para medir).",
+    "Volume 7d 9 abaixo de 50.",
+    "Esgota devagar (~10.2 d).",
     "Loja com bom histórico: 100% dos limiteds dela revendem acima do preço (mediana 7.79x, 3 itens).",
     "Lucro calculado no fim da trava de 30 dias: valor de hoje × 1.01 (mudança mediana do preço em 30 dias nos itens já esgotados).",
     "Formato dos mais revendidos: 2500 un. a 95 Robux."
@@ -315,10 +315,6 @@
    "change_7d": 0.0,
    "trend": "estável",
    "spark": [
-    [
-     "2026-11-13",
-     95
-    ],
     [
      "2026-11-14",
      95
@@ -434,6 +430,10 @@
     [
      "2026-12-22",
      95
+    ],
+    [
+     "2026-12-23",
+     95
     ]
    ],
    "tipo": "loja",
@@ -445,5 +445,5 @@
    "hold_days": 30
   }
  ],
- "descartados": 68
+ "descartados": 45
 }
