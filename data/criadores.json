@@ -130,13 +130,13 @@
   "with_resale": 18
  },
  "12034553": {
-  "items_seen": 51,
-  "median_retention": 0.349,
+  "items_seen": 60,
+  "median_retention": 1.28,
   "metodo": 2,
   "name": "Classic Limiteds",
-  "pct_above_price": 0.0,
-  "sold_out": 6,
-  "updated_at": "2026-10-27T20:43:52Z",
+  "pct_above_price": 0.5,
+  "sold_out": 5,
+  "updated_at": "2026-12-24T22:59:20Z",
   "with_resale": 2
  },
  "1210845085": {
@@ -1550,13 +1550,13 @@
   "with_resale": 1
  },
  "937580992": {
-  "items_seen": 32,
-  "median_retention": 3.558,
+  "items_seen": 43,
+  "median_retention": 2.237,
   "metodo": 2,
   "name": "Fit-Frenzy",
   "pct_above_price": 1.0,
-  "sold_out": 10,
-  "updated_at": "2026-10-18T17:21:02Z",
+  "sold_out": 11,
+  "updated_at": "2026-12-24T22:59:20Z",
   "with_resale": 10
  },
  "938173656": {
