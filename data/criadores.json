@@ -410,13 +410,13 @@
   "with_resale": 0
  },
  "183845936": {
-  "items_seen": 7,
+  "items_seen": 10,
   "median_retention": null,
   "metodo": 2,
   "name": "Blackcrest UGC",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-12-17T13:13:31Z",
+  "updated_at": "2026-12-24T17:17:49Z",
   "with_resale": 0
  },
  "205327335": {
@@ -446,7 +446,7 @@
   "name": "Astrox UGC",
   "pct_above_price": null,
   "sold_out": 1,
-  "updated_at": "2026-12-17T13:13:31Z",
+  "updated_at": "2026-12-24T17:17:49Z",
   "with_resale": 0
  },
  "226783611": {
@@ -506,7 +506,7 @@
   "name": "LOCOXSMAX",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-12-17T13:13:31Z",
+  "updated_at": "2026-12-24T17:17:49Z",
   "with_resale": 0
  },
  "293703": {
@@ -671,12 +671,12 @@
  },
  "34187843": {
   "items_seen": 26,
-  "median_retention": 0.667,
+  "median_retention": 0.662,
   "metodo": 2,
   "name": "My UGC Store",
   "pct_above_price": 0.2,
   "sold_out": 11,
-  "updated_at": "2026-12-17T13:13:31Z",
+  "updated_at": "2026-12-24T17:17:49Z",
   "with_resale": 5
  },
  "34207904": {
@@ -1139,6 +1139,16 @@
   "updated_at": "2026-12-23T11:32:10Z",
   "with_resale": 0
  },
+ "5502043372": {
+  "items_seen": 16,
+  "median_retention": null,
+  "metodo": 2,
+  "name": "S9NIM",
+  "pct_above_price": null,
+  "sold_out": 8,
+  "updated_at": "2026-12-24T17:17:49Z",
+  "with_resale": 0
+ },
  "563111808": {
   "items_seen": 22,
   "median_retention": 3.0,
@@ -1268,6 +1278,16 @@
   "sold_out": 1,
   "updated_at": "2026-11-05T06:53:07Z",
   "with_resale": 1
+ },
+ "66733": {
+  "items_seen": 60,
+  "median_retention": 2.315,
+  "metodo": 2,
+  "name": "cheeseandcakejuice",
+  "pct_above_price": 0.75,
+  "sold_out": 25,
+  "updated_at": "2026-12-24T17:17:49Z",
+  "with_resale": 24
  },
  "675798403": {
   "items_seen": 2,
