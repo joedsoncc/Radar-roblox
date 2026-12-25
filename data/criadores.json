@@ -156,7 +156,7 @@
   "name": "S4TYURN",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-12-17T23:39:25Z",
+  "updated_at": "2026-12-25T06:10:20Z",
   "with_resale": 0
  },
  "12377810": {
@@ -496,7 +496,7 @@
   "name": "Synoptic Interactive",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-12-17T23:39:25Z",
+  "updated_at": "2026-12-25T06:10:20Z",
   "with_resale": 0
  },
  "2831461649": {
@@ -638,6 +638,16 @@
   "sold_out": 10,
   "updated_at": "2026-12-01T06:56:01Z",
   "with_resale": 3
+ },
+ "33761078": {
+  "items_seen": 35,
+  "median_retention": 1.947,
+  "metodo": 2,
+  "name": "CatCatCat ت",
+  "pct_above_price": 0.9,
+  "sold_out": 20,
+  "updated_at": "2026-12-25T06:10:20Z",
+  "with_resale": 10
  },
  "33787370": {
   "items_seen": 1,

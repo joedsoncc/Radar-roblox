@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-24T22:59:20Z",
+ "generated_at": "2026-12-25T06:10:20Z",
  "status_note": "",
  "totals": {
   "cost": 837,
-  "value_now": 437,
-  "pnl": -400,
-  "pnl_pct": -0.4779,
+  "value_now": 438.5,
+  "pnl": -398.5,
+  "pnl_pct": -0.4761,
   "items_counted": 2
  },
  "items": [
@@ -51,7 +51,7 @@
    "change_7d": null,
    "change_30d": -0.126,
    "trend": "sem dados",
-   "days_held": 67,
+   "days_held": 68,
    "janela_venda": {
     "status": "a_venda",
     "esgotou_em": null,
@@ -1537,6 +1537,12 @@
       366.0,
       726.2,
       70
+     ],
+     [
+      "2026-12-25T06:10:20Z",
+      366.0,
+      726.2,
+      70
      ]
     ]
    }
@@ -1562,22 +1568,22 @@
    "units_remaining": 0,
    "total_quantity": 500,
    "is_off_sale": false,
-   "rap": 142.0,
-   "volume_7d": 1,
-   "resale_avg_low": 480.9,
+   "rap": 145.0,
+   "volume_7d": 2,
+   "resale_avg_low": 549.0,
    "resale_avg_n": 10,
-   "sale_ref": 142.0,
+   "sale_ref": 145.0,
    "sale_ref_source": "rap",
-   "value_now": 71,
+   "value_now": 72.5,
    "cost_total": 59,
-   "pnl": 12,
-   "pnl_pct": 0.2034,
+   "pnl": 13.5,
+   "pnl_pct": 0.2288,
    "breakeven_rap": 118,
-   "retention": 2.1846,
-   "change_7d": -0.1071,
+   "retention": 2.2308,
+   "change_7d": -0.0536,
    "change_30d": 1.0308,
    "trend": "caindo",
-   "days_held": 64,
+   "days_held": 65,
    "janela_venda": {
     "status": "agora",
     "esgotou_em": "2026-11-07",
@@ -2219,6 +2225,11 @@
      [
       "2026-12-20",
       150,
+      1
+     ],
+     [
+      "2026-12-24",
+      168,
       1
      ]
     ],
@@ -3355,6 +3366,12 @@
       "2026-12-24T22:59:20Z",
       142.0,
       480.9,
+      0
+     ],
+     [
+      "2026-12-25T06:10:20Z",
+      145.0,
+      549.0,
       0
      ]
     ]
