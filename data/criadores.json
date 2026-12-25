@@ -459,6 +459,16 @@
   "updated_at": "2026-12-21T23:03:21Z",
   "with_resale": 9
  },
+ "249576808": {
+  "items_seen": 6,
+  "median_retention": null,
+  "metodo": 2,
+  "name": "LAST DROP UGC CY",
+  "pct_above_price": null,
+  "sold_out": 0,
+  "updated_at": "2026-12-25T19:53:28Z",
+  "with_resale": 0
+ },
  "253089984": {
   "items_seen": 5,
   "median_retention": null,
@@ -478,6 +488,16 @@
   "sold_out": 6,
   "updated_at": "2026-12-06T21:54:28Z",
   "with_resale": 6
+ },
+ "261654369": {
+  "items_seen": 60,
+  "median_retention": 3.211,
+  "metodo": 2,
+  "name": "Luxury UGC.",
+  "pct_above_price": 0.8,
+  "sold_out": 10,
+  "updated_at": "2026-12-25T19:53:28Z",
+  "with_resale": 10
  },
  "2664667": {
   "items_seen": 2,
@@ -561,13 +581,13 @@
  },
  "3260209623": {
   "items_seen": 9,
-  "median_retention": 3.718,
+  "median_retention": 4.436,
   "metodo": 2,
   "name": "WondieRB",
-  "pct_above_price": 1.0,
+  "pct_above_price": 0.857,
   "sold_out": 7,
-  "updated_at": "2026-12-18T12:52:49Z",
-  "with_resale": 6
+  "updated_at": "2026-12-25T19:53:28Z",
+  "with_resale": 7
  },
  "32702646": {
   "items_seen": 6,
@@ -951,12 +971,12 @@
  },
  "35790116": {
   "items_seen": 33,
-  "median_retention": 468.5,
+  "median_retention": 415.0,
   "metodo": 2,
   "name": "ZNcreation",
   "pct_above_price": 1.0,
   "sold_out": 10,
-  "updated_at": "2026-12-18T12:52:49Z",
+  "updated_at": "2026-12-25T19:53:28Z",
   "with_resale": 10
  },
  "35801524": {
@@ -1091,22 +1111,22 @@
  },
  "458607355": {
   "items_seen": 60,
-  "median_retention": 1.548,
+  "median_retention": 2.735,
   "metodo": 2,
   "name": "Prime UGC!",
-  "pct_above_price": 0.5,
-  "sold_out": 2,
-  "updated_at": "2026-12-05T10:47:35Z",
-  "with_resale": 2
+  "pct_above_price": 0.75,
+  "sold_out": 4,
+  "updated_at": "2026-12-25T19:53:28Z",
+  "with_resale": 4
  },
  "476232654": {
-  "items_seen": 8,
-  "median_retention": 1.633,
+  "items_seen": 11,
+  "median_retention": 1.116,
   "metodo": 2,
   "name": "Tenshi\" UGC",
   "pct_above_price": 0.5,
   "sold_out": 2,
-  "updated_at": "2026-11-24T04:51:19Z",
+  "updated_at": "2026-12-25T19:53:28Z",
   "with_resale": 2
  },
  "4908012": {
@@ -1217,6 +1237,16 @@
   "pct_above_price": null,
   "sold_out": 0,
   "updated_at": "2026-12-18T12:52:49Z",
+  "with_resale": 0
+ },
+ "578772": {
+  "items_seen": 4,
+  "median_retention": null,
+  "metodo": 2,
+  "name": "JCC’s ugc",
+  "pct_above_price": null,
+  "sold_out": 0,
+  "updated_at": "2026-12-25T19:53:28Z",
   "with_resale": 0
  },
  "596740472": {
@@ -1430,14 +1460,14 @@
   "with_resale": 6
  },
  "798077482": {
-  "items_seen": 30,
-  "median_retention": null,
+  "items_seen": 60,
+  "median_retention": 1.955,
   "metodo": 2,
   "name": "Digital Collectibles",
-  "pct_above_price": null,
-  "sold_out": 0,
-  "updated_at": "2026-12-04T06:50:54Z",
-  "with_resale": 0
+  "pct_above_price": 0.857,
+  "sold_out": 7,
+  "updated_at": "2026-12-25T19:53:28Z",
+  "with_resale": 7
  },
  "822949563": {
   "items_seen": 5,
@@ -1546,7 +1576,7 @@
   "name": "DarkBrace",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-12-18T12:52:49Z",
+  "updated_at": "2026-12-25T19:53:28Z",
   "with_resale": 0
  },
  "935271721": {

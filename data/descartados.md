@@ -1,51 +1,54 @@
-# Itens descartados (2026-12-25T13:55:07Z)
+# Itens descartados (2026-12-25T19:53:28Z)
 
 Não aparecem no site, na lista de compra nem nos alertas porque o lucro projetado não passa do corte.
 
 | Item | Classe | Preço | Lucro líq. | Motivo |
 |---|---|---|---|---|
 | [Fire Breathing](https://www.roblox.com/catalog/79909667104684) | OBSERVAR | 95 | -3% | lucro projetado -3% (precisa passar de +100%) |
-| [Checkered Scene Hair ](https://www.roblox.com/catalog/76136610849564) | OBSERVAR | 65 | — | sem estimativa de lucro |
+| [Gingerbread Great Sword](https://www.roblox.com/catalog/74365164898361) | OBSERVAR | 140 | +46% | lucro projetado +46% (precisa passar de +100%) |
 | [⏳Red Fire Fedora + Crown + Horns](https://www.roblox.com/catalog/119715228850811) | OBSERVAR | 95 | -11% | lucro projetado -11% (precisa passar de +100%) |
-| [Long Middle Part Mermaid Waves in Pastel Pink](https://www.roblox.com/catalog/14931784658) | OBSERVAR | 70 | +62% | lucro projetado +62% (precisa passar de +100%) |
-| [✦ Blue Luminous Star Crown ✦](https://www.roblox.com/catalog/91360870822331) | OBSERVAR | 500 | +86% | lucro projetado +86% (precisa passar de +100%) |
-| [[2 days ⏰] Quartz2 Pumpkin Antlers](https://www.roblox.com/catalog/84729675968317) | OBSERVAR | 95 | — | sem estimativa de lucro |
-| [[⏳RED] Sparkle Time Fedora](https://www.roblox.com/catalog/127572877110539) | OBSERVAR | 95 | +2% | lucro projetado +2% (precisa passar de +100%) |
+| [Straw Hat Pirates *🍖*](https://www.roblox.com/catalog/137053596328692) | OBSERVAR | 80 | +28% | lucro projetado +28% (precisa passar de +100%) |
 | [Frozen Antlers](https://www.roblox.com/catalog/73928544813597) | OBSERVAR | 400 | — | sem estimativa de lucro |
+| [[⏳] Angelic White Heaven Wings Eye Hair](https://www.roblox.com/catalog/120183222931755) | OBSERVAR | 230 | — | sem estimativa de lucro |
+| [[⏳] Rivals Top Hat + Messy Rivals Hair Combo](https://www.roblox.com/catalog/126130088505601) | OBSERVAR | 95 | — | sem estimativa de lucro |
 | [Dominus Rex](https://www.roblox.com/catalog/126317830302283) | OBSERVAR | 149 | — | sem estimativa de lucro |
-| [Black Red Evil Horror 8-Bit Crown V2](https://www.roblox.com/catalog/86614721774981) | OBSERVAR | 95 | — | sem estimativa de lucro |
-| [Christmas Domino Crown](https://www.roblox.com/catalog/98400353591604) | OBSERVAR | 95 | -87% | lucro projetado -87% (precisa passar de +100%) |
+| [[Emissive Limited] Saphiere Royal Crown](https://www.roblox.com/catalog/87171779876414) | OBSERVAR | 500 | — | sem estimativa de lucro |
 | [[⌛💀] Y2k Skeleton Spiked Streetwear Hat - Gray](https://www.roblox.com/catalog/86527647092237) | OBSERVAR | 95 | — | sem estimativa de lucro |
-| [New Year Clockwork Shades *100 Copies Only*](https://www.roblox.com/catalog/73240650180171) | OBSERVAR | 95 | -87% | lucro projetado -87% (precisa passar de +100%) |
+| [Void Monarch Crown](https://www.roblox.com/catalog/89412552081569) | OBSERVAR | 500 | — | sem estimativa de lucro |
 | [Christmas Scythe](https://www.roblox.com/catalog/127200194891294) | OBSERVAR | 140 | — | sem estimativa de lucro |
-| [[EMISSIVE] Red Heartful Horns](https://www.roblox.com/catalog/130688000062348) | OBSERVAR | 500 | — | sem estimativa de lucro |
-| [💡(EMISSIVE) Glowing White Scene Hair💡](https://www.roblox.com/catalog/82973953595196) | OBSERVAR | 350 | — | sem estimativa de lucro |
 | [[⌛EMISSIVE] Glowing White Star Crown](https://www.roblox.com/catalog/108444183369871) | OBSERVAR | 500 | — | sem estimativa de lucro |
-| [✅ Blue](https://www.roblox.com/catalog/15227720131) | EVITAR | 95 | +254% | EVITAR |
-| [[⏳LIMITED] Celestial Scene Hair](https://www.roblox.com/catalog/118631713415822) | EVITAR | 199 | -31% | EVITAR |
+| [Halloween Scythe [Animated]](https://www.roblox.com/catalog/103000243102950) | EVITAR | 389 | +18781% | EVITAR |
+| [⏳ Black Void Fire Horns](https://www.roblox.com/catalog/89173902286684) | EVITAR | 209 | +24% | EVITAR |
+| [Frozen Horns](https://www.roblox.com/catalog/113840363470529) | EVITAR | 95 | -11% | EVITAR |
+| [Blue Metallic Heraldic Lily Horns Of Dragon](https://www.roblox.com/catalog/78191087468267) | EVITAR | 95 | -4% | EVITAR |
 | [[Emissive Limited] Starlight Oblivion Scythe ](https://www.roblox.com/catalog/75738185774107) | EVITAR | 500 | -21% | EVITAR |
+| [Limited U Tie Headband](https://www.roblox.com/catalog/127923826425127) | EVITAR | 125 | -3% | EVITAR |
 | [Red Squid](https://www.roblox.com/catalog/105265063926801) | EVITAR | 245 | -78% | EVITAR |
-| [✅White Sparkle Hair + Horns + Headphones + Shades](https://www.roblox.com/catalog/76077501090719) | EVITAR | 179 | -76% | EVITAR |
+| [Emissive Obsidian Star Crown (GLOWS)](https://www.roblox.com/catalog/81425440924048) | EVITAR | 500 | -100% | EVITAR |
+| [Black Crown of Ozymandias [RED]](https://www.roblox.com/catalog/114126595463927) | EVITAR | 299 | +2% | EVITAR |
+| [ 8-Bit Royal Crown [ANIMATED + LIMITED U]](https://www.roblox.com/catalog/80425706661577) | EVITAR | 499 | -70% | EVITAR |
+| [White Clockwork Headphones](https://www.roblox.com/catalog/112578939077352) | EVITAR | 400 | -11% | EVITAR |
+| [Dominus Frozen](https://www.roblox.com/catalog/98536113384212) | EVITAR | 349 | — | EVITAR |
 | [[EMISSIVE] Eclipse Halo](https://www.roblox.com/catalog/128949054696012) | EVITAR | 500 | +3% | EVITAR |
-| [Inferno Fallen Northstar Halberd](https://www.roblox.com/catalog/112299006969316) | EVITAR | 500 | -48% | EVITAR |
 | [Count Vlad. Waffula Lil Waffle](https://www.roblox.com/catalog/116144128713849) | EVITAR | 99 | -41% | EVITAR |
-| [Glowing Devil Horns Emissive](https://www.roblox.com/catalog/119406732991458) | EVITAR | 500 | — | EVITAR |
-| [Crown Spectral](https://www.roblox.com/catalog/124033240617455) | EVITAR | 350 | — | EVITAR |
+| [Christmas Reindeer Antlers](https://www.roblox.com/catalog/101260484578585) | EVITAR | 95 | -87% | EVITAR |
+| [Teh Epic Waffle Sprite](https://www.roblox.com/catalog/79384943820056) | EVITAR | 199 | -41% | EVITAR |
 | [Pastel Diva Hair ♡](https://www.roblox.com/catalog/122867586432013) | EVITAR | 105 | — | EVITAR |
 | [Cute Black Hearts W Long Curls](https://www.roblox.com/catalog/92405956593210) | EVITAR | 65 | — | EVITAR |
 | [Black & Glowing Purple Messy Wolf Cut Boy Hair](https://www.roblox.com/catalog/123038596804614) | EVITAR | 350 | -56% | EVITAR |
-| [Waffle Scarf](https://www.roblox.com/catalog/95454025378299) | EVITAR | 200 | -41% | EVITAR |
 | [Large Glowing Rainbow Horns](https://www.roblox.com/catalog/130883412919351) | EVITAR | 500 | -35% | EVITAR |
-| [Emissive Obsidian Star Crown (GLOWS)](https://www.roblox.com/catalog/81425440924048) | EVITAR | 500 | -100% | EVITAR |
-| [Celestial Outlaw: Hallows Horror](https://www.roblox.com/catalog/127318383793544) | EVITAR | 95 | — | EVITAR |
-| [[🎃] Halloween Hammer - Jack-o-lantern](https://www.roblox.com/catalog/95315763782049) | EVITAR | 145 | — | EVITAR |
+| [Limited U Bar](https://www.roblox.com/catalog/79033117706539) | EVITAR | 95 | -56% | EVITAR |
+| [Rainbow Dominus + Horns](https://www.roblox.com/catalog/81781007088412) | EVITAR | 170 | -68% | EVITAR |
 | [[Emissive] Azure Seer Circlet](https://www.roblox.com/catalog/72410894123030) | EVITAR | 500 | — | EVITAR |
 | [Radiant Angel Wings](https://www.roblox.com/catalog/17371124320) | EVITAR | 140 | -43% | EVITAR |
-| [[EMISSIVE GLOWING] Messy Wolf Cut Boy Hair](https://www.roblox.com/catalog/135569408929603) | EVITAR | 350 | -56% | EVITAR |
+| [CROWN MURCIELAGO](https://www.roblox.com/catalog/104265826556148) | EVITAR | 333 | — | EVITAR |
 | [💎⚡ [GLOWS] Crimson Red Lightning Dragon Bandana ⚡](https://www.roblox.com/catalog/90800652595729) | EVITAR | 500 | — | EVITAR |
-| [S4TYURNS “FALLEN CROWN”](https://www.roblox.com/catalog/139107045407047) | EVITAR | 250 | — | EVITAR |
-| [V3RMILLION PIN](https://www.roblox.com/catalog/92035047502147) | EVITAR | 250 | — | EVITAR |
+| [Crescent Halo](https://www.roblox.com/catalog/85406838059747) | EVITAR | 100 | — | EVITAR |
 | [Abyssal  Forge](https://www.roblox.com/catalog/92003598588560) | EVITAR | 440 | — | EVITAR |
-| [Classic Fedora & Rainbow Shaggy](https://www.roblox.com/catalog/110141729272137) | EVITAR | 435 | — | EVITAR |
+| [Black Caution Bucket Hat](https://www.roblox.com/catalog/138451385145650) | EVITAR | 250 | — | EVITAR |
+| [⚡ [GLOWS] Emerald Green Lightning Dragon Bandana ⚡](https://www.roblox.com/catalog/108062744159458) | EVITAR | 500 | — | EVITAR |
+| [Midnight Scene Hair](https://www.roblox.com/catalog/138470102220988) | EVITAR | 395 | -70% | EVITAR |
+| [Fire Scene Hair](https://www.roblox.com/catalog/74680874643965) | EVITAR | 395 | -70% | EVITAR |
+| [Red and Black Valk](https://www.roblox.com/catalog/87186957672191) | EVITAR | 500 | — | EVITAR |
+| [[10 COPIES] 👁️ ANIMATED / Dominus Praefectus](https://www.roblox.com/catalog/128183893941999) | EVITAR | 399 | -62% | EVITAR |
 | [[ 🌟 Glowing 🌟 ] Emissive White Fedora](https://www.roblox.com/catalog/127494517158420) | EVITAR | 500 | — | EVITAR |
-| [Crown of Dominus: Genesis](https://www.roblox.com/catalog/133241137407450) | EVITAR | 500 | — | EVITAR |
