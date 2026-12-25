@@ -210,13 +210,13 @@
   "with_resale": 7
  },
  "133101449": {
-  "items_seen": 45,
+  "items_seen": 60,
   "median_retention": null,
   "metodo": 2,
   "name": "LARP COMMUNITYs",
   "pct_above_price": null,
-  "sold_out": 5,
-  "updated_at": "2026-12-09T21:09:07Z",
+  "sold_out": 4,
+  "updated_at": "2026-12-25T13:55:07Z",
   "with_resale": 0
  },
  "13629291": {
@@ -720,14 +720,14 @@
   "with_resale": 0
  },
  "34383602": {
-  "items_seen": 9,
+  "items_seen": 15,
   "median_retention": 0.0,
   "metodo": 2,
   "name": "nzlk",
   "pct_above_price": 0.0,
-  "sold_out": 3,
-  "updated_at": "2026-11-21T03:14:44Z",
-  "with_resale": 2
+  "sold_out": 5,
+  "updated_at": "2026-12-25T13:55:07Z",
+  "with_resale": 4
  },
  "34624977": {
   "items_seen": 6,
@@ -1036,7 +1036,7 @@
   "name": "Mimii UCG Crown’s",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-12-18T12:52:49Z",
+  "updated_at": "2026-12-25T13:55:07Z",
   "with_resale": 0
  },
  "41177539": {
