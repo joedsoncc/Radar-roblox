@@ -9,6 +9,26 @@
   "updated_at": "2026-10-19T23:44:59Z",
   "with_resale": 0
  },
+ "1016641039": {
+  "items_seen": 1,
+  "median_retention": null,
+  "metodo": 2,
+  "name": "Cornix",
+  "pct_above_price": null,
+  "sold_out": 0,
+  "updated_at": "2026-12-26T23:42:12Z",
+  "with_resale": 0
+ },
+ "1028381745": {
+  "items_seen": 1,
+  "median_retention": null,
+  "metodo": 2,
+  "name": "Ryūjino",
+  "pct_above_price": null,
+  "sold_out": 0,
+  "updated_at": "2026-12-26T23:42:12Z",
+  "with_resale": 0
+ },
  "10312714": {
   "items_seen": 60,
   "median_retention": 1.9,
@@ -499,6 +519,16 @@
   "updated_at": "2026-12-06T21:54:28Z",
   "with_resale": 6
  },
+ "261206783": {
+  "items_seen": 1,
+  "median_retention": null,
+  "metodo": 2,
+  "name": "CoCo&co",
+  "pct_above_price": null,
+  "sold_out": 0,
+  "updated_at": "2026-12-26T23:42:12Z",
+  "with_resale": 0
+ },
  "261654369": {
   "items_seen": 60,
   "median_retention": 3.211,
@@ -731,12 +761,12 @@
  },
  "34207904": {
   "items_seen": 2,
-  "median_retention": 7.677,
+  "median_retention": 6.138,
   "metodo": 2,
   "name": "scrugc",
   "pct_above_price": 1.0,
   "sold_out": 1,
-  "updated_at": "2026-12-19T23:05:25Z",
+  "updated_at": "2026-12-26T23:42:12Z",
   "with_resale": 1
  },
  "34217928": {
@@ -836,7 +866,7 @@
   "name": "Eclipsed Realm",
   "pct_above_price": 0.0,
   "sold_out": 4,
-  "updated_at": "2026-12-18T23:43:57Z",
+  "updated_at": "2026-12-26T23:42:12Z",
   "with_resale": 1
  },
  "35062284": {
@@ -1321,12 +1351,12 @@
  },
  "627873145": {
   "items_seen": 59,
-  "median_retention": 1.175,
+  "median_retention": 1.032,
   "metodo": 2,
   "name": "Devil’s UGC",
   "pct_above_price": 0.5,
   "sold_out": 8,
-  "updated_at": "2026-12-18T23:43:57Z",
+  "updated_at": "2026-12-26T23:42:12Z",
   "with_resale": 6
  },
  "6364071": {
@@ -1481,12 +1511,12 @@
  },
  "79198172": {
   "items_seen": 12,
-  "median_retention": 4.096,
+  "median_retention": 4.589,
   "metodo": 2,
   "name": "Sinister UGC's Deluxe",
   "pct_above_price": 0.833,
   "sold_out": 6,
-  "updated_at": "2026-12-19T23:05:25Z",
+  "updated_at": "2026-12-26T23:42:12Z",
   "with_resale": 6
  },
  "798077482": {
