@@ -251,13 +251,13 @@
  },
  "14511880": {
   "items_seen": 60,
-  "median_retention": 1.303,
+  "median_retention": 1.324,
   "metodo": 2,
   "name": "Waffle's UGC",
-  "pct_above_price": 0.667,
-  "sold_out": 18,
-  "updated_at": "2026-12-18T23:43:57Z",
-  "with_resale": 3
+  "pct_above_price": 0.5,
+  "sold_out": 15,
+  "updated_at": "2026-12-26T00:05:36Z",
+  "with_resale": 2
  },
  "146524767": {
   "items_seen": 16,
@@ -348,6 +348,16 @@
   "sold_out": 50,
   "updated_at": "2026-12-04T06:50:54Z",
   "with_resale": 48
+ },
+ "17036912": {
+  "items_seen": 11,
+  "median_retention": null,
+  "metodo": 2,
+  "name": "REBEL_ugc",
+  "pct_above_price": null,
+  "sold_out": 0,
+  "updated_at": "2026-12-26T00:05:36Z",
+  "with_resale": 0
  },
  "17082830": {
   "items_seen": 8,
@@ -926,7 +936,7 @@
   "name": "BearsPinks’",
   "pct_above_price": 1.0,
   "sold_out": 2,
-  "updated_at": "2026-12-18T23:43:57Z",
+  "updated_at": "2026-12-26T00:05:36Z",
   "with_resale": 1
  },
  "35641832": {
@@ -1001,12 +1011,12 @@
  },
  "35968318": {
   "items_seen": 60,
-  "median_retention": 3.158,
+  "median_retention": 4.182,
   "metodo": 2,
   "name": "777LIMS.",
   "pct_above_price": 1.0,
   "sold_out": 10,
-  "updated_at": "2026-11-19T10:25:08Z",
+  "updated_at": "2026-12-26T00:05:36Z",
   "with_resale": 10
  },
  "35995577": {
@@ -1351,13 +1361,13 @@
  },
  "707199142": {
   "items_seen": 60,
-  "median_retention": 2.623,
+  "median_retention": 3.171,
   "metodo": 2,
   "name": "Noiré UGC",
-  "pct_above_price": 0.857,
-  "sold_out": 7,
-  "updated_at": "2026-12-06T13:35:02Z",
-  "with_resale": 7
+  "pct_above_price": 0.8,
+  "sold_out": 10,
+  "updated_at": "2026-12-26T00:05:36Z",
+  "with_resale": 10
  },
  "724147": {
   "items_seen": 60,
@@ -1400,13 +1410,13 @@
   "with_resale": 0
  },
  "743911162": {
-  "items_seen": 20,
-  "median_retention": 0.079,
+  "items_seen": 21,
+  "median_retention": 0.029,
   "metodo": 2,
   "name": "Valora Limiteds",
   "pct_above_price": 0.0,
   "sold_out": 2,
-  "updated_at": "2026-12-18T23:43:57Z",
+  "updated_at": "2026-12-26T00:05:36Z",
   "with_resale": 2
  },
  "7551014": {
