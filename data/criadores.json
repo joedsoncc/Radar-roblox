@@ -246,7 +246,7 @@
   "name": "awesomeness UGC",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-11-28T01:28:14Z",
+  "updated_at": "2026-12-26T05:59:14Z",
   "with_resale": 0
  },
  "14511880": {
@@ -1246,7 +1246,7 @@
   "name": "RADOL STORE",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-12-18T12:52:49Z",
+  "updated_at": "2026-12-26T05:59:14Z",
   "with_resale": 0
  },
  "578772": {
@@ -1310,14 +1310,14 @@
   "with_resale": 6
  },
  "6364071": {
-  "items_seen": 30,
-  "median_retention": null,
+  "items_seen": 60,
+  "median_retention": 0.822,
   "metodo": 2,
   "name": "bloxoria",
-  "pct_above_price": null,
-  "sold_out": 14,
-  "updated_at": "2026-12-13T06:27:33Z",
-  "with_resale": 0
+  "pct_above_price": 0.5,
+  "sold_out": 37,
+  "updated_at": "2026-12-26T05:59:14Z",
+  "with_resale": 2
  },
  "640958110": {
   "items_seen": 4,
@@ -1650,14 +1650,14 @@
   "with_resale": 6
  },
  "982613282": {
-  "items_seen": 53,
-  "median_retention": 1.684,
+  "items_seen": 52,
+  "median_retention": 1.863,
   "metodo": 2,
   "name": "Sinister UGC's Plus",
-  "pct_above_price": 0.692,
+  "pct_above_price": 0.667,
   "sold_out": 17,
-  "updated_at": "2026-12-16T17:18:18Z",
-  "with_resale": 13
+  "updated_at": "2026-12-26T05:59:14Z",
+  "with_resale": 12
  },
  "99549393": {
   "items_seen": 4,
