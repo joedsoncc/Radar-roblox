@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T13:25:54Z",
+ "generated_at": "2026-12-27T18:53:54Z",
  "run_status": "partial",
  "status_note": "Coleta parcial: 0 falhas no histórico; outros erros: catálogo (atualizados recentemente): 429; catálogo (mais vendidos da semana): 429; detalhes do catálogo: 429.",
  "snapshots_count": 25,
@@ -70,5 +70,5 @@
   }
  ],
  "items": [],
- "descartados": 32
+ "descartados": 35
 }
