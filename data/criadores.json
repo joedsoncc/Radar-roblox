@@ -220,14 +220,14 @@
   "with_resale": 0
  },
  "13191072": {
-  "items_seen": 21,
-  "median_retention": 0.29,
+  "items_seen": 22,
+  "median_retention": 0.457,
   "metodo": 2,
   "name": "Marcos's Ugc's",
-  "pct_above_price": 0.143,
-  "sold_out": 7,
-  "updated_at": "2026-12-21T05:46:34Z",
-  "with_resale": 7
+  "pct_above_price": 0.333,
+  "sold_out": 10,
+  "updated_at": "2026-12-28T19:07:27Z",
+  "with_resale": 9
  },
  "133101449": {
   "items_seen": 60,
