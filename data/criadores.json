@@ -51,13 +51,13 @@
  },
  "10441371": {
   "items_seen": 60,
-  "median_retention": 1.961,
+  "median_retention": 2.305,
   "metodo": 2,
   "name": "Epic's UGC",
-  "pct_above_price": 0.857,
-  "sold_out": 14,
-  "updated_at": "2026-12-21T05:46:34Z",
-  "with_resale": 14
+  "pct_above_price": 0.933,
+  "sold_out": 15,
+  "updated_at": "2026-12-28T06:45:15Z",
+  "with_resale": 15
  },
  "1046434750": {
   "items_seen": 2,
@@ -241,12 +241,12 @@
  },
  "13629291": {
   "items_seen": 60,
-  "median_retention": 33.3,
+  "median_retention": 2.253,
   "metodo": 2,
   "name": ".L3NXQ",
   "pct_above_price": 1.0,
   "sold_out": 2,
-  "updated_at": "2026-12-21T05:46:34Z",
+  "updated_at": "2026-12-28T06:45:15Z",
   "with_resale": 1
  },
  "141147181": {
@@ -356,7 +356,7 @@
   "name": "Prince Accessories",
   "pct_above_price": 1.0,
   "sold_out": 34,
-  "updated_at": "2026-12-20T12:26:03Z",
+  "updated_at": "2026-12-28T06:45:15Z",
   "with_resale": 3
  },
  "16917871": {
@@ -600,13 +600,13 @@
   "with_resale": 5
  },
  "3186444": {
-  "items_seen": 43,
+  "items_seen": 42,
   "median_retention": null,
   "metodo": 2,
   "name": "Heyop's Clothes!",
   "pct_above_price": null,
-  "sold_out": 37,
-  "updated_at": "2026-12-21T05:46:34Z",
+  "sold_out": 36,
+  "updated_at": "2026-12-28T06:45:15Z",
   "with_resale": 0
  },
  "32039793": {
@@ -646,7 +646,7 @@
   "name": "Galaxy Clothing (GC)",
   "pct_above_price": 0.0,
   "sold_out": 1,
-  "updated_at": "2026-12-21T05:46:34Z",
+  "updated_at": "2026-12-28T06:45:15Z",
   "with_resale": 1
  },
  "32829728": {
@@ -1131,12 +1131,12 @@
  },
  "419105767": {
   "items_seen": 30,
-  "median_retention": 4.054,
+  "median_retention": 3.904,
   "metodo": 2,
   "name": "psychotic ᅠ",
   "pct_above_price": 1.0,
   "sold_out": 1,
-  "updated_at": "2026-12-21T05:46:34Z",
+  "updated_at": "2026-12-28T06:45:15Z",
   "with_resale": 1
  },
  "4251806": {
@@ -1280,13 +1280,13 @@
   "with_resale": 0
  },
  "57366289": {
-  "items_seen": 15,
+  "items_seen": 16,
   "median_retention": null,
   "metodo": 2,
   "name": "Leon's Imaginary",
   "pct_above_price": null,
-  "sold_out": 9,
-  "updated_at": "2026-12-21T05:46:34Z",
+  "sold_out": 10,
+  "updated_at": "2026-12-28T06:45:15Z",
   "with_resale": 0
  },
  "575078081": {
@@ -1431,13 +1431,13 @@
  },
  "724147": {
   "items_seen": 60,
-  "median_retention": 2.137,
+  "median_retention": 1.668,
   "metodo": 2,
   "name": "UGC.Studios",
   "pct_above_price": 1.0,
   "sold_out": 10,
-  "updated_at": "2026-12-21T05:46:34Z",
-  "with_resale": 5
+  "updated_at": "2026-12-28T06:45:15Z",
+  "with_resale": 4
  },
  "73311322": {
   "items_seen": 2,
