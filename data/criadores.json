@@ -336,7 +336,7 @@
   "name": "Limited Crowns UGC",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-12-20T12:26:03Z",
+  "updated_at": "2026-12-29T12:38:24Z",
   "with_resale": 0
  },
  "16771483": {
@@ -971,12 +971,12 @@
  },
  "35510408": {
   "items_seen": 29,
-  "median_retention": 2.824,
+  "median_retention": 3.235,
   "metodo": 2,
   "name": "MOD [LIMITEDS]",
   "pct_above_price": 0.8,
   "sold_out": 10,
-  "updated_at": "2026-12-20T12:26:03Z",
+  "updated_at": "2026-12-29T12:38:24Z",
   "with_resale": 10
  },
  "35519508": {
@@ -1098,6 +1098,16 @@
   "sold_out": 6,
   "updated_at": "2026-11-28T01:28:14Z",
   "with_resale": 6
+ },
+ "375314460": {
+  "items_seen": 1,
+  "median_retention": null,
+  "metodo": 2,
+  "name": "$now Leopard",
+  "pct_above_price": null,
+  "sold_out": 0,
+  "updated_at": "2026-12-29T12:38:24Z",
+  "with_resale": 0
  },
  "403549666": {
   "items_seen": 1,
@@ -1336,7 +1346,7 @@
   "name": "Cheap UGC Limiteds!",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-12-20T12:26:03Z",
+  "updated_at": "2026-12-29T12:38:24Z",
   "with_resale": 0
  },
  "603772606": {
@@ -1550,13 +1560,13 @@
   "with_resale": 7
  },
  "822949563": {
-  "items_seen": 5,
+  "items_seen": 6,
   "median_retention": null,
   "metodo": 2,
   "name": "Frostized",
   "pct_above_price": null,
-  "sold_out": 0,
-  "updated_at": "2026-12-21T15:32:14Z",
+  "sold_out": 1,
+  "updated_at": "2026-12-29T12:38:24Z",
   "with_resale": 0
  },
  "823647416": {
@@ -1640,14 +1650,14 @@
   "with_resale": 20
  },
  "899761216": {
-  "items_seen": 31,
-  "median_retention": 2.237,
+  "items_seen": 33,
+  "median_retention": 5.0,
   "metodo": 2,
   "name": "TrippyLabs",
   "pct_above_price": 1.0,
   "sold_out": 7,
-  "updated_at": "2026-12-21T15:32:14Z",
-  "with_resale": 6
+  "updated_at": "2026-12-29T12:38:24Z",
+  "with_resale": 5
  },
  "90171293": {
   "items_seen": 1,
@@ -1706,7 +1716,7 @@
   "name": "Collin UGC",
   "pct_above_price": null,
   "sold_out": 14,
-  "updated_at": "2026-12-21T05:46:34Z",
+  "updated_at": "2026-12-29T12:38:24Z",
   "with_resale": 0
  },
  "981612471": {
