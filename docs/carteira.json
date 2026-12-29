@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-28T19:07:27Z",
+ "generated_at": "2026-12-29T02:59:41Z",
  "status_note": "",
  "totals": {
   "cost": 837,
-  "value_now": 431,
-  "pnl": -406,
-  "pnl_pct": -0.4851,
+  "value_now": 441,
+  "pnl": -396,
+  "pnl_pct": -0.4731,
   "items_counted": 2
  },
  "items": [
@@ -38,20 +38,20 @@
    "is_off_sale": false,
    "rap": 366.0,
    "volume_7d": 0,
-   "resale_avg_low": 356,
-   "resale_avg_n": 1,
-   "sale_ref": 356,
-   "sale_ref_source": "anuncios",
-   "value_now": 356,
+   "resale_avg_low": 726.2,
+   "resale_avg_n": 10,
+   "sale_ref": 366.0,
+   "sale_ref_source": "rap",
+   "value_now": 366,
    "cost_total": 778,
-   "pnl": -422,
-   "pnl_pct": -0.5424,
+   "pnl": -412,
+   "pnl_pct": -0.5296,
    "breakeven_rap": 778,
    "retention": 0.9409,
    "change_7d": null,
-   "change_30d": -0.126,
+   "change_30d": -0.0921,
    "trend": "sem dados",
-   "days_held": 71,
+   "days_held": 72,
    "janela_venda": {
     "status": "a_venda",
     "esgotou_em": null,
@@ -1621,6 +1621,12 @@
       366.0,
       null,
       70
+     ],
+     [
+      "2026-12-29T02:59:41Z",
+      366.0,
+      726.2,
+      70
      ]
     ]
    }
@@ -1648,7 +1654,7 @@
    "is_off_sale": false,
    "rap": 150.0,
    "volume_7d": 3,
-   "resale_avg_low": 548.8,
+   "resale_avg_low": 631.5,
    "resale_avg_n": 10,
    "sale_ref": 150.0,
    "sale_ref_source": "rap",
@@ -1658,15 +1664,15 @@
    "pnl_pct": 0.2712,
    "breakeven_rap": 118,
    "retention": 2.3077,
-   "change_7d": 0.0629,
-   "change_30d": 1.1923,
+   "change_7d": 0.1267,
+   "change_30d": 1.3077,
    "trend": "subindo",
-   "days_held": 68,
+   "days_held": 69,
    "janela_venda": {
     "status": "agora",
     "esgotou_em": "2026-11-07",
-    "dias_desde_esgote": 50,
-    "texto": "Na janela de venda: esgotou há 50 dias (melhor entre o dia 15 e o 60)."
+    "dias_desde_esgote": 51,
+    "texto": "Na janela de venda: esgotou há 51 dias (melhor entre o dia 15 e o 60)."
    },
    "series": {
     "chart": [
@@ -3538,6 +3544,12 @@
       "2026-12-28T19:07:27Z",
       150.0,
       548.8,
+      0
+     ],
+     [
+      "2026-12-29T02:59:41Z",
+      150.0,
+      631.5,
       0
      ]
     ]

@@ -849,6 +849,16 @@
   "updated_at": "2026-12-18T05:28:54Z",
   "with_resale": 1
  },
+ "34950479": {
+  "items_seen": 60,
+  "median_retention": 2.095,
+  "metodo": 2,
+  "name": "Bestselling UGC",
+  "pct_above_price": 0.81,
+  "sold_out": 21,
+  "updated_at": "2026-12-29T02:59:41Z",
+  "with_resale": 21
+ },
  "34981559": {
   "items_seen": 11,
   "median_retention": 3.147,
@@ -1341,13 +1351,13 @@
  },
  "607850693": {
   "items_seen": 9,
-  "median_retention": 0.005,
+  "median_retention": 0.008,
   "metodo": 2,
   "name": "re.q",
   "pct_above_price": 0.0,
-  "sold_out": 1,
-  "updated_at": "2026-12-21T05:46:34Z",
-  "with_resale": 1
+  "sold_out": 2,
+  "updated_at": "2026-12-29T02:59:41Z",
+  "with_resale": 2
  },
  "612503664": {
   "items_seen": 2,
