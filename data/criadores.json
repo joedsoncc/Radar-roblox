@@ -396,7 +396,7 @@
   "name": "/aesthetical",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-12-22T15:55:07Z",
+  "updated_at": "2026-12-30T11:56:12Z",
   "with_resale": 0
  },
  "17260696": {
@@ -581,12 +581,12 @@
  },
  "293703": {
   "items_seen": 60,
-  "median_retention": 2.705,
+  "median_retention": 3.937,
   "metodo": 2,
   "name": "Supreme",
   "pct_above_price": 1.0,
-  "sold_out": 5,
-  "updated_at": "2026-12-13T23:51:14Z",
+  "sold_out": 6,
+  "updated_at": "2026-12-30T11:56:12Z",
   "with_resale": 5
  },
  "293970007": {
@@ -709,6 +709,16 @@
   "updated_at": "2026-12-01T06:56:01Z",
   "with_resale": 3
  },
+ "33325628": {
+  "items_seen": 2,
+  "median_retention": null,
+  "metodo": 2,
+  "name": "Flower Fruit Mountain",
+  "pct_above_price": null,
+  "sold_out": 0,
+  "updated_at": "2026-12-30T11:56:12Z",
+  "with_resale": 0
+ },
  "33761078": {
   "items_seen": 35,
   "median_retention": 1.947,
@@ -737,6 +747,16 @@
   "pct_above_price": null,
   "sold_out": 0,
   "updated_at": "2026-12-21T05:46:34Z",
+  "with_resale": 0
+ },
+ "33931628": {
+  "items_seen": 1,
+  "median_retention": null,
+  "metodo": 2,
+  "name": "Vb-UGC",
+  "pct_above_price": null,
+  "sold_out": 0,
+  "updated_at": "2026-12-30T11:56:12Z",
   "with_resale": 0
  },
  "33992016": {
@@ -1246,7 +1266,7 @@
   "name": "RBX x Prax",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-12-23T11:32:10Z",
+  "updated_at": "2026-12-30T11:56:12Z",
   "with_resale": 0
  },
  "5300465": {
