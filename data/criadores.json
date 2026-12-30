@@ -671,13 +671,13 @@
  },
  "33018615": {
   "items_seen": 60,
-  "median_retention": 2.105,
+  "median_retention": 2.54,
   "metodo": 2,
   "name": "Divine Messenger",
-  "pct_above_price": 0.837,
+  "pct_above_price": 0.909,
   "sold_out": 47,
-  "updated_at": "2026-12-23T19:02:39Z",
-  "with_resale": 43
+  "updated_at": "2026-12-30T19:37:26Z",
+  "with_resale": 44
  },
  "331": {
   "items_seen": 60,
@@ -1336,7 +1336,7 @@
   "name": "OnlyEssentials",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-12-23T19:02:39Z",
+  "updated_at": "2026-12-30T19:37:26Z",
   "with_resale": 0
  },
  "57824767": {
@@ -1710,14 +1710,14 @@
   "with_resale": 10
  },
  "938173656": {
-  "items_seen": 30,
-  "median_retention": 0.007,
+  "items_seen": 60,
+  "median_retention": 0.103,
   "metodo": 2,
   "name": "R&S UGCS",
-  "pct_above_price": 0.0,
-  "sold_out": 1,
-  "updated_at": "2026-12-18T23:43:57Z",
-  "with_resale": 1
+  "pct_above_price": 0.143,
+  "sold_out": 7,
+  "updated_at": "2026-12-30T19:37:26Z",
+  "with_resale": 7
  },
  "953199792": {
   "items_seen": 60,
