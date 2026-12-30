@@ -590,14 +590,14 @@
   "with_resale": 5
  },
  "293970007": {
-  "items_seen": 32,
-  "median_retention": 3.147,
+  "items_seen": 36,
+  "median_retention": 3.754,
   "metodo": 2,
   "name": "TOP UGC!",
-  "pct_above_price": 1.0,
-  "sold_out": 9,
-  "updated_at": "2026-12-07T15:29:40Z",
-  "with_resale": 5
+  "pct_above_price": 0.833,
+  "sold_out": 12,
+  "updated_at": "2026-12-30T02:43:59Z",
+  "with_resale": 6
  },
  "3186444": {
   "items_seen": 42,
@@ -1511,12 +1511,12 @@
  },
  "772425432": {
   "items_seen": 17,
-  "median_retention": 0.037,
+  "median_retention": 0.081,
   "metodo": 2,
   "name": "！",
   "pct_above_price": 0.0,
   "sold_out": 1,
-  "updated_at": "2026-12-09T04:49:37Z",
+  "updated_at": "2026-12-30T02:43:59Z",
   "with_resale": 1
  },
  "785354735": {
