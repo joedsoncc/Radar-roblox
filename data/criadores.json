@@ -481,13 +481,13 @@
  },
  "226783611": {
   "items_seen": 60,
-  "median_retention": 1.0,
+  "median_retention": 1.21,
   "metodo": 2,
   "name": "CosmicUGCs",
-  "pct_above_price": 0.444,
-  "sold_out": 9,
-  "updated_at": "2026-12-21T23:03:21Z",
-  "with_resale": 9
+  "pct_above_price": 0.6,
+  "sold_out": 10,
+  "updated_at": "2026-12-31T01:04:48Z",
+  "with_resale": 10
  },
  "249576808": {
   "items_seen": 6,
