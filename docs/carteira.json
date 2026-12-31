@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-31T09:30:01Z",
+ "generated_at": "2026-12-31T17:55:40Z",
  "status_note": "",
  "totals": {
   "cost": 837,
-  "value_now": 442.5,
-  "pnl": -394.5,
-  "pnl_pct": -0.4713,
+  "value_now": 447,
+  "pnl": -390,
+  "pnl_pct": -0.4659,
   "items_counted": 2
  },
  "items": [
@@ -1669,6 +1669,12 @@
       349.0,
       726.2,
       70
+     ],
+     [
+      "2026-12-31T17:55:40Z",
+      349.0,
+      726.2,
+      70
      ]
     ]
    }
@@ -1694,18 +1700,18 @@
    "units_remaining": 0,
    "total_quantity": 500,
    "is_off_sale": false,
-   "rap": 187.0,
+   "rap": 196.0,
    "volume_7d": 4,
-   "resale_avg_low": 583.2,
+   "resale_avg_low": 528.6,
    "resale_avg_n": 10,
-   "sale_ref": 187.0,
+   "sale_ref": 196.0,
    "sale_ref_source": "rap",
-   "value_now": 93.5,
+   "value_now": 98,
    "cost_total": 59,
-   "pnl": 34.5,
-   "pnl_pct": 0.5847,
+   "pnl": 39,
+   "pnl_pct": 0.661,
    "breakeven_rap": 118,
-   "retention": 2.8769,
+   "retention": 3.0154,
    "change_7d": 0.2264,
    "change_30d": 1.3692,
    "trend": "subindo",
@@ -3639,6 +3645,12 @@
       "2026-12-31T09:30:01Z",
       187.0,
       583.2,
+      0
+     ],
+     [
+      "2026-12-31T17:55:40Z",
+      196.0,
+      528.6,
       0
      ]
     ]
