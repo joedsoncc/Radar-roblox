@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T17:55:40Z",
+ "generated_at": "2026-12-31T23:39:44Z",
  "status_note": "",
  "totals": {
   "cost": 837,
@@ -1675,6 +1675,12 @@
       349.0,
       726.2,
       70
+     ],
+     [
+      "2026-12-31T23:39:44Z",
+      349.0,
+      726.2,
+      70
      ]
     ]
    }
@@ -1719,8 +1725,8 @@
    "janela_venda": {
     "status": "agora",
     "esgotou_em": "2026-11-07",
-    "dias_desde_esgote": 53,
-    "texto": "Na janela de venda: esgotou há 53 dias (melhor entre o dia 15 e o 60)."
+    "dias_desde_esgote": 54,
+    "texto": "Na janela de venda: esgotou há 54 dias (melhor entre o dia 15 e o 60)."
    },
    "series": {
     "chart": [
@@ -3649,6 +3655,12 @@
      ],
      [
       "2026-12-31T17:55:40Z",
+      196.0,
+      528.6,
+      0
+     ],
+     [
+      "2026-12-31T23:39:44Z",
       196.0,
       528.6,
       0
