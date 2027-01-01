@@ -1041,13 +1041,13 @@
  },
  "35700806": {
   "items_seen": 60,
-  "median_retention": 5.38,
+  "median_retention": 2.19,
   "metodo": 2,
   "name": "What's Cooking UGC",
-  "pct_above_price": 0.8,
-  "sold_out": 5,
-  "updated_at": "2026-12-23T19:02:39Z",
-  "with_resale": 5
+  "pct_above_price": 0.667,
+  "sold_out": 6,
+  "updated_at": "2027-01-01T23:44:52Z",
+  "with_resale": 6
  },
  "35734904": {
   "items_seen": 60,
@@ -1211,12 +1211,12 @@
  },
  "458607355": {
   "items_seen": 60,
-  "median_retention": 2.735,
+  "median_retention": 2.088,
   "metodo": 2,
   "name": "Prime UGC!",
   "pct_above_price": 0.75,
   "sold_out": 4,
-  "updated_at": "2026-12-25T19:53:28Z",
+  "updated_at": "2027-01-01T23:44:52Z",
   "with_resale": 4
  },
  "462523828": {
@@ -1377,6 +1377,16 @@
   "pct_above_price": null,
   "sold_out": 0,
   "updated_at": "2026-12-29T12:38:24Z",
+  "with_resale": 0
+ },
+ "6034947": {
+  "items_seen": 2,
+  "median_retention": null,
+  "metodo": 2,
+  "name": "Cats_Rebooted",
+  "pct_above_price": null,
+  "sold_out": 1,
+  "updated_at": "2027-01-01T23:44:52Z",
   "with_resale": 0
  },
  "603772606": {
