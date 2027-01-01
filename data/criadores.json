@@ -971,13 +971,13 @@
  },
  "35462895": {
   "items_seen": 60,
-  "median_retention": 1.097,
+  "median_retention": 1.504,
   "metodo": 2,
   "name": "MFSC Ugc",
-  "pct_above_price": 0.636,
-  "sold_out": 11,
-  "updated_at": "2026-12-22T21:30:03Z",
-  "with_resale": 11
+  "pct_above_price": 0.692,
+  "sold_out": 13,
+  "updated_at": "2027-01-01T07:01:02Z",
+  "with_resale": 13
  },
  "35488897": {
   "items_seen": 60,
@@ -1008,6 +1008,16 @@
   "sold_out": 2,
   "updated_at": "2026-12-26T00:05:36Z",
   "with_resale": 1
+ },
+ "35619889": {
+  "items_seen": 5,
+  "median_retention": null,
+  "metodo": 2,
+  "name": "UniStore",
+  "pct_above_price": null,
+  "sold_out": 0,
+  "updated_at": "2027-01-01T07:01:02Z",
+  "with_resale": 0
  },
  "35641832": {
   "items_seen": 60,
