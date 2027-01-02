@@ -271,13 +271,13 @@
  },
  "14511880": {
   "items_seen": 60,
-  "median_retention": 1.324,
+  "median_retention": 0.964,
   "metodo": 2,
   "name": "Waffle's UGC",
-  "pct_above_price": 0.5,
-  "sold_out": 15,
-  "updated_at": "2026-12-26T00:05:36Z",
-  "with_resale": 2
+  "pct_above_price": 0.0,
+  "sold_out": 14,
+  "updated_at": "2027-01-02T06:30:56Z",
+  "with_resale": 1
  },
  "146524767": {
   "items_seen": 16,
@@ -659,6 +659,16 @@
   "updated_at": "2026-10-25T11:37:15Z",
   "with_resale": 7
  },
+ "329123865": {
+  "items_seen": 2,
+  "median_retention": null,
+  "metodo": 2,
+  "name": "Sinister Vault",
+  "pct_above_price": null,
+  "sold_out": 0,
+  "updated_at": "2027-01-02T06:30:56Z",
+  "with_resale": 0
+ },
  "32973479": {
   "items_seen": 8,
   "median_retention": null,
@@ -1000,13 +1010,13 @@
   "with_resale": 10
  },
  "35519508": {
-  "items_seen": 9,
-  "median_retention": 10.0,
+  "items_seen": 10,
+  "median_retention": 9.969,
   "metodo": 2,
   "name": "BearsPinks’",
   "pct_above_price": 1.0,
-  "sold_out": 2,
-  "updated_at": "2026-12-26T00:05:36Z",
+  "sold_out": 3,
+  "updated_at": "2027-01-02T06:30:56Z",
   "with_resale": 1
  },
  "35619889": {
@@ -1219,6 +1229,16 @@
   "updated_at": "2027-01-01T23:44:52Z",
   "with_resale": 4
  },
+ "4606558": {
+  "items_seen": 24,
+  "median_retention": 28.947,
+  "metodo": 2,
+  "name": "Happy Designs",
+  "pct_above_price": 1.0,
+  "sold_out": 14,
+  "updated_at": "2027-01-02T06:30:56Z",
+  "with_resale": 3
+ },
  "462523828": {
   "items_seen": 2,
   "median_retention": null,
@@ -1356,7 +1376,7 @@
   "name": "RADOL STORE",
   "pct_above_price": null,
   "sold_out": 0,
-  "updated_at": "2026-12-26T05:59:14Z",
+  "updated_at": "2027-01-02T06:30:56Z",
   "with_resale": 0
  },
  "578772": {
@@ -1530,13 +1550,13 @@
   "with_resale": 0
  },
  "743911162": {
-  "items_seen": 21,
-  "median_retention": 0.029,
+  "items_seen": 23,
+  "median_retention": 0.105,
   "metodo": 2,
   "name": "Valora Limiteds",
   "pct_above_price": 0.0,
   "sold_out": 2,
-  "updated_at": "2026-12-26T00:05:36Z",
+  "updated_at": "2027-01-02T06:30:56Z",
   "with_resale": 2
  },
  "7551014": {
@@ -1660,13 +1680,13 @@
   "with_resale": 0
  },
  "8738835": {
-  "items_seen": 17,
+  "items_seen": 18,
   "median_retention": null,
   "metodo": 2,
   "name": "Lehyx UGC",
   "pct_above_price": null,
-  "sold_out": 13,
-  "updated_at": "2026-11-20T03:22:23Z",
+  "sold_out": 15,
+  "updated_at": "2027-01-02T06:30:56Z",
   "with_resale": 0
  },
  "884640878": {
@@ -1707,6 +1727,16 @@
   "pct_above_price": null,
   "sold_out": 0,
   "updated_at": "2026-12-25T19:53:28Z",
+  "with_resale": 0
+ },
+ "933920875": {
+  "items_seen": 2,
+  "median_retention": null,
+  "metodo": 2,
+  "name": "dept ugc",
+  "pct_above_price": null,
+  "sold_out": 0,
+  "updated_at": "2027-01-02T06:30:56Z",
   "with_resale": 0
  },
  "935271721": {
@@ -1778,6 +1808,16 @@
   "sold_out": 17,
   "updated_at": "2026-12-26T05:59:14Z",
   "with_resale": 12
+ },
+ "986374398": {
+  "items_seen": 1,
+  "median_retention": null,
+  "metodo": 2,
+  "name": "UGCღ",
+  "pct_above_price": null,
+  "sold_out": 0,
+  "updated_at": "2027-01-02T06:30:56Z",
+  "with_resale": 0
  },
  "99549393": {
   "items_seen": 4,
